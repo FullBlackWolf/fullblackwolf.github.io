@@ -850,8 +850,10 @@
       "subject": "An open clinical research ledger with a small anatomical joint and connected evidence nodes",
       "raw": "The paper “Telitacicept: a novel horizon in targeting autoimmunity and rheumatic diseases”, Cited in a US government-maintained clinical trial registry on clinicaltrials.gov (NCT06979271), which includes the full citation in the study description.",
       "image": "assets/honors/h038.webp",
-      "link": "https://www.google.com/search?q=The%20paper%20%E2%80%9CTelitacicept%3A%20a%20novel%20horizon%20in%20targeting%20autoimmunity%20and%20rheumatic%20diseases%E2%80%9D%2C%20Cited%20in%20a%20US%20government-maintained%20clinical%20trial%20registry%20on%20clinicaltrials.gov%20(NCT06979271)%2C%20which%20includes%20the%20full%20citation%20in%20the%20s",
-      "linkLabel": "相关记录检索"
+      "link": "https://clinicaltrials.gov/study/NCT06979271",
+      "linkLabel": "注册研究与参考文献",
+      "impactType": "临床试验注册记录",
+      "impactEvidence": "已核对注册记录的参考文献：Journal of Autoimmunity 148, 103291；PMID 39146891。"
     },
     {
       "id": "h039",
@@ -959,8 +961,10 @@
       "subject": "Two clinical trial portfolios flanking a microscope and a stem cell, no official emblems",
       "raw": "The paper \"Efficacy and safety of culture-expanded mesenchymal stromal cell therapy in the treatment of 4 types of inflammatory arthritis: A systematic review and meta-analysis of 36 randomized controlled trials\" was cited in clinical trial protocols submitted to the United States Food and Drug Administration (FDA) and the Japanese Ministry of Health, Labour and Welfare (MHLW), document number CNL-RA-001(Clinical Trial Protocol for the Treatment of Rheumatoid Arthritis: CNL-RA-001). Based on this evidence, these regulatory agencies developed commercial clinical trials for mesenchymal stromal cell therapy products targeting rheumatoid arthritis.",
       "image": "assets/honors/h047.webp",
-      "link": "https://www.google.com/search?q=The%20paper%20%22Efficacy%20and%20safety%20of%20culture-expanded%20mesenchymal%20stromal%20cell%20therapy%20in%20the%20treatment%20of%204%20types%20of%20inflammatory%20arthritis%3A%20A%20systematic%20review%20and%20meta-analysis%20of%2036%20randomized%20controlled%20trials%22%20was%20cited%20in%20clin",
-      "linkLabel": "相关记录检索"
+      "link": "https://www.clonell.com/",
+      "linkLabel": "方案发布方",
+      "impactType": "临床试验方案 · CV 记录",
+      "impactEvidence": "CV 记载该方案引用及 FDA / MHLW 提交信息。原方案链接当前不可访问，引用及监管提交状态尚待独立核对。"
     },
     {
       "id": "h048",
@@ -1004,7 +1008,9 @@
       "raw": "The paper \"Efficacy and safety of gut microbiota-based therapies in autoimmune and rheumatic diseases: a systematic review and meta-analysis of 80 randomized controlled trials\" was cited by Vegamega, an Italian commercial probiotic company, in their probiotic product guide (https://vegamega.it/guida-ai-probiotici-cosa-sono-come-sceglierli). Based on this evidence, Vegamega developed commercial probiotic supplement products targeting autoimmune diseases.",
       "image": "assets/honors/h051.webp",
       "link": "https://vegamega.it/guida-ai-probiotici-cosa-sono-come-sceglierli",
-      "linkLabel": "原始记录链接"
+      "linkLabel": "指南来源",
+      "impactType": "商业健康指南",
+      "impactEvidence": "参考文献第 4 条。原文列出该论文及 BMC Medicine 链接。"
     },
     {
       "id": "h052",
@@ -1027,7 +1033,9 @@
       "raw": "The paper \"Efficacy and safety of dietary polyphenol supplementation in the treatment of non-alcoholic fatty liver disease: A systematic review and meta-analysis\" was cited by the Institute for Functional Medicine (IFM), a commercial medical education organization, in their clinical guidelines on the importance of digestion in chronic disease (https://www.ifm.org/articles/importance-digestion-chronic-disease). Based on this evidence, IFM developed commercial polyphenol supplementation treatment protocols and clinical training programs for fatty liver disease.",
       "image": "assets/honors/h053.webp",
       "link": "https://www.ifm.org/articles/importance-digestion-chronic-disease",
-      "linkLabel": "原始记录链接"
+      "linkLabel": "机构原文",
+      "impactType": "医学教育资料",
+      "impactEvidence": "参考文献第 13 条。机构原文列出该论文完整引文与 DOI。"
     },
     {
       "id": "h054",
@@ -1038,7 +1046,9 @@
       "raw": "The paper \"Efficacy and safety of dietary polyphenol supplementation in the treatment of non-alcoholic fatty liver disease: A systematic review and meta-analysis\" was cited by Ribbon Checkup, a health technology company, in their liver health supplement guide (https://ribboncheckup.com/blogs/liver-health/best-supplements-for-fatty-liver). Based on this evidence, Ribbon Checkup developed commercial polyphenol-based dietary supplement products for non-alcoholic fatty liver disease.",
       "image": "assets/honors/h054.webp",
       "link": "https://ribboncheckup.com/blogs/liver-health/best-supplements-for-fatty-liver",
-      "linkLabel": "原始记录链接"
+      "linkLabel": "来源页面",
+      "impactType": "商业健康指南 · CV 记录",
+      "impactEvidence": "CV 记载该健康指南引用；来源页面已定位，具体引用位置尚待核对。"
     },
     {
       "id": "h055",
@@ -1049,7 +1059,9 @@
       "raw": "The paper \"Efficacy and safety of dietary polyphenol supplementation in the treatment of non-alcoholic fatty liver disease: A systematic review and meta-analysis\" was cited by Heal Your Nervous System, a commercial health platform, in their polyphenol-rich foods and supplements guide (https://healyournervoussystem.com/polyphenol-rich-foods-and-supplements/). Based on this evidence, this platform developed and promoted commercial functional food and supplement products rich in polyphenols.",
       "image": "assets/honors/h055.webp",
       "link": "https://healyournervoussystem.com/polyphenol-rich-foods-and-supplements/",
-      "linkLabel": "原始记录链接"
+      "linkLabel": "指南来源",
+      "impactType": "健康教育指南",
+      "impactEvidence": "参考文献第 1 条。原文列出该论文完整引文与 DOI。"
     },
     {
       "id": "h056",
@@ -1103,8 +1115,10 @@
       "subject": "An open evidence review book with a botanical polyphenol branch and a polished magnifying lens",
       "raw": "“Efficacy and safety of dietary polyphenol supplementation in the treatment of non-alcoholic fatty liver disease: a systematic review and meta-analysis. Frontiers in Immunology, 13, 949746.” Cited by the Examine (Association) Guidelines",
       "image": "assets/honors/h060.webp",
-      "link": "https://www.google.com/search?q=%E2%80%9CEfficacy%20and%20safety%20of%20dietary%20polyphenol%20supplementation%20in%20the%20treatment%20of%20non-alcoholic%20fatty%20liver%20disease%3A%20a%20systematic%20review%20and%20meta-analysis.%20Frontiers%20in%20Immunology%2C%2013%2C%20949746.%E2%80%9D%20Cited%20by%20the%20Examine%20(Association)%20Guid",
-      "linkLabel": "相关记录检索"
+      "link": "https://examine.com/",
+      "linkLabel": "Examine 官网",
+      "impactType": "营养证据指南 · CV 记录",
+      "impactEvidence": "CV 记载为 Examine Guidelines 引用；具体指南条目与引用位置尚待核对。"
     },
     {
       "id": "h061",
@@ -1114,8 +1128,10 @@
       "subject": "A medical book, globe and small intestinal anatomy engraving in a laurel frame",
       "raw": "“Safety and efficacy of fecal microbiota transplantation for autoimmune diseases and autoinflammatory diseases: A systematic review and meta-analysis. Frontiers in Immunology, 13, 944387.” Cited by World Gastroenterology Organisation “Diving Beyond the Surface: Ethical Frontiers of Fecal Microbiota Transplantation in the Pediatric Population”",
       "image": "assets/honors/h061.webp",
-      "link": "https://www.google.com/search?q=%E2%80%9CSafety%20and%20efficacy%20of%20fecal%20microbiota%20transplantation%20for%20autoimmune%20diseases%20and%20autoinflammatory%20diseases%3A%20A%20systematic%20review%20and%20meta-analysis.%20Frontiers%20in%20Immunology%2C%2013%2C%20944387.%E2%80%9D%20Cited%20by%20World%20Gastroenterology%20Organisat",
-      "linkLabel": "相关记录检索"
+      "link": "https://www.worldgastroenterology.org/publications/e-wgn/e-wgn-expert-point-of-view-articles-collection/diving-beyond-the-surface-ethical-frontiers-of-fecal-microbiota-transplantation-in-the-pediatric-population",
+      "linkLabel": "WGO 原文",
+      "impactType": "国际学会专家文献",
+      "impactEvidence": "已核对 WGO 专家文献中的参考文献引用。"
     },
     {
       "id": "h062",
@@ -1125,8 +1141,10 @@
       "subject": "A finely etched joint and an open clinical guideline volume, laurel flourish, no official logos",
       "raw": "“Efficacy and safety of gut microbiota-based therapies in autoimmune and rheumatic diseases: a systematic review and meta-analysis of 80 randomized controlled trials. BMC Medicine. 2024;22:110. ” Cited in the British Society for Rheumatology’s 2026 clinical guideline on inflammatory arthritis pain management (Reference 156).",
       "image": "assets/honors/h062.webp",
-      "link": "https://www.google.com/search?q=%E2%80%9CEfficacy%20and%20safety%20of%20gut%20microbiota-based%20therapies%20in%20autoimmune%20and%20rheumatic%20diseases%3A%20a%20systematic%20review%20and%20meta-analysis%20of%2080%20randomized%20controlled%20trials.%20BMC%20Medicine.%202024%3B22%3A110.%20%E2%80%9D%20Cited%20in%20the%20British%20Society%20for%20R",
-      "linkLabel": "相关记录检索"
+      "link": "https://doi.org/10.1093/rheumatology/keag320",
+      "linkLabel": "指南原文",
+      "impactType": "临床指南 · 2026",
+      "impactEvidence": "参考文献第 156 条。已核对出版社登记的参考文献及论文 DOI。"
     },
     {
       "id": "h063",
@@ -1814,6 +1832,143 @@
         }
       ],
       "note": "此项为专题电子书收录，与其他书籍对文章的参考文献引用分列。"
+    }
+  ],
+  "clinicalImpact": [
+    {
+      "id": "bsr",
+      "honor": "h062",
+      "paper": "p18",
+      "group": "guidance",
+      "organization": "British Society for Rheumatology · BSR",
+      "title": "The 2026 British Society for Rheumatology guideline for pain management in people with inflammatory arthritis",
+      "type": "临床指南 · 2026",
+      "url": "https://doi.org/10.1093/rheumatology/keag320",
+      "sourceLabel": "指南原文",
+      "evidence": "参考文献第 156 条。已核对出版社登记的参考文献及论文 DOI。",
+      "verified": true,
+      "image": "assets/honors/h062.webp",
+      "sourceLine": 277
+    },
+    {
+      "id": "ifm",
+      "honor": "h053",
+      "paper": "p12",
+      "group": "guidance",
+      "organization": "The Institute for Functional Medicine · IFM",
+      "title": "How Do Proper Nutrition & Digestion Influence Chronic Disease?",
+      "type": "医学教育资料",
+      "url": "https://www.ifm.org/articles/importance-digestion-chronic-disease",
+      "sourceLabel": "机构原文",
+      "evidence": "参考文献第 13 条。机构原文列出该论文完整引文与 DOI。",
+      "verified": true,
+      "image": "assets/honors/h053.webp",
+      "sourceLine": 268
+    },
+    {
+      "id": "examine",
+      "honor": "h060",
+      "paper": "p12",
+      "group": "guidance",
+      "organization": "Examine",
+      "title": "Examine Guidelines · 多酚补充与非酒精性脂肪肝研究引用",
+      "type": "营养证据指南 · CV 记录",
+      "url": "https://examine.com/",
+      "sourceLabel": "Examine 官网",
+      "evidence": "CV 记载为 Examine Guidelines 引用；具体指南条目与引用位置尚待核对。",
+      "verified": false,
+      "image": "assets/honors/h060.webp",
+      "sourceLine": 275
+    },
+    {
+      "id": "wgo",
+      "honor": "h061",
+      "paper": "p13",
+      "group": "guidance",
+      "organization": "World Gastroenterology Organisation · WGO",
+      "title": "Diving Beyond the Surface: Ethical Frontiers of Fecal Microbiota Transplantation in the Pediatric Population",
+      "type": "国际学会专家文献",
+      "url": "https://www.worldgastroenterology.org/publications/e-wgn/e-wgn-expert-point-of-view-articles-collection/diving-beyond-the-surface-ethical-frontiers-of-fecal-microbiota-transplantation-in-the-pediatric-population",
+      "sourceLabel": "WGO 原文",
+      "evidence": "已核对 WGO 专家文献中的参考文献引用。",
+      "verified": true,
+      "image": "assets/honors/h061.webp",
+      "sourceLine": 276
+    },
+    {
+      "id": "hyns",
+      "honor": "h055",
+      "paper": "p12",
+      "group": "guidance",
+      "organization": "Heal Your Nervous System · HYNS",
+      "title": "Top Polyphenol-Rich Foods and Supplements",
+      "type": "健康教育指南",
+      "url": "https://healyournervoussystem.com/polyphenol-rich-foods-and-supplements/",
+      "sourceLabel": "指南来源",
+      "evidence": "参考文献第 1 条。原文列出该论文完整引文与 DOI。",
+      "verified": true,
+      "image": "assets/honors/h055.webp",
+      "sourceLine": 270
+    },
+    {
+      "id": "ribbon",
+      "honor": "h054",
+      "paper": "p12",
+      "group": "guidance",
+      "organization": "Ribbon Checkup",
+      "title": "Best Supplements for Fatty Liver",
+      "type": "商业健康指南 · CV 记录",
+      "url": "https://ribboncheckup.com/blogs/liver-health/best-supplements-for-fatty-liver",
+      "sourceLabel": "来源页面",
+      "evidence": "CV 记载该健康指南引用；来源页面已定位，具体引用位置尚待核对。",
+      "verified": false,
+      "image": "assets/honors/h054.webp",
+      "sourceLine": 269
+    },
+    {
+      "id": "vegamega",
+      "honor": "h051",
+      "paper": "p18",
+      "group": "guidance",
+      "organization": "Vegamega",
+      "title": "Probiotici e prebiotici per la salute del microbiota",
+      "type": "商业健康指南",
+      "url": "https://vegamega.it/guida-ai-probiotici-cosa-sono-come-sceglierli",
+      "sourceLabel": "指南来源",
+      "evidence": "参考文献第 4 条。原文列出该论文及 BMC Medicine 链接。",
+      "verified": true,
+      "image": "assets/honors/h051.webp",
+      "sourceLine": 266
+    },
+    {
+      "id": "clinicaltrials",
+      "honor": "h038",
+      "paper": "p3",
+      "group": "trials",
+      "organization": "ClinicalTrials.gov",
+      "title": "NCT06979271 · Telitacicept Combined With Tofacitinib for Refractory Rheumatoid Arthritis",
+      "type": "临床试验注册记录",
+      "url": "https://clinicaltrials.gov/study/NCT06979271",
+      "sourceLabel": "注册研究与参考文献",
+      "evidence": "已核对注册记录的参考文献：Journal of Autoimmunity 148, 103291；PMID 39146891。",
+      "verified": true,
+      "image": "assets/honors/h038.webp",
+      "sourceLine": 252
+    },
+    {
+      "id": "cnl-ra",
+      "honor": "h047",
+      "paper": "p6",
+      "group": "trials",
+      "organization": "CNL-RA-001 · Clonell",
+      "title": "Clinical Trial Protocol for the Treatment of Rheumatoid Arthritis: CNL-RA-001",
+      "type": "临床试验方案 · CV 记录",
+      "url": "https://www.clonell.com/",
+      "sourceLabel": "方案发布方",
+      "evidence": "CV 记载该方案引用及 FDA / MHLW 提交信息。原方案链接当前不可访问，引用及监管提交状态尚待独立核对。",
+      "verified": false,
+      "image": "assets/honors/h047.webp",
+      "sourceLine": 261
     }
   ]
 }
