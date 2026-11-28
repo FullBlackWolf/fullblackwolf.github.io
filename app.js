@@ -60,18 +60,40 @@
     const endpoint='https://countapi.mileshilliard.com/api/v1/';
     const counterKey='fullblackwolf_dr_dorr_home_love_20261128_9b8e21';
     let total=-1;
+    let pendingHearts=0;
+    function heartBubbles(event){
+      if(!effects||reduced)return;
+      let layer=document.querySelector('.heart-bubble-layer');
+      if(!layer){layer=document.createElement('div');layer.className='heart-bubble-layer';layer.setAttribute('aria-hidden','true');body.appendChild(layer);}
+      const rect=loveButton.getBoundingClientRect(),x=event.clientX||rect.left+rect.width/2,y=event.clientY||rect.top+rect.height/2;
+      const colors=['#ffb0ce','#f26ca6','#f9cee0','#ff8bbb','#edc680','#fbe5ee'];
+      const amount=innerWidth<760?42:68;
+      while(layer.children.length>180)layer.firstElementChild.remove();
+      for(let i=0;i<amount;i++){
+        const bubble=document.createElement('span');bubble.className='heart-bubble';
+        bubble.innerHTML='<svg viewBox="0 0 32 32"><path d="M16 28S3 20 3 11a7 7 0 0 1 13-3 7 7 0 0 1 13 3c0 9-13 17-13 17Z"/></svg>';
+        bubble.style.left=x+'px';bubble.style.top=y+'px';bubble.style.color=colors[i%colors.length];
+        bubble.style.width=(10+Math.random()*29)+'px';
+        bubble.style.setProperty('--drift',((Math.random()-.5)*Math.min(innerWidth*.85,650))+'px');
+        bubble.style.setProperty('--rise',(-180-Math.random()*450)+'px');
+        bubble.style.setProperty('--spin',((Math.random()-.5)*160)+'deg');
+        bubble.style.setProperty('--delay',(i<18?Math.random()*150:Math.random()*1500)+'ms');
+        bubble.style.setProperty('--duration',(1500+Math.random()*1600)+'ms');
+        layer.appendChild(bubble);setTimeout(()=>bubble.remove(),5000);
+      }
+    }
     function showCount(count){if(!Number.isSafeInteger(count)||count<0)throw Error('Invalid shared count');total=Math.max(total,count);output.value=new Intl.NumberFormat('zh-CN').format(total);}
     async function heartRequest(action){const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),12000);try{const response=await fetch(endpoint+action+'/'+counterKey+'?t='+Date.now(),{mode:'cors',credentials:'omit',cache:'no-store',signal:controller.signal});if(!response.ok)throw Error('Counter unavailable');const data=await response.json();showCount(Number(data.value));}finally{clearTimeout(timeout);}}
     async function refreshHearts(){try{await heartRequest('get');if(status.dataset.failed==='true'){status.textContent='所有访客共享的主页爱心统计';delete status.dataset.failed;}}catch{if(total<0){status.textContent='统计暂未连接，点击爱心可重试';status.dataset.failed='true';}}}
-    loveButton.addEventListener('click',async()=>{
-      if(loveButton.disabled)return;
-      loveButton.disabled=true;loveButton.setAttribute('aria-busy','true');
+    loveButton.addEventListener('click',async event=>{
+      heartBubbles(event);
+      pendingHearts++;loveButton.setAttribute('aria-busy','true');
       loveButton.classList.remove('heart-pop');void loveButton.offsetWidth;loveButton.classList.add('heart-pop');
       status.textContent='正在送出爱心…';
       try{await heartRequest('hit');status.textContent='收到啦！多尔用毛茸茸的爪子接住了你的爱心 ♡';delete status.dataset.failed;
         if(effects){document.querySelectorAll('.mascot').forEach(m=>m.classList.add('qaq'));setTimeout(()=>document.querySelectorAll('.mascot').forEach(m=>m.classList.remove('qaq')),1900);}
       }catch{status.textContent='网络暂时未返回结果，正在重新读取统计…';status.dataset.failed='true';await refreshHearts();}
-      finally{loveButton.disabled=false;loveButton.removeAttribute('aria-busy');}
+      finally{pendingHearts--;if(!pendingHearts)loveButton.removeAttribute('aria-busy');}
     });
     refreshHearts();
     document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshHearts();});
