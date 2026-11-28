@@ -1,0 +1,1819 @@
+{
+  "publicationLegend": "HONOR CAS Q1(Top 5% Journals) .1(WOS Q1,>8). .2(WOS Q2 / CS Q1, IF 5–8 / CiteScore >10). .3(Q3, 3-5). .4(Other / CA / Q4, < 3). Special",
+  "publications": [
+    {
+      "id": "p1",
+      "sourceLine": 92,
+      "section": "articles",
+      "raw": "Chen, J.*, Chen, Z., Li, C., Yang, K., Li, X., Jiang, J., ... & Li, Y. (2023). Preprocessing and pattern recognition for Single-Lead cardiac dynamic model. Biomedical Signal Processing and Control, 82, 104544. JCR Q2, JCI Q1, 2026 IF = 5.7 Elsevier Certificated paper",
+      "title": "Preprocessing and pattern recognition for Single-Lead cardiac dynamic model",
+      "year": "2023",
+      "kind": "published",
+      "tags": [
+        "JCR Q2",
+        "JCI Q1",
+        "2026 IF = 5.7",
+        "Elsevier Certificated paper"
+      ]
+    },
+    {
+      "id": "p2",
+      "sourceLine": 93,
+      "section": "articles",
+      "raw": "Zeng, L., Yang, K., Yu, G., Hao, W., Zhu, X., Ge, A., ... & Chen, J.*, Sun, L. (2024). Advances in research on immunocyte iron metabolism, ferroptosis, and their regulatory roles in autoimmune and autoinflammatory diseases. Nature - Cell Death & Disease, 15, 481. CAS Q1, JCR Q1, JCI Q1, 2026 IF = 12",
+      "title": "Advances in research on immunocyte iron metabolism, ferroptosis, and their regulatory roles in autoimmune and autoinflammatory diseases",
+      "year": "2024",
+      "kind": "published",
+      "tags": [
+        "CAS Q1",
+        "JCR Q1",
+        "JCI Q1",
+        "2026 IF = 12"
+      ]
+    },
+    {
+      "id": "p3",
+      "sourceLine": 94,
+      "section": "articles",
+      "raw": "Yang, K., ... & Chen, J*. Telitacicept: a Novel Horizon in Targeting Autoimmunity and Rheumatic Diseases. Journal of Autoimmunity, Volume 148, September 2024, 103291 CAS Q1, JCR Q1, JCI Q1, 2023  IF = 13,2026 Self-citation rate < 1%",
+      "title": "Telitacicept: a Novel Horizon in Targeting Autoimmunity and Rheumatic Diseases",
+      "year": "2024",
+      "kind": "published",
+      "tags": [
+        "CAS Q1",
+        "JCR Q1",
+        "JCI Q1",
+        "2023  IF = 13",
+        "2026 Self-citation rate < 1%"
+      ]
+    },
+    {
+      "id": "p4",
+      "sourceLine": 95,
+      "section": "articles",
+      "raw": "Chen, J.*,  Chen, Z., Sun, T., Jiang, E., Liu, K., Nong, Y., ... & Carll, A. P. (2025). TOGGLE delineates fate and function within individual cell types via single-cell transcriptomics. bioRxiv",
+      "title": "TOGGLE delineates fate and function within individual cell types via single-cell transcriptomics",
+      "year": "2025",
+      "kind": "preprint",
+      "tags": []
+    },
+    {
+      "id": "p5",
+      "sourceLine": 96,
+      "section": "articles",
+      "raw": "Huang, C., Yuan, T., & Chen, J. (2024). Differential confocal effective measurement region extraction method based on dual measurement. Measurement Science and Technology (Formerly known as Journal of Physics E), 35(10), 105007. JCR Q1, JCI Q1, IF = 3.7",
+      "title": "Differential confocal effective measurement region extraction method based on dual measurement",
+      "year": "2024",
+      "kind": "published",
+      "tags": [
+        "JCR Q1",
+        "JCI Q1",
+        "IF = 3.7"
+      ]
+    },
+    {
+      "id": "p6",
+      "sourceLine": 97,
+      "section": "articles",
+      "raw": "Zeng, L., Yang, K., Yu, G., Chen, J**., Long, Z., Xiang, W., ... & Sun, L. (2024, June). Efficacy and safety of culture-expanded mesenchymal stromal cell therapy in the treatment of 4 types of inflammatory arthritis: a systematic review and meta-analysis of 36 randomized controlled trials. In Seminars in Arthritis and Rheumatism (p. 152498). WB Saunders. JCR Q2, JCI Q1, 2023 IF = 5, Cited in clinical trial protocols of FDA & MHLW",
+      "title": "Efficacy and safety of culture-expanded mesenchymal stromal cell therapy in the treatment of 4 types of inflammatory arthritis: a systematic review and meta-analysis of 36 randomized controlled trials",
+      "year": "2024",
+      "kind": "published",
+      "tags": [
+        "JCR Q2",
+        "JCI Q1",
+        "2023 IF = 5",
+        "Cited in clinical trial protocols of FDA & MHLW"
+      ]
+    },
+    {
+      "id": "p7",
+      "sourceLine": 98,
+      "section": "articles",
+      "raw": "Yang, K., Wu, L., Zeng, L., Xiang, W., Chen, J., Yan, Y., ... & Liu, H. (2024). Exploring the effect of Gouqi Nuzhen Liuhe Decoction on the PI3K/mTOR Signaling Pathway for Premature Ovarian Insufficiency based on system pharmacology. Cell Press - Heliyon. 2023 JCR Q1, 2023 JCI Q2 2023 IF = 4",
+      "title": "Exploring the effect of Gouqi Nuzhen Liuhe Decoction on the PI3K/mTOR Signaling Pathway for Premature Ovarian Insufficiency based on system pharmacology",
+      "year": "2024",
+      "kind": "published",
+      "tags": [
+        "JCR Q1",
+        "JCI Q2",
+        "2023 IF = 4"
+      ]
+    },
+    {
+      "id": "p8",
+      "sourceLine": 99,
+      "section": "articles",
+      "raw": "Ao, H., Zhai, E., Jiang, L., Yang, K., Deng, Y., Guo, X., ... & Chen, J.* (2024). Real-Time Cardiac Abnormality Monitoring and Nursing for Patient using Electrocardiographic Signals. Cardiology, 1-11. JCR Q3, JCI Q3, IF = 1.9",
+      "title": "Real-Time Cardiac Abnormality Monitoring and Nursing for Patient using Electrocardiographic Signals",
+      "year": "2024",
+      "kind": "published",
+      "tags": [
+        "JCR Q3",
+        "JCI Q3",
+        "IF = 1.9"
+      ]
+    },
+    {
+      "id": "p9",
+      "sourceLine": 100,
+      "section": "articles",
+      "raw": "Zhang, T., Luo, L., He, Q., Xiao, S., Li, Y., Chen, J., ... (2023). Research Advances on Molecule Mechanism and Natural Product Therapy of Iron Metabolism in Heart Failure, European Journal of Medical Research JCR Q2, JCI Q2, 2022 IF = 5,",
+      "title": "Research Advances on Molecule Mechanism and Natural Product Therapy of Iron Metabolism in Heart Failure",
+      "year": "2023",
+      "kind": "published",
+      "tags": [
+        "JCR Q2",
+        "JCI Q2",
+        "2022 IF = 5"
+      ]
+    },
+    {
+      "id": "p10",
+      "sourceLine": 101,
+      "section": "articles",
+      "raw": "Ge, A., He, Q., Zhao, Da., Li, Y., Chen, J., Deng, Y., Xiang, W., Fan, H., Wu, S., Liu, L., Wang, Y., Li, Y. (2023). Mechanism of ferroptosis in breast cancer and research progress of natural compounds regulating ferroptosis, Journal of Cellular and Molecular Medicine. Wiley Top Viewed Article Recognition 2023 JCR Q2, JCI Q2, 2023 IF = 5.3",
+      "title": "Mechanism of ferroptosis in breast cancer and research progress of natural compounds regulating ferroptosis",
+      "year": "2023",
+      "kind": "published",
+      "tags": [
+        "Wiley Top Viewed Article Recognition 2023",
+        "JCR Q2",
+        "JCI Q2",
+        "2023 IF = 5.3"
+      ]
+    },
+    {
+      "id": "p11",
+      "sourceLine": 102,
+      "section": "articles",
+      "raw": "Deng, Y., Li, Z., & Chen, J*. (2023). Interdisciplinary Trends in the Reintegration of Organisms with Perceptron Units. Journal of Data Science and Intelligent Systems. The 8th International Conference on Data Science and Machine Learning. CiteScore Q1, CiteScore = 13.6",
+      "title": "Interdisciplinary Trends in the Reintegration of Organisms with Perceptron Units",
+      "year": "2023",
+      "kind": "published",
+      "tags": [
+        "CiteScore Q1",
+        "CiteScore = 13.6"
+      ]
+    },
+    {
+      "id": "p12",
+      "sourceLine": 103,
+      "section": "articles",
+      "raw": "Yang, K., Chen, J*., Zhang, T., Yuan, X., Ge, A., Wang, S., ... & Ge, J. (2022). Efficacy and safety of dietary polyphenol supplementation in the treatment of non-alcoholic fatty liver disease: a systematic review and meta-analysis. Frontiers in Immunology, 13, 949746. JCR Q1, JCI Q1, 2022 IF = 8.8 Cited by the Institute for Functional Medicine (IFM) clinical guidelines, Cited by Ribbon Checku products evidence, Cited by Heal Your Nervous System(HYNS) clinical guideline",
+      "title": "Efficacy and safety of dietary polyphenol supplementation in the treatment of non-alcoholic fatty liver disease: a systematic review and meta-analysis",
+      "year": "2022",
+      "kind": "published",
+      "tags": [
+        "JCR Q1",
+        "JCI Q1",
+        "2022 IF = 8.8",
+        "Cited by the Institute for Functional Medicine (IFM) clinical guidelines",
+        "Cited by Ribbon Checku products evidence",
+        "Cited by Heal Your Nervous System(HYNS) clinical guideline"
+      ]
+    },
+    {
+      "id": "p13",
+      "sourceLine": 104,
+      "section": "articles",
+      "raw": "Zeng, L., Deng, Y., Yang, K., Chen, J.**, He, Q., & Chen, H. (2022). Safety and efficacy of fecal microbiota transplantation for autoimmune diseases and autoinflammatory diseases: A systematic review and meta-analysis. Frontiers in Immunology, 13, 944387. Cited in 2 Textbook JCR Q1, JCI Q1, 2022 IF = 8.8, indexed in the University of Oulu institutional repository, indexed in Europe PMC (developed by EMBL-EBI/NLM/WHO), indexed in Edinburgh Research Archive, Cited by World Gastroenterology Organization",
+      "title": "Safety and efficacy of fecal microbiota transplantation for autoimmune diseases and autoinflammatory diseases: A systematic review and meta-analysis",
+      "year": "2022",
+      "kind": "published",
+      "tags": [
+        "Cited in 2 Textbook",
+        "JCR Q1",
+        "JCI Q1",
+        "2022 IF = 8.8",
+        "indexed in the University of Oulu institutional repository",
+        "indexed in Europe PMC (developed by EMBL-EBI/NLM/WHO)",
+        "indexed in Edinburgh Research Archive",
+        "Cited by World Gastroenterology Organization"
+      ]
+    },
+    {
+      "id": "p14",
+      "sourceLine": 105,
+      "section": "articles",
+      "raw": "Li, J., Peng, Y., Cheng, Z., Li, Y., Fan, J., & Chen, J*. (2022). Prediction and Analysis on Short-term Load of Power System Based on LSTM. Meteorological and Environmental Research, 13(4), 116-124.",
+      "title": "Prediction and Analysis on Short-term Load of Power System Based on LSTM",
+      "year": "2022",
+      "kind": "published",
+      "tags": []
+    },
+    {
+      "id": "p15",
+      "sourceLine": 106,
+      "section": "articles",
+      "raw": "Zeng, L., He, Q., Deng, Y., Li, Y., Fan, Chen, J**. (2022). Efficacy and safety of iguratimod in the treatment of rheumatic and autoimmune diseases: a meta-analysis and systematic review of 84 randomized controlled trials, Frontiers in Pharmacology, 19, 128-141. JCR Q1, JCI Q1, 2022 IF = 6",
+      "title": "Efficacy and safety of iguratimod in the treatment of rheumatic and autoimmune diseases: a meta-analysis and systematic review of 84 randomized controlled trials",
+      "year": "2022",
+      "kind": "published",
+      "tags": [
+        "JCR Q1",
+        "JCI Q1",
+        "2022 IF = 6"
+      ]
+    },
+    {
+      "id": "p16",
+      "sourceLine": 107,
+      "section": "articles",
+      "raw": "Yuwei, L., Chen, J.*, Liuting, Z., Kailin, Y., Peng, Y., & Xueyong, L. (2022). A Novel Spatial Search Algorithm for Computing Potentially Transcribed Gene Combinations: A Molecular Biology Network for Behcet's Disease as an Example. International Conference on Computational Intelligence and Communication System. ICCICS’ 2024",
+      "title": "A Novel Spatial Search Algorithm for Computing Potentially Transcribed Gene Combinations: A Molecular Biology Network for Behcet's Disease as an Example",
+      "year": "2022",
+      "kind": "published",
+      "tags": []
+    },
+    {
+      "id": "p17",
+      "sourceLine": 108,
+      "section": "articles",
+      "raw": "Chen, J., Liao, D., Yuan, T., Wang, J., Tang, J., He, X., & Jiang, J. (2020). Carbon emission cycle and literature measurement of carbon fiber vehicles. Meteorological and Environmental Research, 11(6), 60-72. CA (Chemical Abstracts Service)",
+      "title": "Carbon emission cycle and literature measurement of carbon fiber vehicles",
+      "year": "2020",
+      "kind": "published",
+      "tags": [
+        "CA (Chemical Abstracts Service)"
+      ]
+    },
+    {
+      "id": "p18",
+      "sourceLine": 109,
+      "section": "articles",
+      "raw": "Zeng, L., Yang, K., He, Q. et al. Efficacy and safety of gut microbiota-based therapies in autoimmune and rheumatic diseases: a systematic review and meta-analysis of 80 randomized controlled trials. BMC Med 22, 110 (2024). CAS Q1, Cited in 3 Textbook. JCR Q1, JCI Q1, 2023 IF = 9.3 Used as Vegamega(Italian) products evidence, Cited in the British Society for Rheumatology’s 2026 clinical guideline",
+      "title": "Efficacy and safety of gut microbiota-based therapies in autoimmune and rheumatic diseases: a systematic review and meta-analysis of 80 randomized controlled trials",
+      "year": "2024",
+      "kind": "published",
+      "tags": [
+        "CAS Q1",
+        "Cited in 3 Textbook",
+        "JCR Q1",
+        "JCI Q1",
+        "2023 IF = 9.3",
+        "Used as Vegamega(Italian) products evidence",
+        "Cited in the British Society for Rheumatology’s 2026 clinical guideline"
+      ]
+    },
+    {
+      "id": "p19",
+      "sourceLine": 110,
+      "section": "articles",
+      "raw": "Long, Z., Zeng, L., Yang, K., Chen, J*., Luo, Y., Dai, C. C., ... & Sun, L. (2024). A systematic review and meta-analysis of the efficacy and safety of iguratimod in the treatment of inflammatory arthritis and degenerative arthritis. Frontiers in Pharmacology, 15, 1440584. JCR Q1, JCI Q1, 2023 IF = 5.6 Inclusion in Frontiers Research Topic e-TextBook",
+      "title": "A systematic review and meta-analysis of the efficacy and safety of iguratimod in the treatment of inflammatory arthritis and degenerative arthritis",
+      "year": "2024",
+      "kind": "published",
+      "tags": [
+        "JCR Q1",
+        "JCI Q1",
+        "2023 IF = 5.6",
+        "Inclusion in Frontiers Research Topic e-TextBook"
+      ]
+    },
+    {
+      "id": "p20",
+      "sourceLine": 111,
+      "section": "articles",
+      "raw": "Zhang, T., Luo, L., He, Q., Xiao, S., Li, Y., Chen, J., ... & Ge, Q. (2024). Research advances on molecular mechanism and natural product therapy of iron metabolism in heart failure. European Journal of Medical Research, 29(1), 253. JCR Q2, JCI Q2, 2023 IF = 4.2",
+      "title": "Research advances on molecular mechanism and natural product therapy of iron metabolism in heart failure",
+      "year": "2024",
+      "kind": "published",
+      "tags": [
+        "JCR Q2",
+        "JCI Q2",
+        "2023 IF = 4.2"
+      ]
+    },
+    {
+      "id": "p21",
+      "sourceLine": 112,
+      "section": "articles",
+      "raw": "Ge, A., Xiang, W., Li, Y., Zhao, D., Chen, J., Daga, P., ... & Xiao, W. (2024). Broadening horizons: the multifaceted role of ferroptosis in breast cancer. Frontiers in Immunology, 15, 1455741. JCR Q1, JCI Q1, IF = 7 Research Topic Impact Recognition",
+      "title": "Broadening horizons: the multifaceted role of ferroptosis in breast cancer",
+      "year": "2024",
+      "kind": "published",
+      "tags": [
+        "JCR Q1",
+        "JCI Q1",
+        "IF = 7",
+        "Research Topic Impact Recognition"
+      ]
+    },
+    {
+      "id": "p22",
+      "sourceLine": 113,
+      "section": "articles",
+      "raw": "Zhao, D., Ge, A., Yan, C., Liu, X., Yang, K., Yan, Y., ... & Cao, H. (2025). T helper cell 17/regulatory T cell balance regulates ulcerative colitis and the therapeutic role of natural plant components: a review. Frontiers in Medicine, 11, 1502849. JCR Q1, JCI Q1, IF = 3.6 500 Downloads Milestone Recognition, Research Topic Impact Recognition",
+      "title": "T helper cell 17/regulatory T cell balance regulates ulcerative colitis and the therapeutic role of natural plant components: a review",
+      "year": "2025",
+      "kind": "published",
+      "tags": [
+        "JCR Q1",
+        "JCI Q1",
+        "IF = 3.6",
+        "500 Downloads Milestone Recognition",
+        "Research Topic Impact Recognition"
+      ]
+    },
+    {
+      "id": "p23",
+      "sourceLine": 114,
+      "section": "articles",
+      "raw": "Infection-Triggered Multiple Organ Dysfunction Syndrome as the Initial Presentation of Undiagnosed Turner Syndrome in an 11-Year-Old Girl Zhang T, …, Chen J, Zhan X, Wang M, Wu Z, Zhou Y, Ge L - Frontiers in Medicine, 2026 JCR Q1, JCI Q1, IF = 3.6",
+      "title": "Infection-Triggered Multiple Organ Dysfunction Syndrome as the Initial Presentation of Undiagnosed Turner Syndrome in an 11-Year-Old Girl",
+      "year": "2026",
+      "kind": "published",
+      "tags": [
+        "JCR Q1",
+        "JCI Q1",
+        "IF = 3.6"
+      ]
+    },
+    {
+      "id": "p24",
+      "sourceLine": 115,
+      "section": "articles",
+      "raw": "NLRP3 inflammasome in cardiovascular diseases: molecular mechanisms and advances in targeted drug research, T Zhang, L Luo, K Yang, H Liu, S Xiao, M Wang… - Frontiers in Immunology, 2026  JCR Q1, JCI Q1, IF = 7",
+      "title": "NLRP3 inflammasome in cardiovascular diseases: molecular mechanisms and advances in targeted drug research",
+      "year": "2026",
+      "kind": "published",
+      "tags": [
+        "JCR Q1",
+        "JCI Q1",
+        "IF = 7"
+      ]
+    },
+    {
+      "id": "p25",
+      "sourceLine": 116,
+      "section": "articles",
+      "raw": "C-reactive protein in cardiovascular disease: clinical associations, conformation-dependent biology, and therapeutic perspectives, B Gong, H Xu, H Liu, M Wang, K Yang, J Chen, X Guo… - Frontiers in Immunology, 2026 JCR Q1, JCI Q1, IF = 7",
+      "title": "C-reactive protein in cardiovascular disease: clinical associations, conformation-dependent biology, and therapeutic perspectives",
+      "year": "2026",
+      "kind": "published",
+      "tags": [
+        "JCR Q1",
+        "JCI Q1",
+        "IF = 7"
+      ]
+    },
+    {
+      "id": "p26",
+      "sourceLine": 117,
+      "section": "articles",
+      "raw": "Iron metabolism and ferroptosis in ischemic stroke and intracerebral hemorrhage: a systematic review of mechanisms and modulation by natural products, Y Yi, T Yan, G Fu, J Zeng, R Zeng, Q Yan, X Guo, Z Wu…,Junpeng Chen* - Phytomedicine, CAS Q1, JCR Q1, JCI Q1, 5 Year’s IF = 9.3",
+      "title": "Iron metabolism and ferroptosis in ischemic stroke and intracerebral hemorrhage: a systematic review of mechanisms and modulation by natural products",
+      "year": "",
+      "kind": "published",
+      "tags": [
+        "CAS Q1",
+        "JCR Q1",
+        "JCI Q1",
+        "5 Year’s IF = 9.3"
+      ]
+    },
+    {
+      "id": "p27",
+      "sourceLine": 118,
+      "section": "articles",
+      "raw": "Ferroptosis in Parkinson's disease: mechanistic links, natural products, and translational challenges, Kailin Yang, ., Junpeng Chen,.. Nature Partner Journals: Parkinson's Disease, 2027(In Proof) CAS Q1, JCR Q1, JCI Q1, 5 Year’s IF = 11.3",
+      "title": "Ferroptosis in Parkinson's disease: mechanistic links, natural products, and translational challenges",
+      "year": "2027",
+      "kind": "proof",
+      "tags": [
+        "In Proof",
+        "CAS Q1",
+        "JCR Q1",
+        "JCI Q1",
+        "5 Year’s IF = 11.3"
+      ]
+    },
+    {
+      "id": "r1",
+      "sourceLine": 123,
+      "section": "revision",
+      "raw": "Chen, J., Chen, Z., Sun, T., Jiang, E., Liu, K., Nong, Y., ... & Carll, A. P. (2025). Cell Function Graphics: TOGGLE delineates fate and function within individual cell types via single-cell transcriptomics. bioRxiv.",
+      "title": "Cell Function Graphics: TOGGLE delineates fate and function within individual cell types via single-cell transcriptomics",
+      "year": "2025",
+      "kind": "revision",
+      "tags": []
+    },
+    {
+      "id": "r2",
+      "sourceLine": 124,
+      "section": "revision",
+      "raw": "Disease-Specific Heterogeneity of Circulating C-Reactive Protein Across 24 Cardiovascular Disease Subtypes: A Cross-Sectional Study With Partial Proteomic Validation,  (In review) Frontiers in Immunology 2027",
+      "title": "Disease-Specific Heterogeneity of Circulating C-Reactive Protein Across 24 Cardiovascular Disease Subtypes: A Cross-Sectional Study With Partial Proteomic Validation",
+      "year": "2027",
+      "kind": "revision",
+      "tags": [
+        "In review"
+      ]
+    }
+  ],
+  "presentations": [
+    "Junpeng Chen, “Extracting features from complex biological data using machine learing”. The International Science Seminar Series – Session on 179, The University of Queensland, Brisbane, QLD, Australia",
+    "Chen, J. (2024). A Novel Spatial Search Algorithm for Computing Potentially Transcribed Gene Combinations: A Case Study of Behcet's Disease. Accepted for publication in Journal of Physics: Conference Series (IOP Publishing; CCICICS 2024 Proceedings). Conference: 2024 International Academic Conference on Computing Intelligence and Communication Technology, Wuhan, China, June 26–28, 2024. Paper ID: C197."
+  ],
+  "honors": [
+    {
+      "id": "h001",
+      "sourceLine": 206,
+      "category": "awards",
+      "title": "优秀团队表现奖 · Trainee Day",
+      "subject": "Silver trophy, three interlocking laurel wreaths and an anatomical heart representing a cardiovascular trainee research team",
+      "raw": "5th Annual Trainee Day Outstanding Group Performance Award University of Louisville Center for Cardiometabolic Science Awarded to: The Mint Juleps (Group 3) For outstanding group performance Date: July 28, 2025 Signed by: Dr. Steven P. Jones (Center Director), Dr. Helen E. Collins, Dr. Sophia Sears (Organizing Committee)",
+      "image": "assets/honors/h001.webp",
+      "link": "https://www.google.com/search?q=5th%20Annual%20Trainee%20Day%20Outstanding%20Group%20Performance%20Award%20University%20of%20Louisville%20Center%20for%20Cardiometabolic%20Science%20Awarded%20to%3A%20The%20Mint%20Juleps%20(Group%203)%20For%20outstanding%20group%20performance%20Date%3A%20July%2028%2C%202025%20Signed%20by%3A%20Dr.%20Stev",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h002",
+      "sourceLine": 207,
+      "category": "awards",
+      "title": "全国机械创新设计大赛二等奖",
+      "subject": "An elegant open shoe cabinet with small gears, silver prize medal and drafting compass",
+      "raw": "National Second Prize, The 9th National Undergraduate Mechanical Innovation Design Competition (Project: Intelligent Management — Multi-functional Integrated Smart Shoe Cabinet). Issued by: National Organizing Committee of the National Undergraduate Mechanical Innovation Design Competition & Ministry of Education Mechanical Teaching Guidance Committees. November 2020. Advisors: Li Jianjian, Li Changping. (South Korea, Yeungnam University).",
+      "image": "assets/honors/h002.webp",
+      "link": "https://www.google.com/search?q=National%20Second%20Prize%2C%20The%209th%20National%20Undergraduate%20Mechanical%20Innovation%20Design%20Competition%20(Project%3A%20Intelligent%20Management%20%E2%80%94%20Multi-functional%20Integrated%20Smart%20Shoe%20Cabinet).%20Issued%20by%3A%20National%20Organizing%20Committee%20of%20the%20Nat",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h003",
+      "sourceLine": 208,
+      "category": "awards",
+      "title": "湖南省“互联网+”创意组三等奖",
+      "subject": "A precision milling cutter making a fine metal component, bronze laurel and delicate electric spark",
+      "raw": "Third Prize (Creative Group), “China Construction Bank Cup” The 6th Hunan Provincial \"Internet+\" University Student Innovation and Entrepreneurship Competition (Project: Electric Discharge Machining-Assisted Milling — High-Efficiency Precision Machining of Difficult-to-Machine Metals). Issued by: Department of Education of Hunan Province. September 2, 2020. Advisors: Tae Jo Ko -학술 검색. (Director, Institute of Mechanical Technology, Yeungnam University. Division Head, Mechanical Division, National Research Foundation of Korea (NRF)).",
+      "image": "assets/honors/h003.webp",
+      "link": "https://www.google.com/search?q=Third%20Prize%20(Creative%20Group)%2C%20%E2%80%9CChina%20Construction%20Bank%20Cup%E2%80%9D%20The%206th%20Hunan%20Provincial%20%22Internet%2B%22%20University%20Student%20Innovation%20and%20Entrepreneurship%20Competition%20(Project%3A%20Electric%20Discharge%20Machining-Assisted%20Milling%20%E2%80%94%20High-Efficie",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h004",
+      "sourceLine": 209,
+      "category": "awards",
+      "title": "湖南省机械创新设计大赛二等奖",
+      "subject": "A carefully drafted assistive mobility handrail and integrated elderly care device, silver medallion",
+      "raw": "Province Second Prize, The 9th Hunan Provincial Undergraduate Mechanical Innovation Design Competition (Project: Integrated Assisted Toilet Device for the Elderly). Issued by: Department of Education of Hunan Province. November 2020. Advisor: Xiao Gang. (Hunan University of Science and Technology).",
+      "image": "assets/honors/h004.webp",
+      "link": "https://www.google.com/search?q=Province%20Second%20Prize%2C%20The%209th%20Hunan%20Provincial%20Undergraduate%20Mechanical%20Innovation%20Design%20Competition%20(Project%3A%20Integrated%20Assisted%20Toilet%20Device%20for%20the%20Elderly).%20Issued%20by%3A%20Department%20of%20Education%20of%20Hunan%20Province.%20November%2020",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h005",
+      "sourceLine": 210,
+      "category": "awards",
+      "title": "Elsevier 高质量发表认可",
+      "subject": "An open scholarly journal with an ECG line and a quill, subtle laurel wreath",
+      "raw": "Certificate of High Quality Publication issued by Elsevier, Certificate of publication for the article titled: Preprocessing and pattern recognition for Single-Lead cardiac dynamic model. Volume 82, Pages 104544, Serial number: PR-367623-CB2B0797262A, November 2022. Elsevier",
+      "image": "assets/honors/h005.webp",
+      "link": "https://www.google.com/search?q=Certificate%20of%20High%20Quality%20Publication%20issued%20by%20Elsevier%2C%20Certificate%20of%20publication%20for%20the%20article%20titled%3A%20Preprocessing%20and%20pattern%20recognition%20for%20Single-Lead%20cardiac%20dynamic%20model.%20Volume%2082%2C%20Pages%20104544%2C%20Serial%20number%3A%20PR",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h006",
+      "sourceLine": 211,
+      "category": "awards",
+      "title": "全国大学生防艾知识竞赛优秀奖 · 2018",
+      "subject": "A burgundy awareness ribbon and an open health education book, oak leaves",
+      "raw": "Excellence Award, The 3rd National University Student HIV/AIDS Prevention Knowledge Competition (hosted by China Foundation for the Prevention and Control of STDs and AIDS). Issued by: National Organizing Committee. November 2018. Recipient: Chen Junpeng (Hunan University of Science and Technology). Certificate No.: AD3280613251549.",
+      "image": "assets/honors/h006.webp",
+      "link": "https://www.google.com/search?q=Excellence%20Award%2C%20The%203rd%20National%20University%20Student%20HIV%2FAIDS%20Prevention%20Knowledge%20Competition%20(hosted%20by%20China%20Foundation%20for%20the%20Prevention%20and%20Control%20of%20STDs%20and%20AIDS).%20Issued%20by%3A%20National%20Organizing%20Committee.%20November%202018.",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h007",
+      "sourceLine": 212,
+      "category": "awards",
+      "title": "节能减排竞赛二等奖 · 校园二手市场",
+      "subject": "A vintage campus market stall, two exchangeable books and an elegant recycling wreath",
+      "raw": "Second Prize, The 12th HNUST University Student Energy Saving and Emission Reduction Social Practice & Sci-Tech Competition (Project: Campus Second-hand Market Survey and \"Campus E-commerce Wind Chime Grass\" Platform Proposal). Issued by: Committee of the Communist Youth League, Hunan University of Science and Technology. May 2019. Advisor: Fang Xiaoqing.",
+      "image": "assets/honors/h007.webp",
+      "link": "https://www.google.com/search?q=Second%20Prize%2C%20The%2012th%20HNUST%20University%20Student%20Energy%20Saving%20and%20Emission%20Reduction%20Social%20Practice%20%26%20Sci-Tech%20Competition%20(Project%3A%20Campus%20Second-hand%20Market%20Survey%20and%20%22Campus%20E-commerce%20Wind%20Chime%20Grass%22%20Platform%20Proposal).%20Is",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h008",
+      "sourceLine": 213,
+      "category": "awards",
+      "title": "Elsevier 高质量审稿认可 · BSPC",
+      "subject": "A magnifying glass examining a cardiac signal on an open manuscript, quill and laurel",
+      "raw": "Certificate of High Quality Reviewing issued by Elsevier, Biomedical Signal Processing and Control (Elsevier). Awarded April 2023 in recognition of peer review contributions. Presented to Junpeng Chen by the Editors.",
+      "image": "assets/honors/h008.webp",
+      "link": "https://www.google.com/search?q=Certificate%20of%20High%20Quality%20Reviewing%20issued%20by%20Elsevier%2C%20Biomedical%20Signal%20Processing%20and%20Control%20(Elsevier).%20Awarded%20April%202023%20in%20recognition%20of%20peer%20review%20contributions.%20Presented%20to%20Junpeng%20Chen%20by%20the%20Editors.",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h009",
+      "sourceLine": 214,
+      "category": "awards",
+      "title": "湖南省十佳大学生社团荣誉",
+      "subject": "A circle of linked hands surrounding a small heart and an oak branch, collective society honour",
+      "raw": "4th Hunan Provincial Top Ten University Student Societies Honor (awarded to Love and Credit Society / Aixin Xinyong She), jointly issued by Communist Youth League Hunan Provincial Committee, Hunan Provincial Department of Education, and Hunan Provincial Federation of Students. January 2010. (Hunan University of Science and Technology).",
+      "image": "assets/honors/h009.webp",
+      "link": "https://www.google.com/search?q=4th%20Hunan%20Provincial%20Top%20Ten%20University%20Student%20Societies%20Honor%20(awarded%20to%20Love%20and%20Credit%20Society%20%2F%20Aixin%20Xinyong%20She)%2C%20jointly%20issued%20by%20Communist%20Youth%20League%20Hunan%20Provincial%20Committee%2C%20Hunan%20Provincial%20Department%20of%20Educatio",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h010",
+      "sourceLine": 215,
+      "category": "awards",
+      "title": "企业模拟经营竞赛二等奖",
+      "subject": "A miniature classical business building, abacus and a silver medal",
+      "raw": "Second Prize, The 6th Hunan University of Science and Technology Enterprise Simulation Operation Competition. Issued by: Teaching Affairs Office, Hunan University of Science and Technology. December 2018. Recipients: Chen Junpeng, Zhang Ran, Chen Pan, Fang Xinbo, Dong Enliang.",
+      "image": "assets/honors/h010.webp",
+      "link": "https://www.google.com/search?q=Second%20Prize%2C%20The%206th%20Hunan%20University%20of%20Science%20and%20Technology%20Enterprise%20Simulation%20Operation%20Competition.%20Issued%20by%3A%20Teaching%20Affairs%20Office%2C%20Hunan%20University%20of%20Science%20and%20Technology.%20December%202018.%20Recipients%3A%20Chen%20Junpeng%2C",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h011",
+      "sourceLine": 216,
+      "category": "awards",
+      "title": "爱捣腾社技术部负责人",
+      "subject": "An elegant collection of drafting tools and a small mechanical gear within oak leaves",
+      "raw": "Minister (Director) of the Technical Department, Ai Dao Teng Club, Hunan University of Science and Technology. Appointed by the University Student Union Federation of Societies. Term: July 2019 – July 2020. Issued July 2020.",
+      "image": "assets/honors/h011.webp",
+      "link": "https://www.google.com/search?q=Minister%20(Director)%20of%20the%20Technical%20Department%2C%20Ai%20Dao%20Teng%20Club%2C%20Hunan%20University%20of%20Science%20and%20Technology.%20Appointed%20by%20the%20University%20Student%20Union%20Federation%20of%20Societies.%20Term%3A%20July%202019%20%E2%80%93%20July%202020.%20Issued%20July%202020.",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h012",
+      "sourceLine": 217,
+      "category": "awards",
+      "title": "机械创新设计校选赛一等奖",
+      "subject": "An intelligent wooden shoe cabinet with a polished golden laurel medal and mechanical sketches",
+      "raw": "First Prize, The 9th Hunan Provincial Undergraduate Mechanical Innovation Design Competition – Hunan University of Science and Technology Selection Contest (Project: Intelligent Multi-functional Integrated Shoe Cabinet). Issued by: Teaching Affairs Office, Hunan University of Science and Technology. December 2019. First Author: Teng Hanwei; Advisors: Li Jianjian, Niu Qiulin.",
+      "image": "assets/honors/h012.webp",
+      "link": "https://www.google.com/search?q=First%20Prize%2C%20The%209th%20Hunan%20Provincial%20Undergraduate%20Mechanical%20Innovation%20Design%20Competition%20%E2%80%93%20Hunan%20University%20of%20Science%20and%20Technology%20Selection%20Contest%20(Project%3A%20Intelligent%20Multi-functional%20Integrated%20Shoe%20Cabinet).%20Issued%20by",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h013",
+      "sourceLine": 218,
+      "category": "awards",
+      "title": "校“互联网+”创新创业银奖",
+      "subject": "A finely etched metal milling tool and silver medal over a sheet of engineering drawings",
+      "raw": "Silver Award, The 6th \"Internet+\" University Student Innovation and Entrepreneurship Competition, Hunan University of Science and Technology (Project: A New Processing Technology for Difficult-to-Machine Metal Materials). Issued by: Hunan University of Science and Technology. September 2020. Advisors: Li Changping, Li Jianjian. Recipients include Chen Junpeng, Huang Xin, et al.",
+      "image": "assets/honors/h013.webp",
+      "link": "https://www.google.com/search?q=Silver%20Award%2C%20The%206th%20%22Internet%2B%22%20University%20Student%20Innovation%20and%20Entrepreneurship%20Competition%2C%20Hunan%20University%20of%20Science%20and%20Technology%20(Project%3A%20A%20New%20Processing%20Technology%20for%20Difficult-to-Machine%20Metal%20Materials).%20Issued%20b",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h014",
+      "sourceLine": 219,
+      "category": "awards",
+      "title": "开发工程师实习认证",
+      "subject": "A precision caliper, temperature gauge and engineering notebook with a completed project motif",
+      "raw": "Development Engineer Intern, Development Department, Hengshui Nuoxin Rubber and Plastic Products Co, Ltd. January 3, 2022 – April 3, 2022 (completed and certified May 5, 2022).",
+      "image": "assets/honors/h014.webp",
+      "link": "https://www.google.com/search?q=Development%20Engineer%20Intern%2C%20Development%20Department%2C%20Hengshui%20Nuoxin%20Rubber%20and%20Plastic%20Products%20Co%2C%20Ltd.%20January%203%2C%202022%20%E2%80%93%20April%203%2C%202022%20(completed%20and%20certified%20May%205%2C%202022).",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h015",
+      "sourceLine": 220,
+      "category": "awards",
+      "title": "科技创新先进个人 · 2018–2019",
+      "subject": "An intricate light bulb enclosing small mechanical gears and a laurel wreath",
+      "raw": "Certificate of Honor, for the 2018–2019 academic year who work at Hunan University of Science and Technology, is awarded the title of Advanced Individual in Science and Technology Innovation. Issued by: Committee for Science and Technology Innovation, Hunan University of Science and Technology Branch. Date: December 2019",
+      "image": "assets/honors/h015.webp",
+      "link": "https://www.google.com/search?q=Certificate%20of%20Honor%2C%20for%20the%202018%E2%80%932019%20academic%20year%20who%20work%20at%20Hunan%20University%20of%20Science%20and%20Technology%2C%20is%20awarded%20the%20title%20of%20Advanced%20Individual%20in%20Science%20and%20Technology%20Innovation.%20Issued%20by%3A%20Committee%20for%20Science%20and%20T",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h016",
+      "sourceLine": 221,
+      "category": "awards",
+      "title": "全国电子设计创新竞赛三等奖",
+      "subject": "A miniature hybrid dust removal apparatus with circuit board and bronze laurel medallion",
+      "raw": "National Third Prize, The 2nd National Undergraduate Electronic Design Innovation Competition (Project: Hybrid Dust Removal Mode Sand Table, No. B201887778). Issued by: Chinese Institute of Electronics (jointly with Ministry of Education Higher Education Electronics Information Specialty Teaching Guidance Committee). December 23, 2018. Recipients: Chen Junpeng, Kang Chaoyang, Dong Xinzhuo. (Hunan University of Science and Technology).",
+      "image": "assets/honors/h016.webp",
+      "link": "https://www.google.com/search?q=National%20Third%20Prize%2C%20The%202nd%20National%20Undergraduate%20Electronic%20Design%20Innovation%20Competition%20(Project%3A%20Hybrid%20Dust%20Removal%20Mode%20Sand%20Table%2C%20No.%20B201887778).%20Issued%20by%3A%20Chinese%20Institute%20of%20Electronics%20(jointly%20with%20Ministry%20of%20Ed",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h017",
+      "sourceLine": 222,
+      "category": "awards",
+      "title": "节能减排竞赛一等奖 · 新型高分子材料",
+      "subject": "A finely etched automobile chassis with polymer chain molecules and a golden laurel medal",
+      "raw": "First Prize, The 12th Hunan University of Science and Technology College Student Energy Conservation and Emission Reduction Social Practice & Sci-Tech Competition (Project: New Elements for Energy Conservation and Emission Reduction in Automobile Manufacturing: Novel Polymer Materials). Issued by: Committee of the Communist Youth League, Hunan University of Science and Technology. May 2019. Advisor: Xiao Wang.\n\nCV 补充记录：First Prize, The 12th Hunan University of Science and Technology College Student Energy Conservation and Emission Reduction Social Practice & Sci-Tech Competition (Project: New Elements for Energy Conservation and Emission Reduction in Automobile Manufacturing: Novel Polymer Materials). Issued by: Committee of the Communist Youth League, Hunan University of Science and Technology. May 2019. Advisor: Xiao Wang. Recipients: Chen Junpeng, Tang Jing, Yuan Tao, Shen Jinchi, Liu Qian, Dong Xinzhuo.",
+      "image": "assets/honors/h017.webp",
+      "alsoListedAt": [
+        223
+      ],
+      "alsoListedRaw": [
+        "First Prize, The 12th Hunan University of Science and Technology College Student Energy Conservation and Emission Reduction Social Practice & Sci-Tech Competition (Project: New Elements for Energy Conservation and Emission Reduction in Automobile Manufacturing: Novel Polymer Materials). Issued by: Committee of the Communist Youth League, Hunan University of Science and Technology. May 2019. Advisor: Xiao Wang. Recipients: Chen Junpeng, Tang Jing, Yuan Tao, Shen Jinchi, Liu Qian, Dong Xinzhuo."
+      ],
+      "link": "https://www.google.com/search?q=First%20Prize%2C%20The%2012th%20Hunan%20University%20of%20Science%20and%20Technology%20College%20Student%20Energy%20Conservation%20and%20Emission%20Reduction%20Social%20Practice%20%26%20Sci-Tech%20Competition%20(Project%3A%20New%20Elements%20for%20Energy%20Conservation%20and%20Emission%20Reducti",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h018",
+      "sourceLine": 224,
+      "category": "awards",
+      "title": "科技创新大赛优胜奖",
+      "subject": "A small mechanical gear orbiting a glowing filament bulb within an oak-leaf wreath",
+      "raw": "Outstanding Victory Award, The 4th Science and Technology Innovation Competition, School of Information and Electrical Engineering. Issued by: School of Information and Electrical Engineering, Hunan University of Science and Technology. December 2018. Recipients: Chen Junpeng, Yuan Tao.\n\nCV 补充记录：Outstanding Victory Award, The 4th Science and Technology Innovation Competition, School of Information and Electrical Engineering. Issued by: School of Information and Electrical Engineering, Hunan University of Science and Technology. December 2018. Recipients: Chen Junpeng, Yuan Tao.",
+      "image": "assets/honors/h018.webp",
+      "alsoListedAt": [
+        228
+      ],
+      "alsoListedRaw": [
+        "Outstanding Victory Award, The 4th Science and Technology Innovation Competition, School of Information and Electrical Engineering. Issued by: School of Information and Electrical Engineering, Hunan University of Science and Technology. December 2018. Recipients: Chen Junpeng, Yuan Tao."
+      ],
+      "link": "https://www.google.com/search?q=Outstanding%20Victory%20Award%2C%20The%204th%20Science%20and%20Technology%20Innovation%20Competition%2C%20School%20of%20Information%20and%20Electrical%20Engineering.%20Issued%20by%3A%20School%20of%20Information%20and%20Electrical%20Engineering%2C%20Hunan%20University%20of%20Science%20and%20Techn",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h019",
+      "sourceLine": 225,
+      "category": "awards",
+      "title": "挑战杯三等奖 · 废水再利用系统",
+      "subject": "A vintage washing machine schematic with water flowing through three recycling vessels and bronze medal",
+      "raw": "Third Prize, The 8th \"Challenge Cup\" Hunan University of Science and Technology Undergraduate Extracurricular Academic Science and Technology Works Competition (Project: Optimization and Redesign of Washing Machine Wastewater Reuse System). Issued by: Committee of the Communist Youth League, Hunan University of Science and Technology. May 2019. Advisor: Wang Zhuan. Recipients: Yuan Tao, Tang Minghui, Teng Hanwei, Tang Xing, Chen Junpeng, Li Xue.",
+      "image": "assets/honors/h019.webp",
+      "link": "https://www.google.com/search?q=Third%20Prize%2C%20The%208th%20%22Challenge%20Cup%22%20Hunan%20University%20of%20Science%20and%20Technology%20Undergraduate%20Extracurricular%20Academic%20Science%20and%20Technology%20Works%20Competition%20(Project%3A%20Optimization%20and%20Redesign%20of%20Washing%20Machine%20Wastewater%20Reus",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h020",
+      "sourceLine": 226,
+      "category": "awards",
+      "title": "节能减排竞赛三等奖 · 低碳交通",
+      "subject": "A small tram and road network linked to a globe with satellite trajectory, bronze laurel",
+      "raw": "Third Prize, The 12th Hunan University of Science and Technology College Student Energy Conservation and Emission Reduction Social Practice & Sci-Tech Competition (Project: Intelligent Low-Carbon Traffic Emission Reduction Survey Report Based on GPS and Vehicle Networking Control System). Issued by: Committee of the Communist Youth League, Hunan University of Science and Technology. May 2019. Advisor: Xiao Wang. Recipients: Dong Xinzhuo, Huang Shazi, Yuan Qi, Chen Junpeng.",
+      "image": "assets/honors/h020.webp",
+      "link": "https://www.google.com/search?q=Third%20Prize%2C%20The%2012th%20Hunan%20University%20of%20Science%20and%20Technology%20College%20Student%20Energy%20Conservation%20and%20Emission%20Reduction%20Social%20Practice%20%26%20Sci-Tech%20Competition%20(Project%3A%20Intelligent%20Low-Carbon%20Traffic%20Emission%20Reduction%20Survey%20",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h021",
+      "sourceLine": 227,
+      "category": "awards",
+      "title": "院级节能减排竞赛一等奖 · 低碳交通",
+      "subject": "An antique map with a carriage-like bus, precise navigation compass and golden laurel",
+      "raw": "First Prize (College Level), The 12th Hunan University of Science and Technology College Student Energy Conservation and Emission Reduction Social Practice & Sci-Tech Competition (Project: Social Survey on Intelligent Low-Carbon Transportation Based on GPS and Vehicle Networking Control System). Issued by: School of Mechanical and Electrical Engineering, Hunan University of Science and Technology. June 7, 2019. Advisor: Xiao Wang. Recipients: Dong Xinzhuo, Huang Shazi, Yuan Qi, Chen Junpeng.",
+      "image": "assets/honors/h021.webp",
+      "link": "https://www.google.com/search?q=First%20Prize%20(College%20Level)%2C%20The%2012th%20Hunan%20University%20of%20Science%20and%20Technology%20College%20Student%20Energy%20Conservation%20and%20Emission%20Reduction%20Social%20Practice%20%26%20Sci-Tech%20Competition%20(Project%3A%20Social%20Survey%20on%20Intelligent%20Low-Carbon%20T",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h022",
+      "sourceLine": 229,
+      "category": "awards",
+      "title": "Elsevier 高质量审稿认可 · CMPB Update",
+      "subject": "A quill, analytical manuscript and antique computer instrument combined with a silver laurel",
+      "raw": "Certificate of High Quality Reviewing, Computer Methods and Programs in Biomedicine Update (Elsevier). Awarded August 2023 in recognition of peer review contributions. Presented to Junpeng Chen by the Editors.",
+      "image": "assets/honors/h022.webp",
+      "link": "https://www.google.com/search?q=Certificate%20of%20High%20Quality%20Reviewing%2C%20Computer%20Methods%20and%20Programs%20in%20Biomedicine%20Update%20(Elsevier).%20Awarded%20August%202023%20in%20recognition%20of%20peer%20review%20contributions.%20Presented%20to%20Junpeng%20Chen%20by%20the%20Editors.",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h023",
+      "sourceLine": 230,
+      "category": "awards",
+      "title": "全国中小学生电脑制作大庆赛区二等奖",
+      "subject": "A small vintage computer with a ribboned silver medal, youthful creativity in refined engraving",
+      "raw": "Second Prize (Primary School), The 13th National Primary and Secondary School Computer Production Activity – Daqing Regional On-site Competition. Issued by: Daqing City Education Bureau. June 2012. Recipient: Chen Junpeng.",
+      "image": "assets/honors/h023.webp",
+      "link": "https://www.google.com/search?q=Second%20Prize%20(Primary%20School)%2C%20The%2013th%20National%20Primary%20and%20Secondary%20School%20Computer%20Production%20Activity%20%E2%80%93%20Daqing%20Regional%20On-site%20Competition.%20Issued%20by%3A%20Daqing%20City%20Education%20Bureau.%20June%202012.%20Recipient%3A%20Chen%20Junpeng.",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h024",
+      "sourceLine": 231,
+      "category": "awards",
+      "title": "全国大学生环保知识竞赛优秀奖",
+      "subject": "A globe surrounded by trees and two unfurling leaves, scholarly environmental book",
+      "raw": "Excellence Award, The 4th National University Student Environmental Knowledge Competition 2020. Issued by: China Green Development Association, Sichuan Ecological Civilization Promotion Association. 2020. Recipient: Chen Junpeng (Hunan University of Science and Technology). Certificate No.: HB4176208974854.",
+      "image": "assets/honors/h024.webp",
+      "link": "https://www.google.com/search?q=Excellence%20Award%2C%20The%204th%20National%20University%20Student%20Environmental%20Knowledge%20Competition%202020.%20Issued%20by%3A%20China%20Green%20Development%20Association%2C%20Sichuan%20Ecological%20Civilization%20Promotion%20Association.%202020.%20Recipient%3A%20Chen%20Junpeng%20(",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h025",
+      "sourceLine": 232,
+      "category": "awards",
+      "title": "全国电子设计创新竞赛一等奖",
+      "subject": "A solar panel powering an elegant hand-washing device, small water droplets and golden laurel",
+      "raw": "National First Prize, The 2nd National Undergraduate Electronic Design Innovation Competition (Project: AWHSU Integrated Hand Washing Device Based on Solar Energy). Issued by: Chinese Institute of Electronics (jointly with Ministry of Education Higher Education Electronics Information Specialty Teaching Guidance Committee). December 23, 2018. Recipients: Chen Junpeng, Yuan Tao. (Hunan University of Science and Technology).\n\nCV 补充记录：National First Prize, The 2nd National Undergraduate Electronic Design Innovation Competition (Project: AWHSU Integrated Hand Washing Device Based on Solar Energy). Issued by: Chinese Institute of Electronics (jointly with Ministry of Education Higher Education Electronics Information Specialty Teaching Guidance Committee). December 23, 2018. Recipients: Chen Junpeng, Yuan Tao. (Hunan University of Science and Technology).",
+      "image": "assets/honors/h025.webp",
+      "alsoListedAt": [
+        236
+      ],
+      "alsoListedRaw": [
+        "National First Prize, The 2nd National Undergraduate Electronic Design Innovation Competition (Project: AWHSU Integrated Hand Washing Device Based on Solar Energy). Issued by: Chinese Institute of Electronics (jointly with Ministry of Education Higher Education Electronics Information Specialty Teaching Guidance Committee). December 23, 2018. Recipients: Chen Junpeng, Yuan Tao. (Hunan University of Science and Technology)."
+      ],
+      "link": "https://www.google.com/search?q=National%20First%20Prize%2C%20The%202nd%20National%20Undergraduate%20Electronic%20Design%20Innovation%20Competition%20(Project%3A%20AWHSU%20Integrated%20Hand%20Washing%20Device%20Based%20on%20Solar%20Energy).%20Issued%20by%3A%20Chinese%20Institute%20of%20Electronics%20(jointly%20with%20Ministr",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h026",
+      "sourceLine": 233,
+      "category": "awards",
+      "title": "“创青春”创业竞赛银奖",
+      "subject": "A network of tiny walking silhouettes beneath a layered neural network arch, silver medal",
+      "raw": "Silver Award, 2019 \"Chuang Qing Chun\" Hunan University of Science and Technology University Student Entrepreneurship Competition (Project: CNN Deep Framework-Based Human Tide Dynamic Analysis System). Issued by: Committee of the Communist Youth League, Hunan University of Science and Technology. July 2019. Advisor: Zhao Wei.",
+      "image": "assets/honors/h026.webp",
+      "link": "https://www.google.com/search?q=Silver%20Award%2C%202019%20%22Chuang%20Qing%20Chun%22%20Hunan%20University%20of%20Science%20and%20Technology%20University%20Student%20Entrepreneurship%20Competition%20(Project%3A%20CNN%20Deep%20Framework-Based%20Human%20Tide%20Dynamic%20Analysis%20System).%20Issued%20by%3A%20Committee%20of%20the%20C",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h027",
+      "sourceLine": 234,
+      "category": "awards",
+      "title": "学生电脑动画优秀作品奖 · 骄傲的兔子",
+      "subject": "A dignified small rabbit beside a vintage film reel and delicate drawing tools",
+      "raw": "Outstanding Work Award, The 8th Information Technology Competition for Primary and Secondary School Students – Student Computer Works Evaluation Activity (Computer Animation: \"The Proud Rabbit\"). Issued by: Daqing Petrochemical Education Center. April 18, 2011. Recipient: Chen Junpeng.",
+      "image": "assets/honors/h027.webp",
+      "link": "https://www.google.com/search?q=Outstanding%20Work%20Award%2C%20The%208th%20Information%20Technology%20Competition%20for%20Primary%20and%20Secondary%20School%20Students%20%E2%80%93%20Student%20Computer%20Works%20Evaluation%20Activity%20(Computer%20Animation%3A%20%22The%20Proud%20Rabbit%22).%20Issued%20by%3A%20Daqing%20Petrochemical%20Ed",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h028",
+      "sourceLine": 235,
+      "category": "awards",
+      "title": "物理化学生物实验技能竞赛三等奖",
+      "subject": "An antique microscope, a conical chemistry flask and a pendulum beside bronze laurel",
+      "raw": "Third Prize (Grade 10 Group), The 3rd Physics, Chemistry, and Biology Experimental Skills Competition, Daqing No. 4 Middle School. Issued by: Daqing No. 4 Middle School. December 2015. Recipient: Chen Junpeng.",
+      "image": "assets/honors/h028.webp",
+      "link": "https://www.google.com/search?q=Third%20Prize%20(Grade%2010%20Group)%2C%20The%203rd%20Physics%2C%20Chemistry%2C%20and%20Biology%20Experimental%20Skills%20Competition%2C%20Daqing%20No.%204%20Middle%20School.%20Issued%20by%3A%20Daqing%20No.%204%20Middle%20School.%20December%202015.%20Recipient%3A%20Chen%20Junpeng.",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h029",
+      "sourceLine": 237,
+      "category": "awards",
+      "title": "组织管理能力大赛院级三等奖",
+      "subject": "An antique compass guiding an orderly group of chess pieces with bronze laurel",
+      "raw": "Third Prize (College Level), 2020 National University Student Organizational Management Ability Competition. Issued by: National Organizing Committee of the University Student Organizational Management Ability Competition (hosted by Innovative Education Professional Committee, Chinese Society of Human Resource Management). June 2020. Recipient: Chen Junpeng (Hunan University of Science and Technology). Certificate No.: OMAC20208199094444.",
+      "image": "assets/honors/h029.webp",
+      "link": "https://www.google.com/search?q=Third%20Prize%20(College%20Level)%2C%202020%20National%20University%20Student%20Organizational%20Management%20Ability%20Competition.%20Issued%20by%3A%20National%20Organizing%20Committee%20of%20the%20University%20Student%20Organizational%20Management%20Ability%20Competition%20(hosted%20",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h030",
+      "sourceLine": 238,
+      "category": "awards",
+      "title": "职业生涯发展大赛优秀奖",
+      "subject": "An open portfolio, winding pathway and navigation compass with oak branches",
+      "raw": "Career Development Excellence Award, 2020 National University Student Career Development Competition. Issued by: National Organizing Committee. 2020. Recipient: Chen Junpeng (). Cert No.: XZYZ202010074546. (Hunan University of Science and Technology).",
+      "image": "assets/honors/h030.webp",
+      "link": "https://www.google.com/search?q=Career%20Development%20Excellence%20Award%2C%202020%20National%20University%20Student%20Career%20Development%20Competition.%20Issued%20by%3A%20National%20Organizing%20Committee.%202020.%20Recipient%3A%20Chen%20Junpeng%20().%20Cert%20No.%3A%20XZYZ202010074546.%20(Hunan%20University%20of%20Sci",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h031",
+      "sourceLine": 239,
+      "category": "awards",
+      "title": "全国大学生防艾知识竞赛优秀奖 · 2019",
+      "subject": "A burgundy awareness ribbon beside a pair of protective hands and a botanical health book",
+      "raw": "Excellence Award, The 4th National University Student HIV/AIDS Prevention Knowledge Competition (hosted by China Foundation for the Prevention and Control of STDs and AIDS). Issued by: National Organizing Committee. November 2019. Recipient: Chen Junpeng (Hunan University of Science and Technology). Certificate No.: AD4416751191008.",
+      "image": "assets/honors/h031.webp",
+      "link": "https://www.google.com/search?q=Excellence%20Award%2C%20The%204th%20National%20University%20Student%20HIV%2FAIDS%20Prevention%20Knowledge%20Competition%20(hosted%20by%20China%20Foundation%20for%20the%20Prevention%20and%20Control%20of%20STDs%20and%20AIDS).%20Issued%20by%3A%20National%20Organizing%20Committee.%20November%202019.",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h032",
+      "sourceLine": 240,
+      "category": "awards",
+      "title": "职业生涯发展大赛院级优秀奖",
+      "subject": "A classic staircase, open notebook and small telescope illustrating career direction",
+      "raw": "Career Development Excellence Award, 2020 National University Student Career Development Competition (College-Level). Issued by: National Organizing Committee (hosted by China Information Association Informatization Development Research Institute). October 2020. Recipient: Chen Junpeng (). Certificate No.: ZYFZ202010000747546. (Hunan University of Science and Technology).",
+      "image": "assets/honors/h032.webp",
+      "link": "https://www.google.com/search?q=Career%20Development%20Excellence%20Award%2C%202020%20National%20University%20Student%20Career%20Development%20Competition%20(College-Level).%20Issued%20by%3A%20National%20Organizing%20Committee%20(hosted%20by%20China%20Information%20Association%20Informatization%20Development%20Re",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h033",
+      "sourceLine": 244,
+      "category": "service",
+      "title": "企业模拟经营竞赛最佳教练一等奖",
+      "subject": "An elegant chessboard with a large guiding chess piece and gold laurel medal",
+      "raw": "Best Coach Award (First Prize), The 8th Hunan University of Science and Technology Enterprise Simulation Operation Competition. Issued by: Teaching Affairs Office, Hunan University of Science and Technology. December 2020. Recipient: Chen Junpeng.",
+      "image": "assets/honors/h033.webp",
+      "link": "https://www.google.com/search?q=Best%20Coach%20Award%20(First%20Prize)%2C%20The%208th%20Hunan%20University%20of%20Science%20and%20Technology%20Enterprise%20Simulation%20Operation%20Competition.%20Issued%20by%3A%20Teaching%20Affairs%20Office%2C%20Hunan%20University%20of%20Science%20and%20Technology.%20December%202020.%20Recipie",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h034",
+      "sourceLine": 245,
+      "category": "service",
+      "title": "感恩大使 · 公益参与证书",
+      "subject": "A quill being passed between two hands beside an open book, gratitude and education",
+      "raw": "Gratitude Ambassador – Public Welfare Participation Certificate, 2018 \"Grateful Teacher, Walk with Me\" Large-Scale Public Welfare Activity. Issued by: China Teachers' Development Foundation, China Education Development Foundation, and Editor office of Teaching & Education. December 2018. Certificate No.: GXES20181211844701. Recipient: Chen Junpeng.",
+      "image": "assets/honors/h034.webp",
+      "link": "https://www.google.com/search?q=Gratitude%20Ambassador%20%E2%80%93%20Public%20Welfare%20Participation%20Certificate%2C%202018%20%22Grateful%20Teacher%2C%20Walk%20with%20Me%22%20Large-Scale%20Public%20Welfare%20Activity.%20Issued%20by%3A%20China%20Teachers'%20Development%20Foundation%2C%20China%20Education%20Development%20Foundation%2C",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h035",
+      "sourceLine": 246,
+      "category": "service",
+      "title": "企业模拟经营竞赛优秀志愿者",
+      "subject": "Two helping hands supporting a miniature classical business building surrounded by leaves",
+      "raw": "Outstanding Volunteer, The 8th Hunan University of Science and Technology Enterprise Simulation Operation Competition. Issued by: Teaching Affairs Office, Hunan University of Science and Technology. December 2020. Recipient: Chen Junpeng.",
+      "image": "assets/honors/h035.webp",
+      "link": "https://www.google.com/search?q=Outstanding%20Volunteer%2C%20The%208th%20Hunan%20University%20of%20Science%20and%20Technology%20Enterprise%20Simulation%20Operation%20Competition.%20Issued%20by%3A%20Teaching%20Affairs%20Office%2C%20Hunan%20University%20of%20Science%20and%20Technology.%20December%202020.%20Recipient%3A%20Chen%20",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h036",
+      "sourceLine": 247,
+      "category": "service",
+      "title": "企业模拟经营竞赛技术创新奖",
+      "subject": "A refined abacus merging with a mechanical gear and a small innovation medal",
+      "raw": "Technical Innovation Award, The 6th Hunan University of Science and Technology Enterprise Simulation Operation Competition. Issued by: Teaching Affairs Office, Hunan University of Science and Technology. December 2018. Recipient: Chen Junpeng.",
+      "image": "assets/honors/h036.webp",
+      "link": "https://www.google.com/search?q=Technical%20Innovation%20Award%2C%20The%206th%20Hunan%20University%20of%20Science%20and%20Technology%20Enterprise%20Simulation%20Operation%20Competition.%20Issued%20by%3A%20Teaching%20Affairs%20Office%2C%20Hunan%20University%20of%20Science%20and%20Technology.%20December%202018.%20Recipient%3A%20",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h037",
+      "sourceLine": 248,
+      "category": "service",
+      "title": "汽车专业实地调研证明",
+      "subject": "An elegant automobile workshop, open field notebook and precision measuring tool",
+      "raw": "Field Research Confirmation, Hubei Aozey Auto Sales Service Co., Ltd. (Automobile Sales & Service). February 15, 2020 – May 10, 2020 (issued May 10, 2020). Participants: Li Xing, Chen Junpeng (Hunan University of Science and Technology). Company-guided learning and assessment in relevant automotive knowledge; successfully mastered required content.",
+      "image": "assets/honors/h037.webp",
+      "link": "https://www.google.com/search?q=Field%20Research%20Confirmation%2C%20Hubei%20Aozey%20Auto%20Sales%20Service%20Co.%2C%20Ltd.%20(Automobile%20Sales%20%26%20Service).%20February%2015%2C%202020%20%E2%80%93%20May%2010%2C%202020%20(issued%20May%2010%2C%202020).%20Participants%3A%20Li%20Xing%2C%20Chen%20Junpeng%20(Hunan%20University%20of%20Science%20and%20Techn",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h038",
+      "sourceLine": 252,
+      "category": "impact",
+      "title": "研究获 ClinicalTrials.gov 注册研究引用",
+      "subject": "An open clinical research ledger with a small anatomical joint and connected evidence nodes",
+      "raw": "The paper “Telitacicept: a novel horizon in targeting autoimmunity and rheumatic diseases”, Cited in a US government-maintained clinical trial registry on clinicaltrials.gov (NCT06979271), which includes the full citation in the study description.",
+      "image": "assets/honors/h038.webp",
+      "link": "https://www.google.com/search?q=The%20paper%20%E2%80%9CTelitacicept%3A%20a%20novel%20horizon%20in%20targeting%20autoimmunity%20and%20rheumatic%20diseases%E2%80%9D%2C%20Cited%20in%20a%20US%20government-maintained%20clinical%20trial%20registry%20on%20clinicaltrials.gov%20(NCT06979271)%2C%20which%20includes%20the%20full%20citation%20in%20the%20s",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h039",
+      "sourceLine": 253,
+      "category": "impact",
+      "title": "Frontiers 论文 500 次下载里程碑",
+      "subject": "An open medical journal with many gently descending paper leaves, a subtle achievement wreath",
+      "raw": "500 Downloads Milestone Recognition, \"T helper cell 17/regulatory T cell balance regulates ulcerative colitis and the therapeutic role of natural plant components: a review.\" Frontiers in Medicine. Issued by Frontiers. Recipient: Junpeng Chen.",
+      "image": "assets/honors/h039.webp",
+      "link": "https://www.google.com/search?q=500%20Downloads%20Milestone%20Recognition%2C%20%22T%20helper%20cell%2017%2Fregulatory%20T%20cell%20balance%20regulates%20ulcerative%20colitis%20and%20the%20therapeutic%20role%20of%20natural%20plant%20components%3A%20a%20review.%22%20Frontiers%20in%20Medicine.%20Issued%20by%20Frontiers.%20Recipient%3A%20",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h040",
+      "sourceLine": 254,
+      "category": "impact",
+      "title": "Frontiers 专题电子书收录",
+      "subject": "Three leatherbound scholarly volumes with a quill and a fine branching immune cell motif",
+      "raw": "Inclusion in Frontiers Research Topic e-TextBook, \"Biologic Drugs in Immune-Mediated Inflammatory Diseases: Validation, Drug-Utilization, Effectiveness, Regulation, Costs, and Safety in the Real World.\" Frontiers in Pharmacology. Compiled and available online. Recipient: Junpeng Chen. Notification from Frontiers editorial office (editors: Irma Convertino et al.).",
+      "image": "assets/honors/h040.webp",
+      "link": "https://www.frontiersin.org/research-topics/54606/biologic-drugs-in-immune-mediated-inflammatory-diseases-validation-drug-utilization-effectiveness-regulation-costs-and-safety-in-the-real-world/magazine",
+      "linkLabel": "出版社与书籍记录",
+      "bookCover": "assets/books/frontiers.png"
+    },
+    {
+      "id": "h041",
+      "sourceLine": 255,
+      "category": "impact",
+      "title": "铁死亡与肿瘤免疫专题影响力认可",
+      "subject": "A richly etched cellular sphere with tiny iron crystals and branching immune tendrils, laurel",
+      "raw": "Research Topic Impact Recognition (9 articles, 431,332 views, 13,006 downloads), \"Ferroptosis and Regulation Mechanism in the Tumor Immune Microenvironment for Tumor Progression and Treatment.\" Frontiers Research Topic. Notification November 2025. Contributor/Author: Junpeng Chen.",
+      "image": "assets/honors/h041.webp",
+      "link": "https://www.google.com/search?q=Research%20Topic%20Impact%20Recognition%20(9%20articles%2C%20431%2C332%20views%2C%2013%2C006%20downloads)%2C%20%22Ferroptosis%20and%20Regulation%20Mechanism%20in%20the%20Tumor%20Immune%20Microenvironment%20for%20Tumor%20Progression%20and%20Treatment.%22%20Frontiers%20Research%20Topic.%20Notificati",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h042",
+      "sourceLine": 256,
+      "category": "impact",
+      "title": "溃疡性结肠炎专题影响力认可",
+      "subject": "An elegant anatomical intestinal loop and layered scientific leaves within an oval botanical frame",
+      "raw": "Research Topic Impact Recognition (6 articles, 21,559 views, 5,645 downloads), \"Recent Advances and New Biomarkers in Ulcerative Colitis - Volume II.\" Frontiers Research Topic. Notification January 2026. Contributor/Author: Junpeng Chen.",
+      "image": "assets/honors/h042.webp",
+      "link": "https://www.google.com/search?q=Research%20Topic%20Impact%20Recognition%20(6%20articles%2C%2021%2C559%20views%2C%205%2C645%20downloads)%2C%20%22Recent%20Advances%20and%20New%20Biomarkers%20in%20Ulcerative%20Colitis%20-%20Volume%20II.%22%20Frontiers%20Research%20Topic.%20Notification%20January%202026.%20Contributor%2FAuthor%3A%20Junpen",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h043",
+      "sourceLine": 257,
+      "category": "impact",
+      "title": "Wiley 2023 高阅读量论文认可",
+      "subject": "An open scholarly journal with a delicate breast-cell molecular engraving and laurel",
+      "raw": "Top Viewed Article Recognition, \"Mechanism of ferroptosis in breast cancer and research progress of natural compounds regulating ferroptosis.\" Journal of Cellular and Molecular Medicine (Wiley). Among top viewed articles published in 2023 (views tracked up to 12 months post-publication). Recipient: Junpeng Chen.",
+      "image": "assets/honors/h043.webp",
+      "link": "https://www.google.com/search?q=Top%20Viewed%20Article%20Recognition%2C%20%22Mechanism%20of%20ferroptosis%20in%20breast%20cancer%20and%20research%20progress%20of%20natural%20compounds%20regulating%20ferroptosis.%22%20Journal%20of%20Cellular%20and%20Molecular%20Medicine%20(Wiley).%20Among%20top%20viewed%20articles%20published",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h044",
+      "sourceLine": 258,
+      "category": "impact",
+      "title": "研究获 Springer Nature 教科书引用",
+      "subject": "A leatherbound medical textbook with a quill and tiny immune-cell engraving",
+      "raw": "The paper \"Efficacy and safety of gut microbiota-based therapies in autoimmune and rheumatic diseases: a systematic review and meta-analysis of 80 randomized controlled trials\" (BMC Med. 2024;22:110. doi: 10.1186/s12916-024-03303-4) was cited in Chapter 9 \"Underlying the Cellular Regulations in Autoimmune Pathologies\" of the textbook Cutting-Edge Strategies in Drug Delivery and Immunotherapy for Autoimmune Disorders (Springer Nature, 2025).",
+      "image": "assets/honors/h044.webp",
+      "link": "https://link.springer.com/book/10.1007/978-981-95-0520-3",
+      "linkLabel": "出版社与书籍记录",
+      "bookCover": "assets/books/springer.jpg"
+    },
+    {
+      "id": "h045",
+      "sourceLine": 259,
+      "category": "impact",
+      "title": "肠道菌群治疗研究获 IntechOpen 教科书引用",
+      "subject": "An open textbook with a delicate gut microbiota constellation rendered as scientific engraving",
+      "raw": "The paper \"Efficacy and safety of gut microbiota-based therapies in autoimmune and rheumatic diseases: a systematic review and meta-analysis of 80 randomized controlled trials\" (BMC Med. 2024;22:110. doi: 10.1186/s12916-024-03303-4) was cited in the textbook Updates in Autoimmune Diseases [Working Title] (IntechOpen. Book DOI: 10.5772/intechopen.1012521).",
+      "image": "assets/honors/h045.webp",
+      "link": "https://www.intechopen.com/online-first/1233502",
+      "linkLabel": "出版社与书籍记录",
+      "bookCover": "assets/books/intech.jpg"
+    },
+    {
+      "id": "h046",
+      "sourceLine": 260,
+      "category": "impact",
+      "title": "粪菌移植研究获 IntechOpen 教科书引用",
+      "subject": "An antique medical book and an elegantly etched microbiome specimen glass",
+      "raw": "The paper \"Safety and efficacy of fecal microbiota transplantation for autoimmune diseases and autoinflammatory diseases: A systematic review and meta-analysis\" was cited in the textbook Updates in Autoimmune Diseases [Working Title] (IntechOpen. Book DOI: 10.5772/intechopen.1012521).\n\nCV 补充记录：The paper \"Safety and efficacy of fecal microbiota transplantation for autoimmune diseases and autoinflammatory diseases: A systematic review and meta-analysis\" was cited in the textbook Updates in Autoimmune Diseases [Working Title] (IntechOpen. Book DOI: 10.5772/intechopen.1012521).",
+      "image": "assets/honors/h046.webp",
+      "alsoListedAt": [
+        262
+      ],
+      "alsoListedRaw": [
+        "The paper \"Safety and efficacy of fecal microbiota transplantation for autoimmune diseases and autoinflammatory diseases: A systematic review and meta-analysis\" was cited in the textbook Updates in Autoimmune Diseases [Working Title] (IntechOpen. Book DOI: 10.5772/intechopen.1012521)."
+      ],
+      "link": "https://www.intechopen.com/online-first/1233502",
+      "linkLabel": "出版社与书籍记录",
+      "bookCover": "assets/books/intech.jpg"
+    },
+    {
+      "id": "h047",
+      "sourceLine": 261,
+      "category": "impact",
+      "title": "研究获 FDA 与 MHLW 临床试验方案引用",
+      "subject": "Two clinical trial portfolios flanking a microscope and a stem cell, no official emblems",
+      "raw": "The paper \"Efficacy and safety of culture-expanded mesenchymal stromal cell therapy in the treatment of 4 types of inflammatory arthritis: A systematic review and meta-analysis of 36 randomized controlled trials\" was cited in clinical trial protocols submitted to the United States Food and Drug Administration (FDA) and the Japanese Ministry of Health, Labour and Welfare (MHLW), document number CNL-RA-001(Clinical Trial Protocol for the Treatment of Rheumatoid Arthritis: CNL-RA-001). Based on this evidence, these regulatory agencies developed commercial clinical trials for mesenchymal stromal cell therapy products targeting rheumatoid arthritis.",
+      "image": "assets/honors/h047.webp",
+      "link": "https://www.google.com/search?q=The%20paper%20%22Efficacy%20and%20safety%20of%20culture-expanded%20mesenchymal%20stromal%20cell%20therapy%20in%20the%20treatment%20of%204%20types%20of%20inflammatory%20arthritis%3A%20A%20systematic%20review%20and%20meta-analysis%20of%2036%20randomized%20controlled%20trials%22%20was%20cited%20in%20clin",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h048",
+      "sourceLine": 263,
+      "category": "impact",
+      "title": "研究获奥卢大学机构库引用",
+      "subject": "An arched library shelf with an open microbiome research manuscript and oak leaves",
+      "raw": "The paper \"Safety and efficacy of fecal microbiota transplantation for autoimmune diseases and autoinflammatory diseases: A systematic review and meta-analysis\" was cited in the University of Oulu institutional repository (https://oulurepo.oulu.fi/handle/10024/57419).",
+      "image": "assets/honors/h048.webp",
+      "link": "https://oulurepo.oulu.fi/handle/10024/57419",
+      "linkLabel": "原始记录链接"
+    },
+    {
+      "id": "h049",
+      "sourceLine": 264,
+      "category": "impact",
+      "title": "研究获 Europe PMC 收录与引用",
+      "subject": "A vintage scientific index cabinet with an open medical journal and connected cell nodes",
+      "raw": "The paper \"Safety and efficacy of fecal microbiota transplantation for autoimmune diseases and autoinflammatory diseases: A systematic review and meta-analysis\" was indexed and cited in Europe PMC, developed by EMBL-EBI in collaboration with the National Library of Medicine (NLM) and the World Health Organization (WHO) (https://europepmc.org/article/med/36248877).",
+      "image": "assets/honors/h049.webp",
+      "link": "https://europepmc.org/article/med/36248877",
+      "linkLabel": "原始记录链接"
+    },
+    {
+      "id": "h050",
+      "sourceLine": 265,
+      "category": "impact",
+      "title": "研究获爱丁堡大学学术档案引用",
+      "subject": "A dignified archive chest and a medical manuscript beneath an etched stone arch, generic scholarly architecture",
+      "raw": "The paper \"Safety and efficacy of fecal microbiota transplantation for autoimmune diseases and autoinflammatory diseases: A systematic review and meta-analysis\" was cited in the Edinburgh Research Archive, University of Edinburgh (https://era.ed.ac.uk/items/76939d74-b1a3-4405-b2e5-ff559ab3f59a).",
+      "image": "assets/honors/h050.webp",
+      "link": "https://era.ed.ac.uk/items/76939d74-b1a3-4405-b2e5-ff559ab3f59a",
+      "linkLabel": "原始记录链接"
+    },
+    {
+      "id": "h051",
+      "sourceLine": 266,
+      "category": "impact",
+      "title": "研究获 Vegamega 益生菌指南引用",
+      "subject": "An elegant glass specimen bottle with probiotic cell motifs beside an open guidebook",
+      "raw": "The paper \"Efficacy and safety of gut microbiota-based therapies in autoimmune and rheumatic diseases: a systematic review and meta-analysis of 80 randomized controlled trials\" was cited by Vegamega, an Italian commercial probiotic company, in their probiotic product guide (https://vegamega.it/guida-ai-probiotici-cosa-sono-come-sceglierli). Based on this evidence, Vegamega developed commercial probiotic supplement products targeting autoimmune diseases.",
+      "image": "assets/honors/h051.webp",
+      "link": "https://vegamega.it/guida-ai-probiotici-cosa-sono-come-sceglierli",
+      "linkLabel": "原始记录链接"
+    },
+    {
+      "id": "h052",
+      "sourceLine": 267,
+      "category": "impact",
+      "title": "研究获肠脑轴教科书专章引用",
+      "subject": "A finely engraved brain and intestinal loop linked by flowing lines across an open textbook",
+      "raw": "The paper \"Efficacy and safety of gut microbiota-based therapies in autoimmune and rheumatic diseases: a systematic review and meta-analysis of 80 randomized controlled trials\" was cited in the textbook Biotics and the Gut–Brain Axis in Neurological Disorders, forming a dedicated chapter \"8.4 Clinical Trials on the role of microbiota in treating autoimmune diseases.\"",
+      "image": "assets/honors/h052.webp",
+      "link": "https://www.routledge.com/Biotics-and-the-Gut-Brain-Axis-in-Neurological-Disorders/Mishra-Ashique-Bhowmick/p/book/9781032882390",
+      "linkLabel": "出版社与书籍记录",
+      "bookCover": "assets/books/biotics.jpg"
+    },
+    {
+      "id": "h053",
+      "sourceLine": 268,
+      "category": "impact",
+      "title": "研究获 IFM 临床教育指南引用",
+      "subject": "A medical education book with botanical polyphenol leaves and a delicate liver engraving",
+      "raw": "The paper \"Efficacy and safety of dietary polyphenol supplementation in the treatment of non-alcoholic fatty liver disease: A systematic review and meta-analysis\" was cited by the Institute for Functional Medicine (IFM), a commercial medical education organization, in their clinical guidelines on the importance of digestion in chronic disease (https://www.ifm.org/articles/importance-digestion-chronic-disease). Based on this evidence, IFM developed commercial polyphenol supplementation treatment protocols and clinical training programs for fatty liver disease.",
+      "image": "assets/honors/h053.webp",
+      "link": "https://www.ifm.org/articles/importance-digestion-chronic-disease",
+      "linkLabel": "原始记录链接"
+    },
+    {
+      "id": "h054",
+      "sourceLine": 269,
+      "category": "impact",
+      "title": "研究获 Ribbon Checkup 肝脏健康指南引用",
+      "subject": "An engraved liver silhouette surrounded by grapes, tea leaves and an open guidebook",
+      "raw": "The paper \"Efficacy and safety of dietary polyphenol supplementation in the treatment of non-alcoholic fatty liver disease: A systematic review and meta-analysis\" was cited by Ribbon Checkup, a health technology company, in their liver health supplement guide (https://ribboncheckup.com/blogs/liver-health/best-supplements-for-fatty-liver). Based on this evidence, Ribbon Checkup developed commercial polyphenol-based dietary supplement products for non-alcoholic fatty liver disease.",
+      "image": "assets/honors/h054.webp",
+      "link": "https://ribboncheckup.com/blogs/liver-health/best-supplements-for-fatty-liver",
+      "linkLabel": "原始记录链接"
+    },
+    {
+      "id": "h055",
+      "sourceLine": 270,
+      "category": "impact",
+      "title": "研究获 Heal Your Nervous System 指南引用",
+      "subject": "A delicate neural tree with botanical berries and leaves beside an open nutrition guide",
+      "raw": "The paper \"Efficacy and safety of dietary polyphenol supplementation in the treatment of non-alcoholic fatty liver disease: A systematic review and meta-analysis\" was cited by Heal Your Nervous System, a commercial health platform, in their polyphenol-rich foods and supplements guide (https://healyournervoussystem.com/polyphenol-rich-foods-and-supplements/). Based on this evidence, this platform developed and promoted commercial functional food and supplement products rich in polyphenols.",
+      "image": "assets/honors/h055.webp",
+      "link": "https://healyournervoussystem.com/polyphenol-rich-foods-and-supplements/",
+      "linkLabel": "原始记录链接"
+    },
+    {
+      "id": "h056",
+      "sourceLine": 271,
+      "category": "impact",
+      "title": "研究列入 Vor Bio 科学出版物页面",
+      "subject": "An antique scientific journal with a monoclonal antibody motif and a laurel flourish",
+      "raw": "“Telitacicept: A novel horizon in targeting autoimmunity and rheumatic diseases.” (Journal of Autoimmunity) Listed on Vor Bio’s official scientific publications page.",
+      "image": "assets/honors/h056.webp",
+      "link": "https://www.google.com/search?q=%E2%80%9CTelitacicept%3A%20A%20novel%20horizon%20in%20targeting%20autoimmunity%20and%20rheumatic%20diseases.%E2%80%9D%20(Journal%20of%20Autoimmunity)%20Listed%20on%20Vor%20Bio%E2%80%99s%20official%20scientific%20publications%20page.",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h057",
+      "sourceLine": 272,
+      "category": "impact",
+      "title": "研究列入 Bioss 抗体产品参考文献",
+      "subject": "A finely engraved Y-shaped antibody beside a botanical specimen and a laboratory notebook",
+      "raw": "“Exploring the effect of Gouqi Nuzhen Liuhe Decoction on the PI3K/mTOR Signaling Pathway for Premature Ovarian Insufficiency based on system pharmacology. Cell Press - Heliyon” Listed as a product-related publication in Bioss's PIK3R1 antibody product information.",
+      "image": "assets/honors/h057.webp",
+      "link": "https://www.google.com/search?q=%E2%80%9CExploring%20the%20effect%20of%20Gouqi%20Nuzhen%20Liuhe%20Decoction%20on%20the%20PI3K%2FmTOR%20Signaling%20Pathway%20for%20Premature%20Ovarian%20Insufficiency%20based%20on%20system%20pharmacology.%20Cell%20Press%20-%20Heliyon%E2%80%9D%20Listed%20as%20a%20product-related%20publication%20in%20Bioss's%20PI",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h058",
+      "sourceLine": 273,
+      "category": "impact",
+      "title": "研究列入 NCBI MedGen 诊断与预后参考",
+      "subject": "A delicate X-shaped chromosome with an open diagnostic reference book and magnifying glass",
+      "raw": "“Infection-Triggered Multiple Organ Dysfunction Syndrome as the Initial Presentation of Undiagnosed Turner Syndrome in an 11-Year-Old Girl, Frontiers in Medicine,” Listed as a diagnosis- and prognosis-related reference under both the Diagnosis and Prognosis sections of the NCBI MedGen entry for Chromosome Xp22 Deletion Syndrome.",
+      "image": "assets/honors/h058.webp",
+      "link": "https://www.google.com/search?q=%E2%80%9CInfection-Triggered%20Multiple%20Organ%20Dysfunction%20Syndrome%20as%20the%20Initial%20Presentation%20of%20Undiagnosed%20Turner%20Syndrome%20in%20an%2011-Year-Old%20Girl%2C%20Frontiers%20in%20Medicine%2C%E2%80%9D%20Listed%20as%20a%20diagnosis-%20and%20prognosis-related%20reference%20under%20both%20",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h059",
+      "sourceLine": 274,
+      "category": "impact",
+      "title": "TOGGLE 研究获 CiteAb 产品文献索引",
+      "subject": "A branching single-cell fate tree and a Y-shaped antibody beside a vintage index drawer",
+      "raw": "“Chen, J.*,  Chen, Z., Sun, T., Jiang, E., Liu, K., Nong, Y., ... & Carll, A. P. (2025). TOGGLE delineates fate and function within individual cell types via single-cell transcriptomics. bioRxiv” Indexed by CiteAb as an antibody-related publication on the product page for Affinity Biosciences' Phospho-Smad1/5/9 (Ser463+Ser465) Antibody (AF8313).",
+      "image": "assets/honors/h059.webp",
+      "link": "https://www.google.com/search?q=%E2%80%9CChen%2C%20J.*%2C%20%20Chen%2C%20Z.%2C%20Sun%2C%20T.%2C%20Jiang%2C%20E.%2C%20Liu%2C%20K.%2C%20Nong%2C%20Y.%2C%20...%20%26%20Carll%2C%20A.%20P.%20(2025).%20TOGGLE%20delineates%20fate%20and%20function%20within%20individual%20cell%20types%20via%20single-cell%20transcriptomics.%20bioRxiv%E2%80%9D%20Indexed%20by%20CiteAb%20as%20an%20antibody-r",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h060",
+      "sourceLine": 275,
+      "category": "impact",
+      "title": "研究获 Examine 指南引用",
+      "subject": "An open evidence review book with a botanical polyphenol branch and a polished magnifying lens",
+      "raw": "“Efficacy and safety of dietary polyphenol supplementation in the treatment of non-alcoholic fatty liver disease: a systematic review and meta-analysis. Frontiers in Immunology, 13, 949746.” Cited by the Examine (Association) Guidelines",
+      "image": "assets/honors/h060.webp",
+      "link": "https://www.google.com/search?q=%E2%80%9CEfficacy%20and%20safety%20of%20dietary%20polyphenol%20supplementation%20in%20the%20treatment%20of%20non-alcoholic%20fatty%20liver%20disease%3A%20a%20systematic%20review%20and%20meta-analysis.%20Frontiers%20in%20Immunology%2C%2013%2C%20949746.%E2%80%9D%20Cited%20by%20the%20Examine%20(Association)%20Guid",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h061",
+      "sourceLine": 276,
+      "category": "impact",
+      "title": "研究获世界胃肠病学组织文献引用",
+      "subject": "A medical book, globe and small intestinal anatomy engraving in a laurel frame",
+      "raw": "“Safety and efficacy of fecal microbiota transplantation for autoimmune diseases and autoinflammatory diseases: A systematic review and meta-analysis. Frontiers in Immunology, 13, 944387.” Cited by World Gastroenterology Organisation “Diving Beyond the Surface: Ethical Frontiers of Fecal Microbiota Transplantation in the Pediatric Population”",
+      "image": "assets/honors/h061.webp",
+      "link": "https://www.google.com/search?q=%E2%80%9CSafety%20and%20efficacy%20of%20fecal%20microbiota%20transplantation%20for%20autoimmune%20diseases%20and%20autoinflammatory%20diseases%3A%20A%20systematic%20review%20and%20meta-analysis.%20Frontiers%20in%20Immunology%2C%2013%2C%20944387.%E2%80%9D%20Cited%20by%20World%20Gastroenterology%20Organisat",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h062",
+      "sourceLine": 277,
+      "category": "impact",
+      "title": "研究获 BSR 2026 临床指南引用",
+      "subject": "A finely etched joint and an open clinical guideline volume, laurel flourish, no official logos",
+      "raw": "“Efficacy and safety of gut microbiota-based therapies in autoimmune and rheumatic diseases: a systematic review and meta-analysis of 80 randomized controlled trials. BMC Medicine. 2024;22:110. ” Cited in the British Society for Rheumatology’s 2026 clinical guideline on inflammatory arthritis pain management (Reference 156).",
+      "image": "assets/honors/h062.webp",
+      "link": "https://www.google.com/search?q=%E2%80%9CEfficacy%20and%20safety%20of%20gut%20microbiota-based%20therapies%20in%20autoimmune%20and%20rheumatic%20diseases%3A%20a%20systematic%20review%20and%20meta-analysis%20of%2080%20randomized%20controlled%20trials.%20BMC%20Medicine.%202024%3B22%3A110.%20%E2%80%9D%20Cited%20in%20the%20British%20Society%20for%20R",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h063",
+      "sourceLine": 282,
+      "category": "certificates",
+      "title": "AWS 生成式 AI 技术训练证书",
+      "subject": "An engraved cloud containing a delicate generative neural lattice, fountain pen and oak sprig",
+      "raw": "Generative AI: Technical Skill Certificate of Completion, Amazon Web Services (AWS). Issued May 23, 2024. Recipient: Junpeng Chen.",
+      "image": "assets/honors/h063.webp",
+      "link": "https://www.google.com/search?q=Generative%20AI%3A%20Technical%20Skill%20Certificate%20of%20Completion%2C%20Amazon%20Web%20Services%20(AWS).%20Issued%20May%2023%2C%202024.%20Recipient%3A%20Junpeng%20Chen.",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h064",
+      "sourceLine": 283,
+      "category": "certificates",
+      "title": "Microsoft Azure 数据科学家专业证书",
+      "subject": "A scholarly cloud computing globe with small data points and a drafting compass",
+      "raw": "Microsoft Azure Data Scientist Associate (DP-100) Professional Certificate (5-course program), Microsoft. Completed March 8, 2024. Recipient: Junpeng Chen. Verified at coursera.org/verify/professional-cert/VJBWFVLBA4H6",
+      "image": "assets/honors/h064.webp",
+      "link": "https://coursera.org/verify/professional-cert/VJBWFVLBA4H6",
+      "linkLabel": "原始记录链接"
+    },
+    {
+      "id": "h065",
+      "sourceLine": 284,
+      "category": "certificates",
+      "title": "IBM 机器学习专业证书",
+      "subject": "An antique analytical engine merging with a fine neural network diagram and laurel",
+      "raw": "IBM Machine Learning Professional Certificate (6-course program), IBM. Completed March 12, 2024. Recipient: Junpeng Chen. Verified at coursera.org/verify/professional-cert/FPA6YESHAEHV",
+      "image": "assets/honors/h065.webp",
+      "link": "https://coursera.org/verify/professional-cert/FPA6YESHAEHV",
+      "linkLabel": "原始记录链接"
+    },
+    {
+      "id": "h066",
+      "sourceLine": 285,
+      "category": "certificates",
+      "title": "IBM 监督学习：回归",
+      "subject": "A vintage graph paper sheet with a fitted regression curve, brass dividers and quill",
+      "raw": "Supervised Machine Learning: Regression (Course Certificate), IBM. Completed March 13, 2024. Recipient: Junpeng Chen. Verified at coursera.org/verify/SAEFAXV2KDP5",
+      "image": "assets/honors/h066.webp",
+      "link": "https://coursera.org/verify/SAEFAXV2KDP5",
+      "linkLabel": "原始记录链接"
+    },
+    {
+      "id": "h067",
+      "sourceLine": 286,
+      "category": "certificates",
+      "title": "IBM 无监督学习",
+      "subject": "Three elegant constellations of clustered data points beneath a magnifying glass",
+      "raw": "Unsupervised Machine Learning (Course Certificate), IBM. Completed May 9, 2024. Recipient: Junpeng Chen. Verified at coursera.org/verify/PQJKL3NSEV3X",
+      "image": "assets/honors/h067.webp",
+      "link": "https://coursera.org/verify/PQJKL3NSEV3X",
+      "linkLabel": "原始记录链接"
+    },
+    {
+      "id": "h068",
+      "sourceLine": 287,
+      "category": "certificates",
+      "title": "Microsoft DP-100 考试备考课程",
+      "subject": "An open study notebook, cloud computing motif and brass hourglass",
+      "raw": "Microsoft Course Certificate, completed Prepare for DP-100: Data Science on Microsoft Azure Exam, authorized by Microsoft. Verified at coursera.org/account/accomplishments/verify/ER7APWSUDSKU",
+      "image": "assets/honors/h068.webp",
+      "link": "https://coursera.org/account/accomplishments/verify/ER7APWSUDSKU",
+      "linkLabel": "原始记录链接"
+    },
+    {
+      "id": "h069",
+      "sourceLine": 288,
+      "category": "certificates",
+      "title": "Azure 面向数据科学家的机器学习",
+      "subject": "An engraved cloud above a delicate analytical engine and scientific notebook",
+      "raw": "Microsoft Azure Machine Learning for Data Scientists (Course Certificate), Microsoft. Completed March 8, 2024. Recipient: Junpeng Chen. Verified at coursera.org/verify/FUMY7GNNQZ2F",
+      "image": "assets/honors/h069.webp",
+      "link": "https://coursera.org/verify/FUMY7GNNQZ2F",
+      "linkLabel": "原始记录链接"
+    },
+    {
+      "id": "h070",
+      "sourceLine": 289,
+      "category": "certificates",
+      "title": "Azure 机器学习模型构建",
+      "subject": "Three layered computational blocks inside a cloud, elegant drawing instruments",
+      "raw": "Microsoft Course Certificate, Create Machine Learning Models in Microsoft Azure, Microsoft. Date: March 7, 2024. Verified at coursera.org/verify/HG6ZWMRN329A",
+      "image": "assets/honors/h070.webp",
+      "link": "https://coursera.org/verify/HG6ZWMRN329A",
+      "linkLabel": "原始记录链接"
+    },
+    {
+      "id": "h071",
+      "sourceLine": 290,
+      "category": "certificates",
+      "title": "IBM 机器学习探索性数据分析",
+      "subject": "An antique magnifying glass over a page of small histograms and carefully clustered data",
+      "raw": "Exploratory Data Analysis for Machine Learning (Course Certificate), IBM. Completed March 12, 2024. Recipient: Junpeng Chen. Verified at: coursera.org/verify/HQCFD5RGDCZZ",
+      "image": "assets/honors/h071.webp",
+      "link": "https://coursera.org/verify/HQCFD5RGDCZZ",
+      "linkLabel": "原始记录链接"
+    },
+    {
+      "id": "h072",
+      "sourceLine": 291,
+      "category": "certificates",
+      "title": "IBM 监督学习：分类",
+      "subject": "A botanical branching decision tree separating two groups of engraved geometric specimens",
+      "raw": "Supervised Machine Learning: Classification (Course Certificate), IBM. Completed March 12, 2024. Recipient: Junpeng Chen. Verified at: coursera.org/verify/2KKE36E92EL4",
+      "image": "assets/honors/h072.webp",
+      "link": "https://coursera.org/verify/2KKE36E92EL4",
+      "linkLabel": "原始记录链接"
+    },
+    {
+      "id": "h073",
+      "sourceLine": 292,
+      "category": "certificates",
+      "title": "IBM 机器学习 Capstone",
+      "subject": "An assembled analytical machine on a scholarly table with completed model diagrams and laurel",
+      "raw": "Machine Learning Capstone (Course Certificate), IBM. Completed March 12, 2024. Recipient: Junpeng Chen. Verified at: coursera.org/verify/DSSV6SPKCCQE",
+      "image": "assets/honors/h073.webp",
+      "link": "https://coursera.org/verify/DSSV6SPKCCQE",
+      "linkLabel": "原始记录链接"
+    },
+    {
+      "id": "h074",
+      "sourceLine": 293,
+      "category": "certificates",
+      "title": "Azure 机器学习解决方案构建与运行",
+      "subject": "A fine clockwork engine beneath an engraved cloud linked by orderly paths",
+      "raw": "Build and Operate Machine Learning Solutions with Azure (Course Certificate), Microsoft. Completed March 8, 2024. Recipient: Junpeng Chen. Verified at: coursera.org/verify/JFYR55WRLS8C",
+      "image": "assets/honors/h074.webp",
+      "link": "https://coursera.org/verify/JFYR55WRLS8C",
+      "linkLabel": "原始记录链接"
+    },
+    {
+      "id": "h075",
+      "sourceLine": 294,
+      "category": "certificates",
+      "title": "IBM 深度学习与强化学习",
+      "subject": "An intricate layered neural network and a small chess knight learning a winding path",
+      "raw": "Deep Learning and Reinforcement Learning (Course Certificate), IBM. Completed March 12, 2024. Recipient: Junpeng Chen. Verified at: coursera.org/verify/K3QVUKPYNNV6",
+      "image": "assets/honors/h075.webp",
+      "link": "https://coursera.org/verify/K3QVUKPYNNV6",
+      "linkLabel": "原始记录链接"
+    },
+    {
+      "id": "h076",
+      "sourceLine": 295,
+      "category": "certificates",
+      "title": "机器学习项目结构化",
+      "subject": "An orderly stack of project notebooks, branching diagram and brass ruler",
+      "raw": "Structuring Machine Learning Projects (Course Certificate), deeplearning.ai via Coursera. Completed August 4, 2020. Instructor: Andrew Ng. Recipient: Junpeng Chen. Verified at: https://coursera.org/verify/E4MTTBAXHTPB.\n\nCV 补充记录：Certificate of Completion, Structuring Machine Learning Projects (deeplearning.ai via Coursera; Instructor: Andrew Ng). August 4, 2020. Verified at coursera.org/verify/EaMTTBAXHTPB.",
+      "image": "assets/honors/h076.webp",
+      "alsoListedAt": [
+        303
+      ],
+      "alsoListedRaw": [
+        "Certificate of Completion, Structuring Machine Learning Projects (deeplearning.ai via Coursera; Instructor: Andrew Ng). August 4, 2020. Verified at coursera.org/verify/EaMTTBAXHTPB."
+      ],
+      "link": "https://coursera.org/verify/E4MTTBAXHTPB",
+      "linkLabel": "原始记录链接"
+    },
+    {
+      "id": "h077",
+      "sourceLine": 296,
+      "category": "certificates",
+      "title": "昆士兰大学系统生理学专业证书",
+      "subject": "A dignified anatomical heart, kidney and lung in a scholarly oval composition",
+      "raw": "Systems Physiology Professional Certificate, The University of Queensland. Completed and issued May 2024. Recipient: Junpeng Chen.",
+      "image": "assets/honors/h077.webp",
+      "link": "https://www.google.com/search?q=Systems%20Physiology%20Professional%20Certificate%2C%20The%20University%20of%20Queensland.%20Completed%20and%20issued%20May%202024.%20Recipient%3A%20Junpeng%20Chen.",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h078",
+      "sourceLine": 297,
+      "category": "certificates",
+      "title": "Systems2x 内分泌、肾脏与胃肠系统",
+      "subject": "Delicate anatomical kidney and intestinal motifs with fine gland-like scientific forms",
+      "raw": "Systems2x: Endocrine, Renal and Gastrointestinal Systems (Verified Certificate), The University of Queensland. Completed May 1, 2024. Recipient: Junpeng Chen. Verified at: https://courses.edx.org/certificates/9a70e49c1f59421b8cc69d2e68851631",
+      "image": "assets/honors/h078.webp",
+      "link": "https://courses.edx.org/certificates/9a70e49c1f59421b8cc69d2e68851631",
+      "linkLabel": "原始记录链接"
+    },
+    {
+      "id": "h079",
+      "sourceLine": 298,
+      "category": "certificates",
+      "title": "Systems1x 心血管与呼吸系统",
+      "subject": "An anatomical heart and pair of lungs linked by fine vessels and a laurel sprig",
+      "raw": "Systems1x: Cardiovascular & Respiratory Systems (Verified Certificate), The University of Queensland. Completed prior to April 13, 2024 (Issued April 13, 2024). Recipient: Junpeng Chen. Verified at: https://courses.edx.org/certificates/371c3e0fca5e47adbc5a72619fd4ad8f",
+      "image": "assets/honors/h079.webp",
+      "link": "https://courses.edx.org/certificates/371c3e0fca5e47adbc5a72619fd4ad8f",
+      "linkLabel": "原始记录链接"
+    },
+    {
+      "id": "h080",
+      "sourceLine": 299,
+      "category": "certificates",
+      "title": "Stanford / deeplearning.ai 机器学习专项",
+      "subject": "An open machine learning textbook with an analytical engine, neural nodes and laurel",
+      "raw": "Machine Learning Specialization Certificate (3-course program), Stanford University / deeplearning.ai via Coursera. Completed May 8, 2024. Instructor: Andrew Ng. Recipient: Junpeng Chen. Verified at: https://coursera.org/verify/specialization/GLJRUJTPGHYF",
+      "image": "assets/honors/h062.webp",
+      "illustrationReused": true,
+      "link": "https://coursera.org/verify/specialization/GLJRUJTPGHYF",
+      "linkLabel": "原始记录链接"
+    },
+    {
+      "id": "h081",
+      "sourceLine": 300,
+      "category": "certificates",
+      "title": "Stanford 高级学习算法",
+      "subject": "A fine branching algorithm tree, brass dividers and an elegant layered data diagram",
+      "raw": "Advanced Learning Algorithms (Course Certificate), Stanford University / deeplearning.ai via Coursera. Completed May 8, 2024. Instructor: Andrew Ng. Recipient: Junpeng Chen. Verified at: https://coursera.org/verify/GVW4GD3YZW74",
+      "image": "assets/honors/h070.webp",
+      "illustrationReused": true,
+      "link": "https://coursera.org/verify/GVW4GD3YZW74",
+      "linkLabel": "原始记录链接"
+    },
+    {
+      "id": "h082",
+      "sourceLine": 301,
+      "category": "certificates",
+      "title": "CITI 科研诚信基础课程",
+      "subject": "A balanced pair of brass scales, open research notebook and a precise fountain pen",
+      "raw": "Responsible Conduct of Research (RCR) Basic Course Certificate, CITI Program. Completed October 17, 2024 (Score: 100%; Expires October 17, 2027). Institution: University of Louisville (Physiology). Record ID: 65811343. Verified at: https://www.citiprogram.org/verify/?kf118f7a8-d1b6-4c83-bcca-d436c0bd9fd0-65811343\n\nCV 补充记录：Responsible Conduct of Research (RCR) Basic Course Certificate of Completion, CITI Program. Completed October 17, 2024 (Expires October 17, 2027). Institution: University of Louisville (Physiology). Record ID: 65811343. Verified at: https://www.citiprogram.org/verify/?wf3ac7ef1-afc4-4e5f-8690-bc24d09fd8fa-65811343",
+      "image": "assets/honors/h005.webp",
+      "alsoListedAt": [
+        302
+      ],
+      "alsoListedRaw": [
+        "Responsible Conduct of Research (RCR) Basic Course Certificate of Completion, CITI Program. Completed October 17, 2024 (Expires October 17, 2027). Institution: University of Louisville (Physiology). Record ID: 65811343. Verified at: https://www.citiprogram.org/verify/?wf3ac7ef1-afc4-4e5f-8690-bc24d09fd8fa-65811343"
+      ],
+      "illustrationReused": true,
+      "link": "https://www.citiprogram.org/verify/?kf118f7a8-d1b6-4c83-bcca-d436c0bd9fd0-65811343",
+      "linkLabel": "原始记录链接"
+    },
+    {
+      "id": "h083",
+      "sourceLine": 304,
+      "category": "certificates",
+      "title": "NAIE 网络人工智能云平台训练",
+      "subject": "An engraved cloud and globe linked by fine network lines to a small analytical machine",
+      "raw": "NAIE (Network Artificial Intelligence Engine) Cloud Service Platform Online Training Course (Huawei-related network AI platform; Issued by: Beijing Chinasoft International Education Technology Co., Ltd.). September 15, 2020 (issued September 2020).",
+      "image": "assets/honors/h073.webp",
+      "illustrationReused": true,
+      "link": "https://www.google.com/search?q=NAIE%20(Network%20Artificial%20Intelligence%20Engine)%20Cloud%20Service%20Platform%20Online%20Training%20Course%20(Huawei-related%20network%20AI%20platform%3B%20Issued%20by%3A%20Beijing%20Chinasoft%20International%20Education%20Technology%20Co.%2C%20Ltd.).%20September%2015%2C%202020%20(issue",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h084",
+      "sourceLine": 305,
+      "category": "certificates",
+      "title": "西湖大学实验室安全资格 · 理论",
+      "subject": "An antique laboratory safety notebook, protective spectacles and a closed specimen bottle",
+      "raw": "Laboratory Safety Qualification Certificate (Theoretical Category), Westlake University Laboratory Safety Access Examination. Passed March 2023 (issued March 16, 2023; valid until February 2024). Recipient: Chen Junpeng.",
+      "image": "assets/honors/h028.webp",
+      "illustrationReused": true,
+      "link": "https://www.google.com/search?q=Laboratory%20Safety%20Qualification%20Certificate%20(Theoretical%20Category)%2C%20Westlake%20University%20Laboratory%20Safety%20Access%20Examination.%20Passed%20March%202023%20(issued%20March%2016%2C%202023%3B%20valid%20until%20February%202024).%20Recipient%3A%20Chen%20Junpeng.",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h085",
+      "sourceLine": 306,
+      "category": "certificates",
+      "title": "西湖大学实验室安全资格 · 实验",
+      "subject": "A pair of laboratory gloves, protective spectacles and a safe conical flask in an elegant vignette",
+      "raw": "Laboratory Safety Qualification Certificate (Experimental Category), Westlake University Laboratory Safety Access Examination. Passed March 2023 (issued March 16, 2023; valid until February 2024). Recipient: Chen Junpeng.",
+      "image": "assets/honors/h028.webp",
+      "illustrationReused": true,
+      "link": "https://www.google.com/search?q=Laboratory%20Safety%20Qualification%20Certificate%20(Experimental%20Category)%2C%20Westlake%20University%20Laboratory%20Safety%20Access%20Examination.%20Passed%20March%202023%20(issued%20March%2016%2C%202023%3B%20valid%20until%20February%202024).%20Recipient%3A%20Chen%20Junpeng.",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h086",
+      "sourceLine": 307,
+      "category": "certificates",
+      "title": "全国大学英语四级考试",
+      "subject": "A quill, small stack of English language books and a listening horn, no letters",
+      "raw": "National College English Test Band 4 (CET-4), Score: 427 (Listening 163, Reading 117, Writing & Translation 147). Issued by: Ministry of Education Examination Center. June 2019. Recipient: Chen Junpeng (Hunan University of Science and Technology).",
+      "image": "assets/honors/h064.webp",
+      "illustrationReused": true,
+      "link": "https://www.google.com/search?q=National%20College%20English%20Test%20Band%204%20(CET-4)%2C%20Score%3A%20427%20(Listening%20163%2C%20Reading%20117%2C%20Writing%20%26%20Translation%20147).%20Issued%20by%3A%20Ministry%20of%20Education%20Examination%20Center.%20June%202019.%20Recipient%3A%20Chen%20Junpeng%20(Hunan%20University%20of%20Science",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h087",
+      "sourceLine": 308,
+      "category": "certificates",
+      "title": "Google Cloud 图像描述模型课程",
+      "subject": "A small framed landscape image connected to a neural network and an engraved cloud",
+      "raw": "Create Image Captioning Models (Course Certificate), Google Cloud via Coursera. Completed June 3, 2024. Recipient: Junpeng Chen. Verify at: coursera.org/verify/XLAP8YX6PUAC",
+      "image": "assets/honors/h073.webp",
+      "illustrationReused": true,
+      "link": "https://coursera.org/verify/XLAP8YX6PUAC",
+      "linkLabel": "原始记录链接"
+    },
+    {
+      "id": "h088",
+      "sourceLine": 309,
+      "category": "certificates",
+      "title": "Google Cloud Transformer 与 BERT 模型",
+      "subject": "An open book with interconnected attention arcs flowing between rows of abstract tokens, cloud motif",
+      "raw": "Transformer Models and BERT Model (Course Certificate), Google Cloud via Coursera. Completed June 3, 2024. Recipient: Junpeng Chen. Verify at: coursera.org/verify/ELN2YT58SAAU",
+      "image": "assets/honors/h074.webp",
+      "illustrationReused": true,
+      "link": "https://coursera.org/verify/ELN2YT58SAAU",
+      "linkLabel": "原始记录链接"
+    },
+    {
+      "id": "h089",
+      "sourceLine": null,
+      "category": "additional",
+      "title": "Lifetime Honorary Research Fellow",
+      "subject": "An antique scholarly chair, open medical book and dignified laurel wreath representing honorary research fellowship",
+      "raw": "Lifetime Honorary Research Fellow — Qianyuan Baotang / Shaoxing Kebei Hospital. 荣誉图标示 Lifetime Honorary Research Fellow；CV 在 Shaoxing Medical Alliance 研究经历中列示 Honor Senior Researcher（July 2024）。",
+      "image": "assets/honors/h005.webp",
+      "illustrationReused": true,
+      "link": "https://www.google.com/search?q=Lifetime%20Honorary%20Research%20Fellow%20%E2%80%94%20Qianyuan%20Baotang%20%2F%20Shaoxing%20Kebei%20Hospital.%20%E8%8D%A3%E8%AA%89%E5%9B%BE%E6%A0%87%E7%A4%BA%20Lifetime%20Honorary%20Research%20Fellow%EF%BC%9BCV%20%E5%9C%A8%20Shaoxing%20Medical%20Alliance%20%E7%A0%94%E7%A9%B6%E7%BB%8F%E5%8E%86%E4%B8%AD%E5%88%97%E7%A4%BA%20Honor%20Senior%20Researcher%EF%BC%88July%202024%EF%BC%89%E3%80%82",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h090",
+      "sourceLine": null,
+      "category": "additional",
+      "title": "Wiley Top Cited Article · 2021–2022",
+      "subject": "An open scientific journal with radiating citation links and a stately laurel wreath",
+      "raw": "Wiley Top Cited Article, 2021–2022. 依据提供的荣誉图片。",
+      "image": "assets/honors/h043.webp",
+      "illustrationReused": true,
+      "link": "https://www.google.com/search?q=Wiley%20Top%20Cited%20Article%2C%202021%E2%80%932022.%20%E4%BE%9D%E6%8D%AE%E6%8F%90%E4%BE%9B%E7%9A%84%E8%8D%A3%E8%AA%89%E5%9B%BE%E7%89%87%E3%80%82",
+      "linkLabel": "相关记录检索"
+    },
+    {
+      "id": "h091",
+      "sourceLine": null,
+      "category": "additional",
+      "title": "Amazon Scholar Program Award · 2024.10",
+      "subject": "An elegant academic scholarship lamp, open book and small gold laurel medal",
+      "raw": "Amazon Scholar Program — Award Certificate, October 2024. 依据提供的荣誉图片。",
+      "image": "assets/honors/h001.webp",
+      "illustrationReused": true,
+      "link": "https://www.google.com/search?q=Amazon%20Scholar%20Program%20%E2%80%94%20Award%20Certificate%2C%20October%202024.%20%E4%BE%9D%E6%8D%AE%E6%8F%90%E4%BE%9B%E7%9A%84%E8%8D%A3%E8%AA%89%E5%9B%BE%E7%89%87%E3%80%82",
+      "linkLabel": "相关记录检索"
+    }
+  ],
+  "categories": {
+    "awards": "奖项与认可",
+    "service": "志愿与实践",
+    "impact": "研究影响",
+    "certificates": "专业证书",
+    "additional": "荣誉图补充"
+  },
+  "memberships": [
+    {
+      "sourceLine": 149,
+      "title": "American College of Cardiology",
+      "url": "https://www.acc.org/",
+      "image": "assets/honors/h079.webp",
+      "raw": "2025 – Present    Member, American College of Cardiology",
+      "status": "Member",
+      "period": "2025 – Present"
+    },
+    {
+      "sourceLine": 150,
+      "title": "American Heart Association",
+      "url": "https://www.heart.org/",
+      "image": "assets/honors/h079.webp",
+      "raw": "2025 – Present\tMember, American Heart Association",
+      "status": "Member",
+      "period": "2025 – Present"
+    },
+    {
+      "sourceLine": 151,
+      "title": "American Association for the Advancement of Science",
+      "url": "https://www.aaas.org/",
+      "image": "assets/honors/h005.webp",
+      "raw": "2025 – Present\tMember, American Association for the Advancement of Science (Invited to join)",
+      "status": "Invited to join",
+      "period": "2025 – Present"
+    },
+    {
+      "sourceLine": 152,
+      "title": "e-Health Journal",
+      "url": "https://ojs.sin-chn.com/index.php/ehj/about/editorialTeam",
+      "image": "assets/honors/h043.webp",
+      "raw": "2025 – Present    Editor Board Member, e-Health Journal (https://ojs.sin-chn.com/index.php/ehj/about/editorialTeam)",
+      "status": "Editorial board",
+      "period": "2025 – Present"
+    },
+    {
+      "sourceLine": 154,
+      "title": "Chinese Association of Pathophysiology",
+      "url": "https://caop.scimall.org.cn/c118",
+      "image": "assets/honors/h077.webp",
+      "raw": "2026 – Present\tMember, Chinese Association of Pathophysiology",
+      "status": "Member",
+      "period": "2026 – Present"
+    },
+    {
+      "sourceLine": 155,
+      "title": "Heart Failure Society of America",
+      "url": "https://hfsa.org/",
+      "image": "assets/honors/h079.webp",
+      "raw": "2026 – Present\tMember, Heart Failure Society of America",
+      "status": "Member",
+      "period": "2026 – Present"
+    },
+    {
+      "sourceLine": 156,
+      "title": "International Society of Differentiation",
+      "url": "https://www.isdifferentiation.org/Pages/default.aspx",
+      "image": "assets/honors/h074.webp",
+      "raw": "2026 – Present\tMember, International Society of Differentiation",
+      "status": "Member",
+      "period": "2026 – Present"
+    },
+    {
+      "sourceLine": 157,
+      "title": "Epigenetics Society",
+      "url": "https://epigeneticssocietyint.com/",
+      "image": "assets/honors/h074.webp",
+      "raw": "2026 – Present\tMember, Epigenetics Society",
+      "status": "Member",
+      "period": "2026 – Present"
+    },
+    {
+      "sourceLine": 158,
+      "title": "International Society for Heart Research",
+      "url": "https://ishrworld.org/",
+      "image": "assets/honors/h079.webp",
+      "raw": "2026 – Present\tMember, International Society for Heart Research",
+      "status": "Member",
+      "period": "2026 – Present"
+    },
+    {
+      "sourceLine": 159,
+      "title": "NIH International Myositis Assessment & Clinical Studies Group",
+      "url": "https://www.niehs.nih.gov/research/resources/imacs",
+      "image": "assets/honors/h077.webp",
+      "raw": "2026 – Present\tMember, NIH International Myositis Assessment & Clinical Studies Group",
+      "status": "Member",
+      "period": "2026 – Present"
+    },
+    {
+      "sourceLine": 160,
+      "title": "North American Vascular Biology Organization",
+      "url": "https://www.navbo.org/",
+      "image": "assets/honors/h079.webp",
+      "raw": "2026 – Present\tMember, North American Vascular Biology Organization",
+      "status": "Member",
+      "period": "2026 – Present"
+    },
+    {
+      "sourceLine": 161,
+      "title": "Kentucky Academy of Science",
+      "url": "https://www.kyscience.org/",
+      "image": "assets/honors/h005.webp",
+      "raw": "2026 – Present\tMember, Kentucky Academy of Science",
+      "status": "Member",
+      "period": "2026 – Present"
+    },
+    {
+      "sourceLine": 162,
+      "title": "Data and Metadata",
+      "url": "https://dm.ageditor.ar/index.php/dm/about/editorialTeam",
+      "image": "assets/honors/h043.webp",
+      "raw": "2023 – Present    Editor Board Member, Data and Metadata (https://dm.ageditor.ar/index.php/dm/about/editorialTeam)",
+      "status": "Editorial board",
+      "period": "2023 – Present"
+    }
+  ],
+  "patents": [
+    {
+      "id": "ip1",
+      "sourceLine": 133,
+      "raw": "Dynamic Analysis System for Crowd Flow under Deep CNN Framework Patent. National Copyright Administration of the People's Republic of China, Original authorized name: CNN下深度框架下人潮云动态分析系统 (2019SR1049122)",
+      "title": "Dynamic Analysis System for Crowd Flow under Deep CNN Framework",
+      "number": "2019SR1049122",
+      "status": "软件著作权",
+      "url": "https://www.ccopyright.com.cn/",
+      "linkLabel": "中国版权保护中心",
+      "image": "assets/honors/h073.webp"
+    },
+    {
+      "id": "ip2",
+      "sourceLine": 134,
+      "raw": "Markedly Identifying Language Teaching Software. National Copyright Administration of the People's Republic of China, Original authorized name: 模式匹配识别性语言教学软件 (2019SR1049112)",
+      "title": "Markedly Identifying Language Teaching Software",
+      "number": "2019SR1049112",
+      "status": "软件著作权",
+      "url": "https://www.ccopyright.com.cn/",
+      "linkLabel": "中国版权保护中心",
+      "image": "assets/honors/h073.webp"
+    },
+    {
+      "id": "ip3",
+      "sourceLine": 135,
+      "raw": "A monocular vision-based automatic measurement system and measurement method (CN202111461578.3) Granted publication number: CN114111580B, Huaqiao University, Original authorized name: 一种基于单目视觉的自动测量系统及测量方法 (CN202111461578.3) 授权公告号: CN114111580B, 华侨大学",
+      "title": "A monocular vision-based automatic measurement system and measurement method",
+      "number": "CN114111580B",
+      "status": "发明授权",
+      "url": "https://patents.google.com/patent/CN114111580B/zh",
+      "linkLabel": "查看专利公开记录",
+      "image": "assets/honors/h025.webp"
+    },
+    {
+      "id": "ip4",
+      "sourceLine": 136,
+      "raw": "A binocular vision-based underwater three-dimensional automatic measurement system (CN202111460173.8) Granted publication number: CN114234801B, Huaqiao University, Original authorized name: 一种基于双目视觉的水下三维自动测量系统 (CN202111460173.8) 授权公告号: CN114234801B, 华侨大学",
+      "title": "A binocular vision-based underwater three-dimensional automatic measurement system",
+      "number": "CN114234801B",
+      "status": "发明授权",
+      "url": "https://patents.google.com/patent/CN114234801B/zh",
+      "linkLabel": "查看专利公开记录",
+      "image": "assets/honors/h025.webp"
+    },
+    {
+      "id": "ip5",
+      "sourceLine": 137,
+      "raw": "A binocular vision-based underwater three-dimensional automatic measurement system and measurement method (CN202111460173.8) Publication number: CN114234801A, Huaqiao University, Original authorized name: 一种基于双目视觉的水下三维自动测量系统及测量方法 (CN202111460173.8) 申请公布号: CN114234801A, 华侨大学",
+      "title": "A binocular vision-based underwater three-dimensional automatic measurement system and measurement method",
+      "number": "CN114234801A",
+      "status": "发明申请公开",
+      "url": "https://patents.google.com/patent/CN114234801A/zh",
+      "linkLabel": "查看专利公开记录",
+      "image": "assets/honors/h025.webp"
+    },
+    {
+      "id": "ip6",
+      "sourceLine": 138,
+      "raw": "A monocular vision-based automatic measurement system and measurement method (CN202111461578.3) Publication number: CN114111580A, Huaqiao University, Original authorized name: 一种基于单目视觉的自动测量系统及测量方法 (CN202111461578.3) 申请公布号: CN114111580A, 华侨大学",
+      "title": "A monocular vision-based automatic measurement system and measurement method",
+      "number": "CN114111580A",
+      "status": "发明申请公开",
+      "url": "https://patents.google.com/patent/CN114111580A/zh",
+      "linkLabel": "查看专利公开记录",
+      "image": "assets/honors/h025.webp"
+    },
+    {
+      "id": "ip7",
+      "sourceLine": 139,
+      "raw": "A composite hexagonal energy-absorbing structure (CN202120492796.2) Granted publication number: CN214985681U, Jiangxi University of Applied Science and Technology, Original authorized name: 一种复合六边形吸能结构 (CN202120492796.2) 授权公告号: CN214985681U, 江西应用科技学院",
+      "title": "A composite hexagonal energy-absorbing structure",
+      "number": "CN214985681U",
+      "status": "实用新型授权",
+      "url": "https://patents.google.com/patent/CN214985681U/zh",
+      "linkLabel": "查看专利公开记录",
+      "image": "assets/honors/h002.webp"
+    },
+    {
+      "id": "ip8",
+      "sourceLine": 140,
+      "raw": "An intelligent shoe cabinet automatic shoe polishing box (CN202022219943.7) Granted publication number: CN214678152U, Hunan University of Science and Technology, Original authorized name: 一种智能鞋柜用的自动擦鞋箱 (CN202022219943.7) 授权公告号: CN214678152U, 湖南科技大学",
+      "title": "An intelligent shoe cabinet automatic shoe polishing box",
+      "number": "CN214678152U",
+      "status": "实用新型授权",
+      "url": "https://patents.google.com/patent/CN214678152U/zh",
+      "linkLabel": "查看专利公开记录",
+      "image": "assets/honors/h002.webp"
+    },
+    {
+      "id": "ip9",
+      "sourceLine": 141,
+      "raw": "A rotary crushing energy-absorbing structure (CN202120297077.5) Granted publication number: CN214396665U, Jiangxi University of Applied Science and Technology, Original authorized name: 一种旋转压溃吸能结构 (CN202120297077.5) 授权公告号: CN214396665U, 江西应用科技学院",
+      "title": "A rotary crushing energy-absorbing structure",
+      "number": "CN214396665U",
+      "status": "实用新型授权",
+      "url": "https://patents.google.com/patent/CN214396665U/zh",
+      "linkLabel": "查看专利公开记录",
+      "image": "assets/honors/h002.webp"
+    },
+    {
+      "id": "ip10",
+      "sourceLine": 142,
+      "raw": "An automatic shoe arranging device for intelligent shoe cabinet (CN202022223077.9) Granted publication number: CN213909151U, Hunan University of Science and Technology, Original authorized name: 一种智能鞋柜用的摆鞋装置 (CN202022223077.9) 授权公告号: CN213909151U, 湖南科技大学",
+      "title": "An automatic shoe arranging device for intelligent shoe cabinet",
+      "number": "CN213909151U",
+      "status": "实用新型授权",
+      "url": "https://patents.google.com/patent/CN213909151U/zh",
+      "linkLabel": "查看专利公开记录",
+      "image": "assets/honors/h002.webp"
+    },
+    {
+      "id": "ip11",
+      "sourceLine": 143,
+      "raw": "An intelligent shoe cabinet (CN202022223079.8) Granted publication number: CN213909152U, Hunan University of Science and Technology, Original authorized name: 一种智能鞋柜 (CN202022223079.8) 授权公告号: CN213909152U, 湖南科技大学",
+      "title": "An intelligent shoe cabinet",
+      "number": "CN213909152U",
+      "status": "实用新型授权",
+      "url": "https://patents.google.com/patent/CN213909152U/zh",
+      "linkLabel": "查看专利公开记录",
+      "image": "assets/honors/h002.webp"
+    },
+    {
+      "id": "ip12",
+      "sourceLine": 144,
+      "raw": "A school bus anti-left-behind alarm system based on human body infrared sensors (CN202022586302.5) Granted publication number: CN213502060U, Hunan University of Science and Technology, Original authorized name: 一种基于人体红外传感器的校车防滞留报警系统 (CN202022586302.5) 授权公告号: CN213502060U, 湖南科技大学",
+      "title": "A school bus anti-left-behind alarm system based on human body infrared sensors",
+      "number": "CN213502060U",
+      "status": "实用新型授权",
+      "url": "https://patents.google.com/patent/CN213502060U/zh",
+      "linkLabel": "查看专利公开记录",
+      "image": "assets/honors/h002.webp"
+    },
+    {
+      "id": "ip13",
+      "sourceLine": 145,
+      "raw": "An intelligent shoe cabinet (CN202011068161.6) Publication number: CN112075773A, Hunan University of Science and Technology, Original authorized name: 一种智能鞋柜 (CN202011068161.6) 申请公布号: CN112075773A, 湖南科技大学",
+      "title": "An intelligent shoe cabinet",
+      "number": "CN112075773A",
+      "status": "发明申请公开",
+      "url": "https://patents.google.com/patent/CN112075773A/zh",
+      "linkLabel": "查看专利公开记录",
+      "image": "assets/honors/h002.webp"
+    }
+  ],
+  "books": [
+    {
+      "id": "springer",
+      "title": "Cutting-Edge Strategies in Drug Delivery and Immunotherapy for Autoimmune Disorders",
+      "publisher": "Springer Nature · 2025",
+      "cover": "assets/books/springer.jpg",
+      "url": "https://link.springer.com/book/10.1007/978-981-95-0520-3",
+      "sourceURL": "https://link.springer.com/chapter/10.1007/978-981-95-0520-3_9",
+      "chapter": "Chapter 9 · Underlying the Cellular Regulations in Autoimmune Pathologies · pp. 207–217",
+      "relations": [
+        {
+          "paper": "p18",
+          "type": "章节参考文献引用",
+          "evidence": "已核对出版社章节参考文献。"
+        }
+      ]
+    },
+    {
+      "id": "intech",
+      "title": "Updates in Autoimmune Diseases [Working Title]",
+      "publisher": "IntechOpen · edited by Luis Rodrigo",
+      "cover": "assets/books/intech.jpg",
+      "url": "https://www.intechopen.com/online-first/1233502",
+      "sourceURL": "https://www.intechopen.com/online-first/1233502",
+      "chapter": "Autoimmune Disorders in Spondyloarthritis · DOI: 10.5772/intechopen.1012521",
+      "relations": [
+        {
+          "paper": "p13",
+          "type": "章节参考文献引用",
+          "evidence": "出版社章节参考文献第 111 项。"
+        },
+        {
+          "paper": "p18",
+          "type": "章节参考文献引用",
+          "evidence": "出版社章节参考文献第 115 项。"
+        }
+      ],
+      "note": "CV 标作 Book DOI；出版社将该 DOI 列为章节 DOI，书名的 Working Title 状态按 CV 保留。"
+    },
+    {
+      "id": "biotics",
+      "title": "Biotics and the Gut–Brain Axis in Neurological Disorders",
+      "publisher": "CRC Press / Taylor & Francis · 2026",
+      "cover": "assets/books/biotics.jpg",
+      "url": "https://www.routledge.com/Biotics-and-the-Gut-Brain-Axis-in-Neurological-Disorders/Mishra-Ashique-Bhowmick/p/book/9781032882390",
+      "sourceURL": "https://www.taylorfrancis.com/books/9781003536802",
+      "chapter": "Chapter 8 · Gut–Brain Axis and Autoimmune Diseases: Correlation between Both · §8.4 Clinical Trials on the Role of Microbiota in Treating Autoimmune Diseases",
+      "relations": [
+        {
+          "paper": "p18",
+          "type": "书籍章节引用 · CV 记录",
+          "evidence": "对应关系依据 CV；已核对出版社书名与 Chapter 8 目录，章节全文参考文献尚未独立核对。"
+        }
+      ]
+    },
+    {
+      "id": "frontiers",
+      "title": "Biologic Drugs in Immune-Mediated Inflammatory Diseases: Validation, Drug-Utilization, Effectiveness, Regulation, Costs, and Safety in the Real World",
+      "publisher": "Frontiers in Pharmacology · Research Topic eBook",
+      "cover": "assets/books/frontiers.png",
+      "url": "https://www.frontiersin.org/research-topics/54606/biologic-drugs-in-immune-mediated-inflammatory-diseases-validation-drug-utilization-effectiveness-regulation-costs-and-safety-in-the-real-world/magazine",
+      "sourceURL": "https://public-pages-files-2025.frontiersin.org/research-topics/54606/pdf#page=85",
+      "chapter": "Frontiers 开放电子书 · 收录文章起于 PDF 第 85 页",
+      "relations": [
+        {
+          "paper": "p19",
+          "type": "专题电子书收录",
+          "evidence": "已核对出版社专辑目录与开放电子书全文。"
+        }
+      ],
+      "note": "此项为专题电子书收录，与其他书籍对文章的参考文献引用分列。"
+    }
+  ]
+}

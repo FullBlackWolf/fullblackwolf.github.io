@@ -1,0 +1,10 @@
+(() => {
+ const search=document.getElementById('publication-search');let kind='all';
+ const papers=[...document.querySelectorAll('.archive-paper')];
+ function filterPapers(){const query=(search?.value||'').trim().toLowerCase();let count=0;papers.forEach(p=>{p.hidden=!(kind==='all'||p.dataset.kind===kind)||!p.dataset.search.includes(query);if(!p.hidden)count++;});const output=document.querySelector('.pub-count');if(output)output.textContent=count+' 条记录';const empty=document.getElementById('publication-empty');if(empty)empty.hidden=count>0;}
+ document.querySelectorAll('[data-filter]').forEach(button=>button.addEventListener('click',()=>{kind=button.dataset.filter;filterPapers();}));search?.addEventListener('input',filterPapers);
+ const honorSearch=document.getElementById('honour-search');let category='all';const entries=[...document.querySelectorAll('.all-honours .honour-entry')];
+ function filterHonours(){const query=(honorSearch?.value||'').trim().toLowerCase();let count=0;entries.forEach(e=>{e.hidden=!(category==='all'||e.dataset.category===category)||!e.dataset.search.includes(query);if(!e.hidden)count++;});document.querySelectorAll('.honour-group').forEach(g=>g.hidden=![...g.querySelectorAll('.honour-entry')].some(e=>!e.hidden));const output=document.querySelector('.honour-count');if(output)output.textContent=count+' 项荣誉与经历';const empty=document.getElementById('honour-empty');if(empty)empty.hidden=count>0;}
+ document.querySelectorAll('[data-honor-filter]').forEach(button=>button.addEventListener('click',()=>{category=button.dataset.honorFilter;document.querySelectorAll('[data-honor-filter]').forEach(b=>{b.classList.toggle('active',b===button);b.setAttribute('aria-pressed',String(b===button));});filterHonours();}));honorSearch?.addEventListener('input',filterHonours);
+ if(location.hash.startsWith('#h')){const entry=document.getElementById(location.hash.slice(1))?.closest('.honour-entry');if(entry){const details=entry.querySelector('details');if(details)details.open=true;}}
+})();
