@@ -57,20 +57,20 @@
   const loveButton=document.getElementById('love-button');
   if(loveButton){
     const output=document.getElementById('love-count'),status=document.getElementById('love-status');
-    const endpoint='https://dr-dorr-balatro-hearts.yklab2014.chatgpt.site/api/home-hearts';
+    const endpoint='https://countapi.mileshilliard.com/api/v1/';
+    const counterKey='fullblackwolf_dr_dorr_home_love_20261128_9b8e21';
     let total=-1;
     function showCount(count){if(!Number.isSafeInteger(count)||count<0)throw Error('Invalid shared count');total=Math.max(total,count);output.value=new Intl.NumberFormat('zh-CN').format(total);}
-    async function heartRequest(method,requestId){const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),10000);try{const response=await fetch(endpoint,{method,mode:'cors',credentials:'omit',cache:'no-store',signal:controller.signal,...(method==='POST'?{headers:{'Content-Type':'application/json'},body:JSON.stringify({requestId})}:{})});if(!response.ok)throw Error('Counter unavailable');const data=await response.json();showCount(data.count);}finally{clearTimeout(timeout);}}
-    async function refreshHearts(){try{await heartRequest('GET');if(status.dataset.failed==='true'){status.textContent='所有访客共享的主页爱心统计';delete status.dataset.failed;}}catch{if(total<0){status.textContent='统计暂未连接，点击爱心可重试';status.dataset.failed='true';}}}
+    async function heartRequest(action){const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),12000);try{const response=await fetch(endpoint+action+'/'+counterKey+'?t='+Date.now(),{mode:'cors',credentials:'omit',cache:'no-store',signal:controller.signal});if(!response.ok)throw Error('Counter unavailable');const data=await response.json();showCount(Number(data.value));}finally{clearTimeout(timeout);}}
+    async function refreshHearts(){try{await heartRequest('get');if(status.dataset.failed==='true'){status.textContent='所有访客共享的主页爱心统计';delete status.dataset.failed;}}catch{if(total<0){status.textContent='统计暂未连接，点击爱心可重试';status.dataset.failed='true';}}}
     loveButton.addEventListener('click',async()=>{
       if(loveButton.disabled)return;
       loveButton.disabled=true;loveButton.setAttribute('aria-busy','true');
-      const requestId=crypto.randomUUID();
       loveButton.classList.remove('heart-pop');void loveButton.offsetWidth;loveButton.classList.add('heart-pop');
       status.textContent='正在送出爱心…';
-      try{try{await heartRequest('POST',requestId);}catch{await heartRequest('POST',requestId);}status.textContent='收到啦！多尔用毛茸茸的爪子接住了你的爱心 ♡';delete status.dataset.failed;
+      try{await heartRequest('hit');status.textContent='收到啦！多尔用毛茸茸的爪子接住了你的爱心 ♡';delete status.dataset.failed;
         if(effects){document.querySelectorAll('.mascot').forEach(m=>m.classList.add('qaq'));setTimeout(()=>document.querySelectorAll('.mascot').forEach(m=>m.classList.remove('qaq')),1900);}
-      }catch{status.textContent='这颗爱心还没送达，请稍后再试';status.dataset.failed='true';}
+      }catch{status.textContent='网络暂时未返回结果，正在重新读取统计…';status.dataset.failed='true';await refreshHearts();}
       finally{loveButton.disabled=false;loveButton.removeAttribute('aria-busy');}
     });
     refreshHearts();
