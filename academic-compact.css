@@ -46,17 +46,37 @@
 .academic .clinical-paper{padding-top:10px;gap:5px}.academic .clinical-paper>span{font-size:15px}.academic .clinical-paper>a{font-size:17px;line-height:1.5}
 .academic .clinical-evidence{font-size:16px;line-height:1.55;margin-top:10px}.academic .clinical-links{font-size:15px;margin-top:10px}
 .academic .clinical-trial-heading{padding-top:18px;margin:22px 0 14px}
-.academic .academic-hero{padding:40px 5% 22px;grid-template-columns:minmax(0,1.35fr) minmax(340px,1fr);min-height:650px}
+.academic .academic-hero{padding:40px 5% 22px;grid-template-columns:minmax(0,1.15fr) minmax(340px,1fr);min-height:650px}
 .academic .academic-hero-copy>.eyebrow{font-size:12px;letter-spacing:1.6px}
 .nih-funded{display:flex;align-items:center;gap:13px;color:#e8d6a7;font-family:Arial,sans-serif;font-size:clamp(26px,3vw,40px);font-weight:600;letter-spacing:3px;line-height:1;margin-top:23px}
 .nih-funded>span{border-right:1px solid #c2aa6a99;padding-right:13px;font-weight:800;letter-spacing:1px}
 .academic .academic-hero h1{font-size:clamp(88px,9vw,140px);margin:22px 0 24px}
 .academic .academic-role{font-size:17px}.academic .academic-thesis{font-size:25px;line-height:1.65}
-.academic .academic-id{width:100%;max-width:390px}.academic .academic-avatar{width:330px;height:330px;max-width:100%;margin:0 auto 18px}
+.academic .academic-id{width:100%;max-width:510px}.academic .academic-avatar{width:460px;height:460px;max-width:100%;margin:0 auto 18px}
 .academic .academic-id>span{font-size:12px;letter-spacing:2px}.academic .academic-id strong{font-size:43px;margin:10px 0 12px}.academic .academic-id p{font-size:17px;line-height:1.6}.academic .academic-id small{font-size:12px;margin-top:14px}
 .academic .academic-hero-bottom{margin-top:24px;font-size:12px;gap:14px}
 .paper-figure{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(240px,1fr);gap:22px;align-items:center;padding:16px 0;margin:0;border-top:1px solid #cfcab7;border-bottom:1px solid #cfcab7}
 .paper-figure-image{display:block;min-width:0}.paper-figure-image img{display:block;width:100%;height:auto}
 .paper-figure figcaption{display:grid;gap:7px;line-height:1.4}.paper-figure figcaption>span{font-size:12px;letter-spacing:1px;color:#887043}.paper-figure figcaption strong{font-family:'Cormorant Local',Georgia,serif;font-size:25px;font-weight:600;color:#354b3b}.paper-figure figcaption>a{font-size:15px;color:#7b4b50}.paper-figure small{font-size:12px;color:#747565;line-height:1.5}.paper-figure small a{text-decoration:underline;text-underline-offset:3px}
-@media(max-width:1100px){.academic .academic-hero{grid-template-columns:minmax(0,1.2fr) minmax(280px,1fr)}.academic .academic-avatar{width:280px;height:280px}.academic .academic-id strong{font-size:37px}.academic .academic-id p{font-size:16px}.academic .academic-thesis{font-size:23px}.academic .clinical-grid{gap:18px}}
-@media(max-width:760px){.academic .section{padding:26px 5%}.academic .section h2{font-size:34px}.academic .section-heading{margin-bottom:14px}.academic .profile-layout{gap:18px}.academic .archive-paper{grid-template-columns:1fr;gap:6px}.academic .pub-year{font-size:24px}.academic .publication h3{font-size:25px}.academic .membership-grid{grid-template-columns:1fr}.academic .honour-grid{gap:15px}.academic .honour-entry h3{font-size:20px}.academic .honour-illustration{height:110px}.academic .book-card{gap:14px}.academic .academic-hero{grid-template-columns:minmax(0,1fr);padding:30px 5% 20px;min-height:auto}.academic .academic-hero h1{font-size:clamp(80px,20vw,112px);margin:19px 0 23px}.nih-funded{font-size:30px;margin-top:20px;letter-spacing:2px}.academic .academic-id{display:block;max-width:390px;text-align:center;justify-self:center;margin:28px auto 8px}.academic .academic-avatar{width:245px;height:245px;margin:0 auto 15px}.academic .academic-id strong{font-size:38px}.academic .academic-id p{font-size:17px}.academic .academic-hero-bottom{font-size:11px;line-height:1.5}.paper-figure{grid-template-columns:1fr;gap:12px;padding:14px 0}.paper-figure figcaption strong{font-size:24px}.academic .clinical-logo{width:125px}.academic .clinical-card-body h3{font-size:23px}.academic .clinical-grid{gap:18px}}
+@media(max-width:1100px){.academic .academic-hero{grid-template-columns:minmax(0,1.2fr) minmax(280px,1fr)}.academic .academic-avatar{width:350px;height:350px}.academic .academic-id strong{font-size:37px}.academic .academic-id p{font-size:16px}.academic .academic-thesis{font-size:23px}.academic .clinical-grid{gap:18px}}
+@media(max-width:760px){.academic .section{padding:26px 5%}.academic .section h2{font-size:34px}.academic .section-heading{margin-bottom:14px}.academic .profile-layout{gap:18px}.academic .archive-paper{grid-template-columns:1fr;gap:6px}.academic .pub-year{font-size:24px}.academic .publication h3{font-size:25px}.academic .membership-grid{grid-template-columns:1fr}.academic .honour-grid{gap:15px}.academic .honour-entry h3{font-size:20px}.academic .honour-illustration{height:110px}.academic .book-card{gap:14px}.academic .academic-hero{grid-template-columns:minmax(0,1fr);padding:30px 5% 20px;min-height:auto}.academic .academic-hero h1{font-size:clamp(80px,20vw,112px);margin:19px 0 23px}.nih-funded{font-size:30px;margin-top:20px;letter-spacing:2px}.academic .academic-id{display:block;max-width:390px;text-align:center;justify-self:center;margin:28px auto 8px}.academic .academic-avatar{width:300px;height:300px;margin:0 auto 15px}.academic .academic-id strong{font-size:38px}.academic .academic-id p{font-size:17px}.academic .academic-hero-bottom{font-size:11px;line-height:1.5}.paper-figure{grid-template-columns:1fr;gap:12px;padding:14px 0}.paper-figure figcaption strong{font-size:24px}.academic .clinical-logo{width:125px}.academic .clinical-card-body h3{font-size:23px}.academic .clinical-grid{gap:18px}}
+
+.academic .academic-avatar{aspect-ratio:1;flex-shrink:0}
+.education-programs{padding-left:20px;margin:12px 0 0;line-height:1.65}
+.education-programs li{margin:4px 0;font-size:17px}
+.academic .timeline .education-programs strong{display:inline;font-size:inherit;font-weight:600}
+.academic .illustrated-paper{grid-template-columns:64px minmax(0,1fr) minmax(225px,27%);align-items:start}
+.publication-figure{min-width:0;margin:0;display:grid;gap:9px}
+.publication-figure-image{display:flex;align-items:center;justify-content:center;min-width:0}
+.publication-figure-image img{display:block;max-width:100%;width:100%;height:auto;max-height:235px;object-fit:contain;transition:transform .25s}
+.publication-figure-image:hover img{transform:scale(1.025)}
+.publication-figure-image:focus-visible{outline:2px solid #886e44;outline-offset:5px}
+.publication-figure figcaption{display:grid;gap:4px;font-size:13px;line-height:1.45;color:#666956}
+.publication-figure figcaption strong{font-size:16px;font-weight:500;color:#354b3b}
+.publication-figure figcaption a{color:#725240;text-decoration:underline;text-underline-offset:3px}
+.publication-figure small{font-size:12px;line-height:1.45;color:#747565}
+@media(min-width:1101px){.academic .academic-hero{column-gap:34px;min-height:760px}.academic .academic-id{padding-top:8px;padding-bottom:12px}.academic .academic-avatar{width:min(33vw,460px);height:auto}}
+@media(min-width:761px) and (max-width:1100px){.academic .academic-avatar{height:auto;width:min(33vw,350px)}}
+@media(max-width:900px){.academic .illustrated-paper{grid-template-columns:52px minmax(0,1fr)}.publication-figure{grid-column:2;width:min(100%,410px);margin-top:9px}.publication-figure-image img{max-height:260px}}
+@media(max-width:760px){.academic .academic-avatar{height:auto;width:min(82vw,320px)}.academic .illustrated-paper{grid-template-columns:minmax(0,1fr)}.publication-figure{grid-column:1;width:100%;margin-top:12px}.publication-figure-image img{max-height:300px}.publication-figure figcaption{font-size:14px}.publication-figure small{font-size:13px}.education-programs li{font-size:17px}}
+@media(prefers-reduced-motion:reduce){.publication-figure-image img{transition:none}.publication-figure-image:hover img{transform:none}}

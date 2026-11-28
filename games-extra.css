@@ -1,3 +1,17 @@
 .project-perfect .project-image{aspect-ratio:4/3;background:#281b2b}.project-perfect .project-image img{object-fit:contain;image-rendering:pixelated;filter:none}.project-perfect .image-label{padding-top:30px;font-size:12px}.project-perfect .pill{color:#efb6d5;border-color:#ba789d80}.project-perfect .project-actions{display:flex;align-items:center;gap:20px;flex-wrap:wrap}.project-perfect .project-actions .text-link{color:#e7b3cf}.project-perfect .tags span:last-child{background:#453140;color:#edc4da}.project-perfect .credit{line-height:1.9}@media(max-width:760px){.project-perfect .project-image{aspect-ratio:4/3}.project-perfect .project-actions{gap:18px}.project-perfect .project-content h4{line-height:1.7}.project-perfect .image-label{font-size:11px;letter-spacing:1px}}
 .play-art .wax-seal{width:174px;height:174px;padding:0;background:transparent;border:0;border-radius:0;display:block;object-fit:contain;filter:drop-shadow(3px 8px 7px #0007);transform:rotate(13deg);right:-15px;bottom:-15%;transition:transform .4s,filter .4s}.play-art .wax-seal:hover{transform:rotate(6deg) scale(1.04);filter:drop-shadow(3px 10px 10px #0008)}@media(max-width:760px){.play-art .wax-seal{width:144px;height:144px;right:-8px;bottom:-10%}}
 .project-dawn .project-image{aspect-ratio:1000/688;background:#1a221a}.project-dawn .project-image img{object-fit:cover;filter:none}.project-dawn .pill{color:#dac598;border-color:#9a8557}.project-dawn .tags span:last-child{background:#453140;color:#edc4da}.project-dawn .credit{line-height:1.8}
+.project-balatro .beasts-preview{background:radial-gradient(ellipse at center,#35473555,transparent 70%);overflow:visible}
+.beasts-card-fan{height:100%;display:flex;align-items:center;justify-content:center;padding:30px 5% 46px;isolation:isolate}
+.project-balatro .beasts-card-fan img{width:27%;height:auto;max-height:90%;object-fit:contain;filter:none;scale:1;box-shadow:0 12px 25px #0008;transform-origin:50% 90%;transition:transform .4s;margin:0 -1.5%}
+.beasts-card-fan img:nth-child(1){transform:rotate(-14deg) translateY(12px)}
+.beasts-card-fan img:nth-child(2){transform:rotate(-5deg) translateY(-5px)}
+.beasts-card-fan img:nth-child(3){transform:rotate(5deg) translateY(-5px)}
+.beasts-card-fan img:nth-child(4){transform:rotate(14deg) translateY(12px)}
+.beasts-preview:hover .beasts-card-fan img:nth-child(1){transform:rotate(-18deg) translateY(4px)}
+.beasts-preview:hover .beasts-card-fan img:nth-child(4){transform:rotate(18deg) translateY(4px)}
+.project-balatro .project-actions{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.project-balatro .project-actions .text-link{color:#d8bf8e;font-size:15px}
+.project-balatro .credit{line-height:1.8}
+@media(max-width:760px){.beasts-card-fan{padding:22px 5% 38px}.project-balatro .image-label{font-size:11px;letter-spacing:1px}}
+@media(prefers-reduced-motion:reduce){.project-balatro .beasts-card-fan img{transition:none}}

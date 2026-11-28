@@ -1,0 +1,27 @@
+{
+  "project": "https://furryscience.net/dr-dorr-balatro/",
+  "checkedAt": "2026-11-28T12:15:04.507Z",
+  "files": [
+    {
+      "file": "diamonds_A.jpg",
+      "source": "https://furryscience.net/dr-dorr-balatro/assets/beasts/diamonds_A.jpg",
+      "description": "方块 · 金狮家 · 星币 A"
+    },
+    {
+      "file": "spades_A.jpg",
+      "source": "https://furryscience.net/dr-dorr-balatro/assets/beasts/spades_A.jpg",
+      "description": "黑桃 · 寒狼家 · 宝剑 A"
+    },
+    {
+      "file": "clubs_A.jpg",
+      "source": "https://furryscience.net/dr-dorr-balatro/assets/beasts/clubs_A.jpg",
+      "description": "梅花 · 焰冠家 · 权杖 A"
+    },
+    {
+      "file": "hearts_A.jpg",
+      "source": "https://furryscience.net/dr-dorr-balatro/assets/beasts/hearts_A.jpg",
+      "description": "红桃 · 熊与联合家 · 圣杯 A"
+    }
+  ],
+  "credits": "https://furryscience.net/dr-dorr-balatro/downloads/CREDITS.txt"
+}
