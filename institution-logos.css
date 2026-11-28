@@ -1,0 +1,7 @@
+.academic .membership-card{grid-template-columns:112px minmax(0,1fr);align-items:center;gap:18px}
+.institution-logo{display:flex;align-items:center;justify-content:center;flex-direction:column;width:112px;min-height:80px}
+.institution-logo img{width:112px;height:80px;object-fit:contain;display:block;filter:none;mix-blend-mode:normal}
+.institution-logo-dark{background:#243c32;padding:7px}
+.institution-logo-dark img{height:66px}
+.institution-logo small{font-size:10px;color:#7d796c;margin-top:4px;line-height:1.4;text-align:center}
+@media(max-width:760px){.academic .membership-card{grid-template-columns:100px minmax(0,1fr);gap:16px}.institution-logo,.institution-logo img{width:100px}.institution-logo-dark img{width:86px}}

@@ -1,0 +1,99 @@
+[
+  {
+    "index": 0,
+    "file": "acc.svg",
+    "source": "https://www.acc.org/-/media/Images/Logos/2022-Update/v2-ACC_SIG_BLUE_OUTLINE_Inverted.svg",
+    "page": "https://www.acc.org/",
+    "title": "American College of Cardiology",
+    "dark": true
+  },
+  {
+    "index": 1,
+    "file": "aha.svg",
+    "source": "https://www.heart.org/-/media/Images/Logos/Global-Do-No-Edit/Header/American_Heart_Association_header_logo.svg",
+    "page": "https://www.heart.org/en/",
+    "title": "American Heart Association"
+  },
+  {
+    "index": 2,
+    "file": "aaas.svg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/d/db/American_Association_for_the_Advancement_of_Science_logo.svg",
+    "page": "https://commons.wikimedia.org/wiki/File:American_Association_for_the_Advancement_of_Science_logo.svg",
+    "note": "Vector derived from official AAAS New_Frontiers.pdf; institutional trademark retained.",
+    "title": "American Association for the Advancement of Science"
+  },
+  {
+    "index": 3,
+    "file": "ehealth.jpg",
+    "source": "https://ojs.sin-chn.com/public/site/images/admin/EHJ%E5%B8%A6%E6%96%87%E5%AD%97.jpg",
+    "page": "https://ojs.sin-chn.com/index.php/EHJ/login",
+    "title": "e-Health Journal"
+  },
+  {
+    "index": 4,
+    "file": "cap.png",
+    "source": "https://acad-upload.scimall.org.cn/caop/cms/id379_TRTKXEPL.png",
+    "page": "https://caop.scimall.org.cn/c118",
+    "dark": true,
+    "title": "Chinese Association of Pathophysiology"
+  },
+  {
+    "index": 5,
+    "file": "hfsa.svg",
+    "source": "https://hfsa.org/themes/hfsa/logo.svg",
+    "page": "https://hfsa.org/",
+    "title": "Heart Failure Society of America",
+    "dark": true
+  },
+  {
+    "index": 6,
+    "file": "isd.webp",
+    "source": "https://www.isdifferentiation.org/getContentAsset/bfa5fc31-0283-4e54-804e-c4120ac932b4/e477a59e-1df6-4e2f-9986-20ab37342540/isdifferentiation-header-logo.webp?language=en-US",
+    "page": "https://www.isdifferentiation.org/",
+    "title": "International Society of Differentiation"
+  },
+  {
+    "index": 7,
+    "file": "epigen.svg",
+    "source": "https://epigeneticssocietyint.com/assets/images/epigen-logo2.svg",
+    "page": "https://epigeneticssocietyint.com/",
+    "title": "Epigenetics Society"
+  },
+  {
+    "index": 8,
+    "file": "ishr.png",
+    "source": "https://cdn.ymaws.com/ishrworld.org/resource/resmgr/pdf/2025_vrf_application.pdf",
+    "page": "https://ishrworld.org/",
+    "note": "Original embedded logo image extracted from page 1 of the official ISHR 2025 Visiting Research Fellowship form.",
+    "title": "International Society for Heart Research"
+  },
+  {
+    "index": 9,
+    "file": "imacs.jpg",
+    "source": "https://www.niehs.nih.gov/sites/default/files/2025/01/imacs_2025.jpg",
+    "page": "https://www.niehs.nih.gov/research/resources/imacs",
+    "title": "NIH International Myositis Assessment & Clinical Studies Group"
+  },
+  {
+    "index": 10,
+    "file": "navbo.png",
+    "source": "https://edge.growthzonecms.com/sites/1544/2021/03/NAVBO-logo-c4c01ed0-e5ac-432c-b291-d718e00e85f3.png",
+    "page": "https://www.navbo.org/",
+    "title": "North American Vascular Biology Organization"
+  },
+  {
+    "index": 11,
+    "file": "kas.png",
+    "source": "https://kyscience.org/images/main-logo-2025.png",
+    "page": "https://www.kyscience.org/",
+    "title": "Kentucky Academy of Science"
+  },
+  {
+    "index": 12,
+    "file": "data-metadata.png",
+    "source": "https://dm.ageditor.ar/public/journals/1/favicon_en.png",
+    "page": "https://dm.ageditor.ar/index.php/dm/about/editorialTeam",
+    "note": "AG Editor official publisher mark used by the Data and Metadata journal website.",
+    "title": "Data and Metadata"
+  }
+]

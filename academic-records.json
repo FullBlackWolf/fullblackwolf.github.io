@@ -1502,118 +1502,131 @@
       "sourceLine": 149,
       "title": "American College of Cardiology",
       "url": "https://www.acc.org/",
-      "image": "assets/honors/h079.webp",
+      "image": "assets/institutions/acc.svg",
       "raw": "2025 – Present    Member, American College of Cardiology",
       "status": "Member",
-      "period": "2025 – Present"
+      "period": "2025 – Present",
+      "imageSource": "https://www.acc.org/-/media/Images/Logos/2022-Update/v2-ACC_SIG_BLUE_OUTLINE_Inverted.svg"
     },
     {
       "sourceLine": 150,
       "title": "American Heart Association",
       "url": "https://www.heart.org/",
-      "image": "assets/honors/h079.webp",
+      "image": "assets/institutions/aha.svg",
       "raw": "2025 – Present\tMember, American Heart Association",
       "status": "Member",
-      "period": "2025 – Present"
+      "period": "2025 – Present",
+      "imageSource": "https://www.heart.org/-/media/Images/Logos/Global-Do-No-Edit/Header/American_Heart_Association_header_logo.svg"
     },
     {
       "sourceLine": 151,
       "title": "American Association for the Advancement of Science",
       "url": "https://www.aaas.org/",
-      "image": "assets/honors/h005.webp",
+      "image": "assets/institutions/aaas.svg",
       "raw": "2025 – Present\tMember, American Association for the Advancement of Science (Invited to join)",
       "status": "Invited to join",
-      "period": "2025 – Present"
+      "period": "2025 – Present",
+      "imageSource": "https://upload.wikimedia.org/wikipedia/commons/d/db/American_Association_for_the_Advancement_of_Science_logo.svg"
     },
     {
       "sourceLine": 152,
       "title": "e-Health Journal",
       "url": "https://ojs.sin-chn.com/index.php/ehj/about/editorialTeam",
-      "image": "assets/honors/h043.webp",
+      "image": "assets/institutions/ehealth.jpg",
       "raw": "2025 – Present    Editor Board Member, e-Health Journal (https://ojs.sin-chn.com/index.php/ehj/about/editorialTeam)",
       "status": "Editorial board",
-      "period": "2025 – Present"
+      "period": "2025 – Present",
+      "imageSource": "https://ojs.sin-chn.com/public/site/images/admin/EHJ%E5%B8%A6%E6%96%87%E5%AD%97.jpg"
     },
     {
       "sourceLine": 154,
       "title": "Chinese Association of Pathophysiology",
       "url": "https://caop.scimall.org.cn/c118",
-      "image": "assets/honors/h077.webp",
+      "image": "assets/institutions/cap.png",
       "raw": "2026 – Present\tMember, Chinese Association of Pathophysiology",
       "status": "Member",
-      "period": "2026 – Present"
+      "period": "2026 – Present",
+      "imageSource": "https://acad-upload.scimall.org.cn/caop/cms/id379_TRTKXEPL.png"
     },
     {
       "sourceLine": 155,
       "title": "Heart Failure Society of America",
       "url": "https://hfsa.org/",
-      "image": "assets/honors/h079.webp",
+      "image": "assets/institutions/hfsa.svg",
       "raw": "2026 – Present\tMember, Heart Failure Society of America",
       "status": "Member",
-      "period": "2026 – Present"
+      "period": "2026 – Present",
+      "imageSource": "https://hfsa.org/themes/hfsa/logo.svg"
     },
     {
       "sourceLine": 156,
       "title": "International Society of Differentiation",
       "url": "https://www.isdifferentiation.org/Pages/default.aspx",
-      "image": "assets/honors/h074.webp",
+      "image": "assets/institutions/isd.webp",
       "raw": "2026 – Present\tMember, International Society of Differentiation",
       "status": "Member",
-      "period": "2026 – Present"
+      "period": "2026 – Present",
+      "imageSource": "https://www.isdifferentiation.org/getContentAsset/bfa5fc31-0283-4e54-804e-c4120ac932b4/e477a59e-1df6-4e2f-9986-20ab37342540/isdifferentiation-header-logo.webp?language=en-US"
     },
     {
       "sourceLine": 157,
       "title": "Epigenetics Society",
       "url": "https://epigeneticssocietyint.com/",
-      "image": "assets/honors/h074.webp",
+      "image": "assets/institutions/epigen.svg",
       "raw": "2026 – Present\tMember, Epigenetics Society",
       "status": "Member",
-      "period": "2026 – Present"
+      "period": "2026 – Present",
+      "imageSource": "https://epigeneticssocietyint.com/assets/images/epigen-logo2.svg"
     },
     {
       "sourceLine": 158,
       "title": "International Society for Heart Research",
       "url": "https://ishrworld.org/",
-      "image": "assets/honors/h079.webp",
+      "image": "assets/institutions/ishr.png",
       "raw": "2026 – Present\tMember, International Society for Heart Research",
       "status": "Member",
-      "period": "2026 – Present"
+      "period": "2026 – Present",
+      "imageSource": "https://cdn.ymaws.com/ishrworld.org/resource/resmgr/pdf/2025_vrf_application.pdf"
     },
     {
       "sourceLine": 159,
       "title": "NIH International Myositis Assessment & Clinical Studies Group",
       "url": "https://www.niehs.nih.gov/research/resources/imacs",
-      "image": "assets/honors/h077.webp",
+      "image": "assets/institutions/imacs.jpg",
       "raw": "2026 – Present\tMember, NIH International Myositis Assessment & Clinical Studies Group",
       "status": "Member",
-      "period": "2026 – Present"
+      "period": "2026 – Present",
+      "imageSource": "https://www.niehs.nih.gov/sites/default/files/2025/01/imacs_2025.jpg"
     },
     {
       "sourceLine": 160,
       "title": "North American Vascular Biology Organization",
       "url": "https://www.navbo.org/",
-      "image": "assets/honors/h079.webp",
+      "image": "assets/institutions/navbo.png",
       "raw": "2026 – Present\tMember, North American Vascular Biology Organization",
       "status": "Member",
-      "period": "2026 – Present"
+      "period": "2026 – Present",
+      "imageSource": "https://edge.growthzonecms.com/sites/1544/2021/03/NAVBO-logo-c4c01ed0-e5ac-432c-b291-d718e00e85f3.png"
     },
     {
       "sourceLine": 161,
       "title": "Kentucky Academy of Science",
       "url": "https://www.kyscience.org/",
-      "image": "assets/honors/h005.webp",
+      "image": "assets/institutions/kas.png",
       "raw": "2026 – Present\tMember, Kentucky Academy of Science",
       "status": "Member",
-      "period": "2026 – Present"
+      "period": "2026 – Present",
+      "imageSource": "https://kyscience.org/images/main-logo-2025.png"
     },
     {
       "sourceLine": 162,
       "title": "Data and Metadata",
       "url": "https://dm.ageditor.ar/index.php/dm/about/editorialTeam",
-      "image": "assets/honors/h043.webp",
+      "image": "assets/institutions/data-metadata.png",
       "raw": "2023 – Present    Editor Board Member, Data and Metadata (https://dm.ageditor.ar/index.php/dm/about/editorialTeam)",
       "status": "Editorial board",
-      "period": "2023 – Present"
+      "period": "2023 – Present",
+      "imageSource": "https://dm.ageditor.ar/public/journals/1/favicon_en.png"
     }
   ],
   "patents": [
