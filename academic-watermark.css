@@ -1,1 +1,63 @@
-body.academic::before,body.academic-cv::before{content:"";position:fixed;inset:0;z-index:7;pointer-events:none;background-image:url("assets/stolas-sigil.svg");background-repeat:no-repeat;background-position:center 54%;background-size:clamp(540px,83vw,1060px) auto;opacity:.032;mix-blend-mode:multiply}body.academic-cv::before{opacity:.022;background-size:clamp(540px,80vw,950px) auto}@media(max-width:760px){body.academic::before{background-size:640px auto;opacity:.027;background-position:center 52%}}@media print{body.academic::before,body.academic-cv::before{opacity:.018}}
+body.academic::before,
+body.academic-cv::before {
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:7;
+  pointer-events:none;
+  background-image:url("assets/stolas-sigil.svg");
+  background-repeat:no-repeat;
+  background-position:center 54%;
+  background-size:clamp(540px,83vw,1060px) auto;
+  opacity:.032;
+  mix-blend-mode:multiply;
+}
+body.academic::before {
+  --stolas-ink:.032;
+  transform-origin:50% 54%;
+  animation:stolas-paper-drift 64s ease-in-out infinite alternate,
+            stolas-paper-breathe 18s ease-in-out infinite;
+  will-change:transform,opacity;
+}
+@keyframes stolas-paper-drift {
+  from { transform:translate3d(-1.6%,-1%,0) rotate(-3deg) scale(1.03); }
+  to   { transform:translate3d(1.6%,1.4%,0) rotate(3deg) scale(1.065); }
+}
+@keyframes stolas-paper-breathe {
+  0%,100% { opacity:calc(var(--stolas-ink) * .75); }
+  50%     { opacity:var(--stolas-ink); }
+}
+body.academic-cv::before {
+  opacity:.022;
+  background-size:clamp(540px,80vw,950px) auto;
+}
+body.academic.fx-off::before {
+  animation:none!important;
+  transform:none;
+  opacity:.028;
+  will-change:auto;
+}
+@media(max-width:760px) {
+  body.academic::before {
+    --stolas-ink:.027;
+    background-size:640px auto;
+    background-position:center 52%;
+    opacity:.027;
+  }
+}
+@media(prefers-reduced-motion:reduce) {
+  body.academic::before {
+    animation:none!important;
+    transform:none;
+    opacity:.027;
+    will-change:auto;
+  }
+}
+@media print {
+  body.academic::before,
+  body.academic-cv::before {
+    animation:none!important;
+    transform:none;
+    opacity:.018;
+  }
+}
