@@ -1,6 +1,6 @@
 # Dr. Dorr · 多尔博士
 
-个人网站：https://fullblackwolf.github.io/
+个人网站：https://furryscience.net/
 
 - 首页：游戏与学术双入口。
 - 游戏站：非商业社区创作、模组与汉化作品。
