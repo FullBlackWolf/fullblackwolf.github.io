@@ -1,0 +1,57 @@
+[
+  {
+    "id": "bsr",
+    "page": "https://www.rheumatology.org.uk/",
+    "source": "https://www.rheumatology.org.uk/Portals/0/Images/Logos/Orgs/British-Society-of-Rheumatology.svg",
+    "file": "clinical-bsr.svg"
+  },
+  {
+    "id": "ifm",
+    "page": "https://help.ifm.org/",
+    "source": "https://help.ifm.org/hs-fs/hubfs/IFM%20Logos/ifm_logo_200_transparent.png?width=600&height=186&name=ifm_logo_200_transparent.png",
+    "file": "clinical-ifm.png"
+  },
+  {
+    "id": "examine",
+    "page": "https://help.examine.com/",
+    "source": "https://dbgi97grppr1g.cloudfront.net/cmcgbcb350xcjw5kdxturwsab/company-logo_cmcgbcd840xclw5kdg42u7rrf",
+    "file": "clinical-examine.png"
+  },
+  {
+    "id": "wgo",
+    "page": "https://www.worldgastroenterology.org/",
+    "source": "https://www.worldgastroenterology.org/images/template/wgo-logo-1.png",
+    "file": "clinical-wgo.png"
+  },
+  {
+    "id": "hyns",
+    "page": "https://healyournervoussystem.com/",
+    "source": "https://healyournervoussystem.com/wp-content/uploads/2026/09/cropped-hyns-icon-with-bg.png",
+    "file": "clinical-hyns.png"
+  },
+  {
+    "id": "ribbon",
+    "page": "https://web.archive.org/web/20250115160027/https://ribboncheckup.com/",
+    "source": "https://ribboncheckup.com/cdn/shop/files/ribbon-logo-blue.svg?v=1721666897&width=600",
+    "note": "Original official wordmark found in the archived January 2025 homepage. The current homepage reports SERVICE_DISCONTINUED.",
+    "file": "clinical-ribbon.svg"
+  },
+  {
+    "id": "vegamega",
+    "page": "https://vegamega.it/",
+    "source": "https://vegamega.it/image/data/logo/vegamega-logo-home.jpeg",
+    "file": "clinical-vegamega.jpg"
+  },
+  {
+    "id": "clinicaltrials",
+    "page": "https://clinicaltrials.gov/",
+    "source": "https://clinicaltrials.gov/assets/images/ctg-header-logo.svg",
+    "file": "clinical-clinicaltrials.svg"
+  },
+  {
+    "id": "cnl-ra",
+    "page": "https://www.clonell.com/",
+    "source": "https://www.clonell.com/wp-content/uploads/2026/09/clonell.svg",
+    "file": "clinical-cnl-ra.svg"
+  }
+]

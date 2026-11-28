@@ -1,0 +1,62 @@
+.academic{font-size:18px}
+.academic .section{padding:32px 5%;max-width:1560px}
+.academic .section-heading{margin-bottom:16px;gap:18px}
+.academic .section h2{font-size:clamp(34px,3.5vw,48px);line-height:1.16}
+.academic .section-kicker{font-size:19px;margin-top:8px}
+.academic .eyebrow{font-size:13px;letter-spacing:1.5px}
+.academic .profile-layout{gap:32px}.academic .profile h2{line-height:1.3}
+.academic .profile-layout>div>p{font-size:18px;line-height:1.65;margin-bottom:12px}
+.academic .source-note{font-size:14px!important;line-height:1.6;margin-top:14px}
+.academic .research-grid{gap:20px}.academic .research-card{padding:18px 0}
+.academic .research-card h3{font-size:28px;line-height:1.25;margin:12px 0}
+.academic .research-card>p:not(.eyebrow){font-size:18px;line-height:1.65}
+.academic .research-key{font-size:14px!important}
+.academic .archive-intro{font-size:18px;line-height:1.65;margin-bottom:18px}
+.academic .classification-key{padding:10px 0;margin-top:12px}
+.academic .classification-key summary,.academic .classification-key p{font-size:15px}
+.academic .publication-tools{padding-top:14px;margin-bottom:0}
+.academic .archive-search{margin-bottom:12px}.academic .archive-search>span,.academic .archive-search input{font-size:16px}
+.academic .pub-controls button{font-size:15px;padding:7px 12px}.academic .pub-count{margin:8px 0 12px;font-size:15px!important}
+.academic .archive-paper{padding:15px 0;gap:16px;grid-template-columns:64px minmax(0,1fr)}
+.academic .publication h3{font-size:27px;line-height:1.2;margin-bottom:8px}
+.academic .publication .complete-citation{font-size:17px!important;line-height:1.6;color:#555f50}
+.academic .publication-tags{margin-top:8px;gap:4px}.academic .publication-tags>span{font-size:13px;padding:2px 6px}
+.academic .paper-impact-links{margin-top:8px;font-size:14px}
+.academic .membership-card{padding:14px 0;gap:14px}.academic .membership-card h3{font-size:22px!important;margin:5px 0 7px}
+.academic .record-period{font-size:15px;line-height:1.45}
+.academic .record-section details,.academic .record-section summary{font-size:15px}
+.academic .record-section details p{font-size:17px;line-height:1.6;margin-top:8px}
+.academic .patent-list{gap:0 24px}.academic .patent-entry{padding:14px 0;gap:14px}.academic .patent-entry h3{font-size:24px;line-height:1.2;margin:6px 0 8px}
+.academic .book-grid{gap:12px 26px}.academic .book-card{padding:15px 0;gap:17px}
+.academic .book-card h3{font-size:25px;line-height:1.2;margin:6px 0 9px}
+.academic .book-chapter,.academic .book-links{font-size:16px}.academic .book-relation{padding-top:9px;margin-top:9px}
+.academic .book-relation>p{font-size:17px;margin:5px 0}.academic .book-relation>span,.academic .book-relation small,.academic .book-note{font-size:14px;line-height:1.5}
+.academic .journey{gap:30px}.academic .timeline article{padding:0 0 22px 24px}.academic .timeline h3{font-size:27px}.academic .timeline p{font-size:18px;line-height:1.65}.academic .timeline time{font-size:15px!important}
+.academic .honour-grid{gap:18px}.academic .honour-illustration{height:125px}.academic .honour-entry{padding-bottom:10px}.academic .honour-entry-text{padding-top:4px}
+.academic .honour-entry h3{font-size:21px;line-height:1.3;margin:7px 0}.academic .honour-category{font-size:13px}
+.academic .honour-excerpt{font-size:16px;line-height:1.55;-webkit-line-clamp:4;color:#59624f}
+.academic .honour-source{margin-top:6px}.academic .honour-source p{font-size:16px;line-height:1.6}
+.academic .honour-group{margin-bottom:26px}.academic .honour-group>header{padding-bottom:12px;margin-bottom:16px}
+.academic .honour-tools{margin-bottom:18px}.academic .academic-contact h2{font-size:42px}
+.academic .clinical-grid{gap:20px}.academic .clinical-citation{padding:14px 0 4px}.academic .clinical-logo{width:122px;height:65px;margin:0 0 8px 12px;display:flex;align-items:center;justify-content:center}
+.academic .clinical-logo img{max-width:100%;height:60px;object-fit:contain}.academic .clinical-logo-dark{background:#243c32;padding:7px}
+.academic .clinical-organization{font-size:16px;line-height:1.4;margin:5px 0}
+.academic .clinical-card-body h3{font-size:23px;line-height:1.35;margin:7px 0 11px}
+.academic .clinical-original-title{font-size:15px;margin-bottom:9px}
+.academic .clinical-paper{padding-top:10px;gap:5px}.academic .clinical-paper>span{font-size:15px}.academic .clinical-paper>a{font-size:17px;line-height:1.5}
+.academic .clinical-evidence{font-size:16px;line-height:1.55;margin-top:10px}.academic .clinical-links{font-size:15px;margin-top:10px}
+.academic .clinical-trial-heading{padding-top:18px;margin:22px 0 14px}
+.academic .academic-hero{padding:40px 5% 22px;grid-template-columns:minmax(0,1.35fr) minmax(340px,1fr);min-height:650px}
+.academic .academic-hero-copy>.eyebrow{font-size:12px;letter-spacing:1.6px}
+.nih-funded{display:flex;align-items:center;gap:13px;color:#e8d6a7;font-family:Arial,sans-serif;font-size:clamp(26px,3vw,40px);font-weight:600;letter-spacing:3px;line-height:1;margin-top:23px}
+.nih-funded>span{border-right:1px solid #c2aa6a99;padding-right:13px;font-weight:800;letter-spacing:1px}
+.academic .academic-hero h1{font-size:clamp(88px,9vw,140px);margin:22px 0 24px}
+.academic .academic-role{font-size:17px}.academic .academic-thesis{font-size:25px;line-height:1.65}
+.academic .academic-id{width:100%;max-width:390px}.academic .academic-avatar{width:330px;height:330px;max-width:100%;margin:0 auto 18px}
+.academic .academic-id>span{font-size:12px;letter-spacing:2px}.academic .academic-id strong{font-size:43px;margin:10px 0 12px}.academic .academic-id p{font-size:17px;line-height:1.6}.academic .academic-id small{font-size:12px;margin-top:14px}
+.academic .academic-hero-bottom{margin-top:24px;font-size:12px;gap:14px}
+.paper-figure{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(240px,1fr);gap:22px;align-items:center;padding:16px 0;margin:0;border-top:1px solid #cfcab7;border-bottom:1px solid #cfcab7}
+.paper-figure-image{display:block;min-width:0}.paper-figure-image img{display:block;width:100%;height:auto}
+.paper-figure figcaption{display:grid;gap:7px;line-height:1.4}.paper-figure figcaption>span{font-size:12px;letter-spacing:1px;color:#887043}.paper-figure figcaption strong{font-family:'Cormorant Local',Georgia,serif;font-size:25px;font-weight:600;color:#354b3b}.paper-figure figcaption>a{font-size:15px;color:#7b4b50}.paper-figure small{font-size:12px;color:#747565;line-height:1.5}.paper-figure small a{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:1100px){.academic .academic-hero{grid-template-columns:minmax(0,1.2fr) minmax(280px,1fr)}.academic .academic-avatar{width:280px;height:280px}.academic .academic-id strong{font-size:37px}.academic .academic-id p{font-size:16px}.academic .academic-thesis{font-size:23px}.academic .clinical-grid{gap:18px}}
+@media(max-width:760px){.academic .section{padding:26px 5%}.academic .section h2{font-size:34px}.academic .section-heading{margin-bottom:14px}.academic .profile-layout{gap:18px}.academic .archive-paper{grid-template-columns:1fr;gap:6px}.academic .pub-year{font-size:24px}.academic .publication h3{font-size:25px}.academic .membership-grid{grid-template-columns:1fr}.academic .honour-grid{gap:15px}.academic .honour-entry h3{font-size:20px}.academic .honour-illustration{height:110px}.academic .book-card{gap:14px}.academic .academic-hero{grid-template-columns:minmax(0,1fr);padding:30px 5% 20px;min-height:auto}.academic .academic-hero h1{font-size:clamp(80px,20vw,112px);margin:19px 0 23px}.nih-funded{font-size:30px;margin-top:20px;letter-spacing:2px}.academic .academic-id{display:block;max-width:390px;text-align:center;justify-self:center;margin:28px auto 8px}.academic .academic-avatar{width:245px;height:245px;margin:0 auto 15px}.academic .academic-id strong{font-size:38px}.academic .academic-id p{font-size:17px}.academic .academic-hero-bottom{font-size:11px;line-height:1.5}.paper-figure{grid-template-columns:1fr;gap:12px;padding:14px 0}.paper-figure figcaption strong{font-size:24px}.academic .clinical-logo{width:125px}.academic .clinical-card-body h3{font-size:23px}.academic .clinical-grid{gap:18px}}

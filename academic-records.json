@@ -1860,8 +1860,9 @@
       "sourceLabel": "指南原文",
       "evidence": "参考文献第 156 条。已核对出版社登记的参考文献及论文 DOI。",
       "verified": true,
-      "image": "assets/honors/h062.webp",
-      "sourceLine": 277
+      "image": "assets/institutions/clinical-bsr.svg",
+      "sourceLine": 277,
+      "imageSource": "https://www.rheumatology.org.uk/Portals/0/Images/Logos/Orgs/British-Society-of-Rheumatology.svg"
     },
     {
       "id": "ifm",
@@ -1875,8 +1876,9 @@
       "sourceLabel": "机构原文",
       "evidence": "参考文献第 13 条。机构原文列出该论文完整引文与 DOI。",
       "verified": true,
-      "image": "assets/honors/h053.webp",
-      "sourceLine": 268
+      "image": "assets/institutions/clinical-ifm.png",
+      "sourceLine": 268,
+      "imageSource": "https://help.ifm.org/hs-fs/hubfs/IFM%20Logos/ifm_logo_200_transparent.png?width=600&height=186&name=ifm_logo_200_transparent.png"
     },
     {
       "id": "examine",
@@ -1890,8 +1892,9 @@
       "sourceLabel": "Examine 官网",
       "evidence": "CV 记载为 Examine Guidelines 引用；具体指南条目与引用位置尚待核对。",
       "verified": false,
-      "image": "assets/honors/h060.webp",
-      "sourceLine": 275
+      "image": "assets/institutions/clinical-examine.png",
+      "sourceLine": 275,
+      "imageSource": "https://dbgi97grppr1g.cloudfront.net/cmcgbcb350xcjw5kdxturwsab/company-logo_cmcgbcd840xclw5kdg42u7rrf"
     },
     {
       "id": "wgo",
@@ -1905,8 +1908,9 @@
       "sourceLabel": "WGO 原文",
       "evidence": "已核对 WGO 专家文献中的参考文献引用。",
       "verified": true,
-      "image": "assets/honors/h061.webp",
-      "sourceLine": 276
+      "image": "assets/institutions/clinical-wgo.png",
+      "sourceLine": 276,
+      "imageSource": "https://www.worldgastroenterology.org/images/template/wgo-logo-1.png"
     },
     {
       "id": "hyns",
@@ -1920,8 +1924,9 @@
       "sourceLabel": "指南来源",
       "evidence": "参考文献第 1 条。原文列出该论文完整引文与 DOI。",
       "verified": true,
-      "image": "assets/honors/h055.webp",
-      "sourceLine": 270
+      "image": "assets/institutions/clinical-hyns.png",
+      "sourceLine": 270,
+      "imageSource": "https://healyournervoussystem.com/wp-content/uploads/2026/09/cropped-hyns-icon-with-bg.png"
     },
     {
       "id": "ribbon",
@@ -1933,10 +1938,11 @@
       "type": "商业健康指南 · CV 记录",
       "url": "https://ribboncheckup.com/blogs/liver-health/best-supplements-for-fatty-liver",
       "sourceLabel": "来源页面",
-      "evidence": "CV 记载该健康指南引用；来源页面已定位，具体引用位置尚待核对。",
+      "evidence": "CV 记载该健康指南引用；原页面当前不可访问，具体引用位置尚待核对。",
       "verified": false,
-      "image": "assets/honors/h054.webp",
-      "sourceLine": 269
+      "image": "assets/institutions/clinical-ribbon.svg",
+      "sourceLine": 269,
+      "imageSource": "https://ribboncheckup.com/cdn/shop/files/ribbon-logo-blue.svg?v=1721666897&width=600"
     },
     {
       "id": "vegamega",
@@ -1950,8 +1956,9 @@
       "sourceLabel": "指南来源",
       "evidence": "参考文献第 4 条。原文列出该论文及 BMC Medicine 链接。",
       "verified": true,
-      "image": "assets/honors/h051.webp",
-      "sourceLine": 266
+      "image": "assets/institutions/clinical-vegamega.jpg",
+      "sourceLine": 266,
+      "imageSource": "https://vegamega.it/image/data/logo/vegamega-logo-home.jpeg"
     },
     {
       "id": "clinicaltrials",
@@ -1965,8 +1972,9 @@
       "sourceLabel": "注册研究与参考文献",
       "evidence": "已核对注册记录的参考文献：Journal of Autoimmunity 148, 103291；PMID 39146891。",
       "verified": true,
-      "image": "assets/honors/h038.webp",
-      "sourceLine": 252
+      "image": "assets/institutions/clinical-clinicaltrials.svg",
+      "sourceLine": 252,
+      "imageSource": "https://clinicaltrials.gov/assets/images/ctg-header-logo.svg"
     },
     {
       "id": "cnl-ra",
@@ -1980,8 +1988,9 @@
       "sourceLabel": "方案发布方",
       "evidence": "CV 记载该方案引用及 FDA / MHLW 提交信息。原方案链接当前不可访问，引用及监管提交状态尚待独立核对。",
       "verified": false,
-      "image": "assets/honors/h047.webp",
-      "sourceLine": 261
+      "image": "assets/institutions/clinical-cnl-ra.svg",
+      "sourceLine": 261,
+      "imageSource": "https://www.clonell.com/wp-content/uploads/2026/09/clonell.svg"
     }
   ]
 }

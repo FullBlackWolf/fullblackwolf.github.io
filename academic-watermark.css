@@ -5,7 +5,7 @@ body.academic-cv::before {
   inset:0;
   z-index:7;
   pointer-events:none;
-  background-image:url("assets/stolas-sigil.svg");
+  background-image:url("assets/stolas-seal.svg");
   background-repeat:no-repeat;
   background-position:center 54%;
   background-size:clamp(540px,83vw,1060px) auto;
