@@ -1,0 +1,18 @@
+{
+  "game": "Perfect Home",
+  "game_version": "1.14.1",
+  "language": "zh_CN",
+  "installer_bytes": 12980736,
+  "installer_sha256": "1c3e7fe7174d1cac71e35212fc94a1c999cef011d9cda78e9462d3e347b379bd",
+  "zip_bytes": 12944523,
+  "zip_sha256": "782ac6dc3728a99b1b2165b0d7d9be0f09220c4698d77bed267bd0b319763f34",
+  "patch_files": 115,
+  "catalogs": 108,
+  "translated_entries": 35496,
+  "control_code_checks": 35496,
+  "black_sock_entries": 94,
+  "manual_sock_passages": 76,
+  "translation_jobs": 68865,
+  "runtime_tested": false,
+  "full_playthrough_verified": false
+}

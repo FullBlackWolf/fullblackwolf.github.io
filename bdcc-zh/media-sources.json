@@ -1,0 +1,53 @@
+{
+  "assets": [
+    {
+      "file": "assets/bdcc-original-cover.png",
+      "source_page": "https://rahimew.itch.io/bdcc",
+      "source_url": "https://img.itch.zone/aW1nLzkxNDM0NDcucG5n/original/xe5UHV.png",
+      "credit": "RahiMew / Alexofp",
+      "usage": "Original release-page cover, unmodified; linked back to author",
+      "sha256": "947f95628f8020409dcf1c2dfdc14cbcf59ad66ee0d82584a84d2c456d6968ce"
+    },
+    {
+      "file": "assets/bdcc-risha.webp",
+      "source_game": "BDCC 0.4.2 Windows user-supplied archive",
+      "source_resource": "Images/ImagePacks/Rahi/Characters/risha/risha.png",
+      "credit": "Rahi / original game rights holders",
+      "usage": "Unmodified embedded WebP texture payload; clothed portrait reviewed before use",
+      "sha256": "4b300c5582c4347b8aa42aee6a826c289f8c3d6ce3462c0342328753c48681c9"
+    },
+    {
+      "file": "assets/bdcc-tavi.webp",
+      "source_game": "BDCC 0.4.2 Windows user-supplied archive",
+      "source_resource": "Images/ImagePacks/Rahi/Characters/tavi/tavi.png",
+      "credit": "Rahi / original game rights holders",
+      "usage": "Unmodified embedded WebP texture payload; clothed portrait reviewed before use",
+      "sha256": "8780316ac53c0fc015fd43c0a366882492f16cb3cf179ed32bc163cb03425f63"
+    },
+    {
+      "file": "assets/bdcc-alex.webp",
+      "source_game": "BDCC 0.4.2 Windows user-supplied archive",
+      "source_resource": "Images/ImagePacks/Rahi/Characters/alexrynard/alexrynard.png",
+      "credit": "Rahi / original game rights holders",
+      "usage": "Unmodified embedded WebP texture payload; clothed portrait reviewed before use",
+      "sha256": "7e670ed5d4b318d22eadcc3c04732ac4f63ddfabdf3df2e74ac40c56b57beb05"
+    },
+    {
+      "file": "assets/bdcc-captain.webp",
+      "source_game": "BDCC 0.4.2 Windows user-supplied archive",
+      "source_resource": "Images/ImagePacks/Rahi/Characters/captain/captain.png",
+      "credit": "Rahi / original game rights holders",
+      "usage": "Unmodified embedded WebP texture payload; clothed portrait reviewed before use",
+      "sha256": "f740cec47cc4456336a65be97f05c57d8846dec439ada39a8d9154202604279c"
+    },
+    {
+      "file": "assets/bdcc-mainhall-map.png",
+      "source_game": "BDCC 0.4.2",
+      "source_resource": "Game/World/Floors/MainHall.tscn",
+      "usage": "Offscreen export of original map scene, no gameplay or character actions; neutral background for legibility",
+      "sha256": "8e512b1cdfdcc351292c622f17b083b1b4ea9f9b9a0abf32e2976b12b18713d5"
+    }
+  ],
+  "notice": "本项目不拥有原作与原始美术素材版权；仅发布非官方汉化补丁及配套工具，不含游戏本体。",
+  "reference_layout": "User-owned Tails Noir Preludes localization website; no Tails game imagery copied"
+}

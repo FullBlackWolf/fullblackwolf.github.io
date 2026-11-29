@@ -1,0 +1,54 @@
+{
+  "title.png": {
+    "source": "User supplied Perfect Home [v.1.14.1].zip / Title/Title1.png",
+    "credit": "Original game title artwork; see original game credits",
+    "page": "https://hypnocatto.itch.io/perfect-home"
+  },
+  "forest.png": {
+    "source": "User supplied Perfect Home [v.1.14.1].zip / Panorama/Forest Background.png",
+    "credit": "Original game asset; see original game credits",
+    "page": "https://hypnocatto.itch.io/perfect-home"
+  },
+  "house.svg": {
+    "source": "Release page house icon"
+  },
+  "felicity-pose.png": {
+    "source": "User supplied Perfect Home [v.1.14.1].zip / Picture/Felicity Pose.xyz",
+    "credit": "Original game asset; see original game credits",
+    "page": "https://hypnocatto.itch.io/perfect-home",
+    "conversion": "XYZ to PNG, original pixel data preserved"
+  },
+  "felicity-date.png": {
+    "source": "User supplied Perfect Home [v.1.14.1].zip / Picture/Date - Felicity - Smile.xyz",
+    "credit": "Original game asset; see original game credits",
+    "page": "https://hypnocatto.itch.io/perfect-home",
+    "conversion": "XYZ to PNG, original pixel data preserved"
+  },
+  "servant-uniform.png": {
+    "source": "User supplied Perfect Home [v.1.14.1].zip / Picture/Servant - Uniform - Happy 1.xyz",
+    "credit": "Original game asset; see original game credits",
+    "page": "https://hypnocatto.itch.io/perfect-home",
+    "conversion": "XYZ to PNG, original pixel data preserved"
+  },
+  "manor-party.png": {
+    "source": "User supplied Perfect Home [v.1.14.1].zip / Picture/Manor - Party.png",
+    "credit": "Original game asset; see original game credits",
+    "page": "https://hypnocatto.itch.io/perfect-home",
+    "conversion": "Original PNG"
+  },
+  "girlfriend-title.png": {
+    "source": "User supplied Perfect Girlfriend [v.0.4].zip / Title/Title1.xyz",
+    "credit": "Citrine / HypnoCatto and original game credited artists",
+    "conversion": "XYZ to PNG, original pixel data preserved"
+  },
+  "felicity-baking.png": {
+    "source": "User supplied Perfect Girlfriend [v.0.4].zip / Picture/Felicity Baking.xyz",
+    "credit": "Citrine / HypnoCatto and original game credited artists",
+    "conversion": "XYZ to PNG, original pixel data preserved"
+  },
+  "manor-dusk-v2.png": {
+    "source": "Adapted from user supplied Perfect Home v1.14.1 / Picture/Manor - Exterior.png with user supplied palette reference",
+    "credit": "Original manor design belongs to the original game credited artists; background adaptation for this fan page",
+    "modification": "Expanded wide scene, muted plum and dusty rose palette; original pixel style retained"
+  }
+}

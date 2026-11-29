@@ -1,0 +1,28 @@
+{
+  "game": "Perfect Home",
+  "edition": "Patreon",
+  "game_version": "1.14.1",
+  "language": "zh_CN",
+  "installer_bytes": 13302272,
+  "installer_sha256": "70bd356592346da2cef5811b4b50a777ffa9c95a77439be505e59534cdf2c8b8",
+  "zip_bytes": 13264628,
+  "zip_sha256": "cfdfac44d0d19e9e5a1ef255ec08b216f5eca56677ed4f2fc2e96138d6930d9c",
+  "required_original_hashes": {
+    "RPG_RT.ldb": "8c0ddae6ca4e12048b563d5fac0d0a79f4c3c15b66c21bdb3173e94b7cb34c3e",
+    "RPG_RT.lmt": "f969f034206cc4b4ed9f74dcc7c7ebefe50ab9be17f6ec63dc241b1a16da80eb",
+    "Map0014.lmu": "aeda9eea080e7841d587d422945504d9e15095bd974885489883d320e713f5de",
+    "Map0029.lmu": "a37c8f6cf67a69d919972a65a72ff40f1f26bb09b3ff4584cc69fbe7a43d2633",
+    "Map0015.lmu": "b7dcb175bb202ddf8a09596f238c16a872e728f329d4d6c4cc870cf0a796b9f5",
+    "Map0032.lmu": "0b5203c107b3558a3e4848af4a2b971a34aeb57e4199a9a768b48c525b120e9a"
+  },
+  "patch_files": 117,
+  "catalogs": 110,
+  "entries": 37870,
+  "choice_groups": 1176,
+  "dialogue_page_breaks": 1198,
+  "black_sock_entries": 103,
+  "errors": [],
+  "short_review_count": 5,
+  "english_review_count": 1,
+  "full_playthrough_verified": false
+}

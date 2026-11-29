@@ -1,0 +1,18 @@
+{
+  "game": "Perfect Girlfriend",
+  "game_version": "0.4",
+  "language": "zh_CN",
+  "installer_bytes": 9352704,
+  "installer_sha256": "b1fb26a2f25fd2ff1c3f517299035776e1500e4ea8e37c7b36b7e6cd87036883",
+  "zip_bytes": 9322612,
+  "zip_sha256": "4bc9ff6aa60cc33ea0302af4e8235ea1531f2bf6105a0a3455e52d79c7692d17",
+  "patch_files": 44,
+  "catalogs": 37,
+  "translated_entries": 10467,
+  "control_code_checks": 10467,
+  "black_sock_entries": 45,
+  "manual_sock_passages": 39,
+  "translation_jobs": 19940,
+  "runtime_tested": false,
+  "full_playthrough_verified": false
+}

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://furryscience.net/bdcc-zh/sitemap.xml

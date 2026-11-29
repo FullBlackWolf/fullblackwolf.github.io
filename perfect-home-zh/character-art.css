@@ -1,0 +1,57 @@
+/* Original character illustrations, warm rose palette. */
+:root{--ink:#f8e6dc;--muted:#d8bac5;--rose:#d4a0b2;--gold:#efc1a2}
+body{background:#392b42}
+.topbar{background:#3f2e49ed;border-bottom-color:#ba879d55}
+.hero{background:radial-gradient(ellipse at 83% 35%,#9b657944,transparent 65%)}
+.hero-art{transform:rotate(1deg)}
+.art-frame{background:#b48498;border-color:#e5b5ad;padding:10px;box-shadow:14px 16px 0 #6d425b55,0 28px 70px #2b203b66}
+.hero-art figcaption{color:#e5c1cb;letter-spacing:1px}
+.hero-bottom{color:#c9a6b7}
+.inside{background:#5a3e58;border-top-color:#b8889b4d}
+.character-scene{margin:0;overflow:hidden;background:#c696a5;border:1px solid #efc1b3;box-shadow:12px 14px 0 #30233866;padding:12px}
+.character-scene img{display:block;width:100%;height:auto;image-rendering:pixelated}
+.scene-details{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.character-scene figcaption{color:#473044;font-size:14px;line-height:1.7;text-align:center;padding:14px 3px 4px}
+.download{background:#392b42}
+.download-box{background:#533a52;border-color:#be8a9f77}
+.support{background:linear-gradient(125deg,#80576f,#60445e)}
+.support>p{color:#e9c9ce}
+.support .support-note{color:#d9b5c4}
+footer{color:#c5a4b6}
+.button{background:#dda4ad;border-color:#f0c6bc;box-shadow:0 5px 0 #2e213b77}
+.button:hover{background:#efc3bd}
+.contact-button{background:#70506b;color:#f8e6dc}
+dialog{background:#61455d;border-color:#c696a8}
+dialog p{color:#e2c1ce}
+@media(max-width:650px){.character-scene{padding:8px}.scene-details{gap:7px;margin-top:7px}.character-scene figcaption{font-size:13px}}
+.girlfriend{background:linear-gradient(120deg,#79536b,#51394f);border-block:1px solid #c18c9f55}
+.girlfriend-grid{display:grid;grid-template-columns:.9fr 1.1fr;align-items:center;gap:6vw;max-width:1400px;margin:auto}
+.girlfriend-cover{margin:0;max-width:480px}.girlfriend-cover img{display:block;width:100%;height:auto;image-rendering:pixelated;border:1px solid #d8a5b4;box-shadow:12px 15px 0 #30213b55}
+.girlfriend-cover figcaption{font-size:13px;color:#e4c2cc;margin-top:23px;text-align:center}
+.girlfriend-copy h3{font:700 34px/1.55 "Noto Serif SC",SimSun,serif;margin-bottom:22px}
+.girlfriend-copy p{color:#e2c3cd}.girlfriend-detail{max-width:356px;margin:24px 0}.girlfriend-detail img{display:block;width:100%;height:auto;image-rendering:pixelated}.girlfriend-detail figcaption{font-size:13px;color:#d0aebf;margin-top:8px}
+.girlfriend-version{font-size:15px;letter-spacing:1px}.girlfriend-install{font-size:15px}
+.girlfriend-download{max-width:1400px;margin:40px auto 0;padding:28px;background:#33263f88;border:1px solid #bf8ba055}
+.girlfriend-download .love-status{display:block;margin-top:10px}.girlfriend-links{display:flex;gap:35px;flex-wrap:wrap;font-size:15px;margin-top:15px}.girlfriend-note{font-size:13px;color:#cda8ba;margin:22px 0 0}
+@media(max-width:900px){.girlfriend-grid{gap:35px}.girlfriend-copy h3{font-size:29px}}
+@media(max-width:650px){.girlfriend-grid{grid-template-columns:1fr}.girlfriend-cover{max-width:420px;width:100%;margin:auto}.girlfriend-download{padding:20px}.girlfriend-download .download-button{font-size:17px}.girlfriend-links{gap:20px}.topbar nav{gap:12px;font-size:13px}.topbar nav a:last-child{display:none}.footer-brand{line-height:1.7}.footer-brand span{display:block;margin-left:0}}
+
+/* Manor palette and original-style pixel background. */
+:root{--ink:#f8e6dc;--muted:#d8bac5;--plum:#3b2b43;--rose:#d4a0b2;--gold:#efc1a2}
+body{background:#392b42}
+.hero{isolation:isolate;max-width:none;overflow:hidden;background:#463047;gap:5vw}
+.hero:before{content:"";position:absolute;inset:0;z-index:-2;background:url("assets/manor-dusk-v2.png") 64% center/cover no-repeat;image-rendering:pixelated}
+.hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#33263fe8 0%,#3d2a45da 31%,#4b324a5c 55%,#4b324a08 80%),linear-gradient(0deg,#392b42cc,transparent 25%)}
+.hero-copy{max-width:670px;text-shadow:0 2px 18px #24192f66}
+.hero-art{max-width:390px;width:65%;justify-self:end;align-self:end;margin:0 0 45px}
+.hero .art-frame{background:#c69ba8;border-color:#e6b3a6;box-shadow:12px 15px 0 #3a263e66,0 24px 60px #241b3444}
+.hero-art figcaption{color:#edc9cf;text-shadow:0 2px 10px #251d32}
+.hero-bottom{color:#e1b5be}.inside{background:#5a3e58}.download{background:#392b42}.download-box{background:#533a52}.support{background:linear-gradient(120deg,#80576f,#60445e)}
+.love-button{background:#e6b4c1;color:#58384f}.love-button>span:first-child{color:#a95f7f}.floating-heart{color:#e7afc8}
+.contact-button{background:#70506b;color:#f8e6dc}.contact-options button{background:#dda4ad;color:#392b42}
+.hero .button{background:#e2acae;border-color:#efc7b7}.hero .button:hover{background:#f0c6bc}.love-status{color:#ddb2c5}
+@media(min-width:1700px){.hero{padding-inline:8vw}.hero-bottom{left:8vw}}
+@media(max-width:900px){.hero-art{width:85%;margin-bottom:25px}.hero:before{background-position:62% center}.hero:after{background:linear-gradient(90deg,#33263feb,#3d2a45a6 52%,#4b324a22)}}
+@media(max-width:650px){.hero{min-height:900px}.hero:before{background-position:65% 55%;background-size:auto 100%}.hero:after{background:linear-gradient(180deg,#33263fe8,#3d2a4599 50%,#392b4226 75%,#392b42cc)}.hero-art{width:72%;max-width:300px;align-self:flex-end;margin-bottom:20px}.hero-art figcaption{font-size:12px}}
+
+.hero h1 span{white-space:nowrap}@media(min-width:651px) and (max-width:900px){.hero{grid-template-columns:1.2fr .8fr;gap:3vw}.hero h1{font-size:clamp(44px,6.1vw,56px)}}@media(max-width:650px){.hero h1{font-size:clamp(44px,8.6vw,60px)}}

@@ -1,0 +1,1 @@
+export function validateAge(value){if(!/^\d{1,3}$/.test(String(value).trim()))return{ok:false,message:'请填写有效的整数年龄。'};const n=Number(value);if(n<18)return{ok:false,message:'未满 18 周岁无法进入。'};if(n>120)return{ok:false,message:'请检查年龄是否填写正确。'};return{ok:true};}
