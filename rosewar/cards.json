@@ -1,0 +1,736 @@
+[
+  {
+    "id": "major_00",
+    "zh": "愚者",
+    "en": "The Fool",
+    "rank": "0",
+    "kind": "major",
+    "suit": "arcana",
+    "description": [
+      "收回自己场上1–2张元素牌到手中。不追回已得分。",
+      "Return 1–2 of your elements in play to your hand. Keep the points already earned."
+    ],
+    "figure": "",
+    "lore": [
+      "本作炼金术式的象征画面，取材于四庭、盟约、仓钥与玫瑰；不把画中物种指认为编年史中的特定人物。",
+      "A symbolic alchemical illustration drawn from the courts, covenants, granary keys and roses. Its animal actors do not establish the identity of a named historical figure."
+    ],
+    "spell": [
+      "无冠归途",
+      "The Uncrowned Return"
+    ],
+    "slaughterDescription": [
+      "收回自己场上1–2张元素牌到手中，保留已得分；再抓1张。",
+      "Return 1–2 of your elements in play to your hand, keep their score, then draw 1."
+    ],
+    "image": "assets/cards/major_00.jpg"
+  },
+  {
+    "id": "major_01",
+    "zh": "魔术师",
+    "en": "The Magician",
+    "rank": "I",
+    "kind": "wild",
+    "suit": "arcana",
+    "description": [
+      "万能元素牌。必须与至少一张普通同元素牌一起打出，按该组元素计数。不能单独出。",
+      "Wild element. Play with at least one normal element in a matching group. Counts as that group’s element. Cannot be played alone."
+    ],
+    "figure": "",
+    "lore": [
+      "本作炼金术式的象征画面，取材于四庭、盟约、仓钥与玫瑰；不把画中物种指认为编年史中的特定人物。",
+      "A symbolic alchemical illustration drawn from the courts, covenants, granary keys and roses. Its animal actors do not establish the identity of a named historical figure."
+    ],
+    "spell": [
+      "四庭守恒",
+      "Conservation of Four Courts"
+    ],
+    "slaughterDescription": [
+      "万能元素，仍按1点随普通同元素牌出；本组额外得基础分的25%，两张守恒合计50%。",
+      "Wild element worth 1. Play with a normal matching element. Adds 25% of the group base score; two Conservation cards add 50%."
+    ],
+    "image": "assets/cards/major_01.jpg"
+  },
+  {
+    "id": "major_02",
+    "zh": "女祭司",
+    "en": "The High Priestess",
+    "rank": "II",
+    "kind": "major",
+    "suit": "arcana",
+    "description": [
+      "私看牌库顶最多10张，自行排序放回。",
+      "Privately look at up to 10 top cards and return them in any order."
+    ],
+    "figure": "",
+    "lore": [
+      "本作炼金术式的象征画面，取材于四庭、盟约、仓钥与玫瑰；不把画中物种指认为编年史中的特定人物。",
+      "A symbolic alchemical illustration drawn from the courts, covenants, granary keys and roses. Its animal actors do not establish the identity of a named historical figure."
+    ],
+    "spell": [
+      "白羽秘卷",
+      "White-Feathered Codex"
+    ],
+    "slaughterDescription": [
+      "私看牌库顶最多10张，自行排序放回后抓1张；本回合下一组额外得基础分25%。",
+      "Privately order up to 10 top cards, then draw 1. Your next group this turn gains 25% of its base score."
+    ],
+    "image": "assets/cards/major_02.jpg"
+  },
+  {
+    "id": "major_03",
+    "zh": "皇后",
+    "en": "The Empress",
+    "rank": "III",
+    "kind": "major",
+    "suit": "arcana",
+    "description": [
+      "抓4张牌。",
+      "Draw 4 cards."
+    ],
+    "figure": "",
+    "lore": [
+      "本作炼金术式的象征画面，取材于四庭、盟约、仓钥与玫瑰；不把画中物种指认为编年史中的特定人物。",
+      "A symbolic alchemical illustration drawn from the courts, covenants, granary keys and roses. Its animal actors do not establish the identity of a named historical figure."
+    ],
+    "spell": [
+      "同仓调运",
+      "Common Granary Requisition"
+    ],
+    "slaughterDescription": [
+      "抓6张牌。手牌可超过7张。",
+      "Draw 6 cards. Your hand may exceed seven."
+    ],
+    "image": "assets/cards/major_03.jpg"
+  },
+  {
+    "id": "major_04",
+    "zh": "皇帝",
+    "en": "The Emperor",
+    "rank": "IV",
+    "kind": "major",
+    "suit": "arcana",
+    "description": [
+      "本回合下一组若包含宫廷炼金术士，额外得5分。",
+      "Your next element group this turn gains 5 points if it includes a court alchemist."
+    ],
+    "figure": "",
+    "lore": [
+      "本作炼金术式的象征画面，取材于四庭、盟约、仓钥与玫瑰；不把画中物种指认为编年史中的特定人物。",
+      "A symbolic alchemical illustration drawn from the courts, covenants, granary keys and roses. Its animal actors do not establish the identity of a named historical figure."
+    ],
+    "spell": [
+      "王庭敕令",
+      "Edict of the Court"
+    ],
+    "slaughterDescription": [
+      "本回合下一组若含宫廷炼金术士，额外得基础分50%，最低额外120分。",
+      "Your next group this turn with a court alchemist gains 50% of its base score, at least 120 bonus points."
+    ],
+    "image": "assets/cards/major_04.jpg"
+  },
+  {
+    "id": "major_05",
+    "zh": "教皇",
+    "en": "The Hierophant",
+    "rank": "V",
+    "kind": "major",
+    "suit": "arcana",
+    "description": [
+      "直到下次轮到你前，免除其他人的信仰扣分，保留加分。",
+      "Until your next turn begins, block faith penalties from others. Keep bonuses."
+    ],
+    "figure": "",
+    "lore": [
+      "本作炼金术式的象征画面，取材于四庭、盟约、仓钥与玫瑰；不把画中物种指认为编年史中的特定人物。",
+      "A symbolic alchemical illustration drawn from the courts, covenants, granary keys and roses. Its animal actors do not establish the identity of a named historical figure."
+    ],
+    "spell": [
+      "黑炉圣规",
+      "Canon of Black Furnace"
+    ],
+    "slaughterDescription": [
+      "抓2张；直到下次轮到你前，免除其他人的信仰扣分，保留加分。",
+      "Draw 2. Until your next turn, block faith penalties from others while keeping bonuses."
+    ],
+    "image": "assets/cards/major_05.jpg"
+  },
+  {
+    "id": "major_06",
+    "zh": "恋人",
+    "en": "The Lovers",
+    "rank": "VI",
+    "kind": "major",
+    "suit": "arcana",
+    "description": [
+      "本回合下一组可带1张异元素牌，按该组元素计数。弃牌时还原。",
+      "Your next group this turn may include one off-element card. It adopts the group’s element until discarded."
+    ],
+    "figure": "",
+    "lore": [
+      "本作炼金术式的象征画面，取材于四庭、盟约、仓钥与玫瑰；不把画中物种指认为编年史中的特定人物。",
+      "A symbolic alchemical illustration drawn from the courts, covenants, granary keys and roses. Its animal actors do not establish the identity of a named historical figure."
+    ],
+    "spell": [
+      "双印合契",
+      "Covenant of Two Seals"
+    ],
+    "slaughterDescription": [
+      "本回合下一组可带最多2张异元素，按主元素计分，额外得基础分25%；弃牌还原。",
+      "Your next group this turn may include up to 2 off-element cards and gains 25% of its base score. They revert when discarded."
+    ],
+    "image": "assets/cards/major_06.jpg"
+  },
+  {
+    "id": "major_07",
+    "zh": "战车",
+    "en": "The Chariot",
+    "rank": "VII",
+    "kind": "major",
+    "suit": "arcana",
+    "description": [
+      "本回合可连续出牌，直到主动结束或无牌可出。",
+      "Keep playing this turn until you end it or have no playable cards."
+    ],
+    "figure": "",
+    "lore": [
+      "本作炼金术式的象征画面，取材于四庭、盟约、仓钥与玫瑰；不把画中物种指认为编年史中的特定人物。",
+      "A symbolic alchemical illustration drawn from the courts, covenants, granary keys and roses. Its animal actors do not establish the identity of a named historical figure."
+    ],
+    "spell": [
+      "霜河疾令",
+      "Swift Orders at Frost River"
+    ],
+    "slaughterDescription": [
+      "本回合可连续出牌，直到主动结束或无牌可出。",
+      "Keep playing this turn until you end it or have no playable cards."
+    ],
+    "image": "assets/cards/major_07.jpg"
+  },
+  {
+    "id": "major_08",
+    "zh": "力量",
+    "en": "Strength",
+    "rank": "VIII",
+    "kind": "major",
+    "suit": "arcana",
+    "description": [
+      "夺取对手场上1张元素牌，收入手中。",
+      "Take one of an opponent’s elements in play into your hand."
+    ],
+    "figure": "",
+    "lore": [
+      "本作炼金术式的象征画面，取材于四庭、盟约、仓钥与玫瑰；不把画中物种指认为编年史中的特定人物。",
+      "A symbolic alchemical illustration drawn from the courts, covenants, granary keys and roses. Its animal actors do not establish the identity of a named historical figure."
+    ],
+    "spell": [
+      "棘冠制衡",
+      "Thorn-Crown Restraint"
+    ],
+    "slaughterDescription": [
+      "夺取对手场上1张元素牌入手；得该牌点数×夺取前全桌同元素点数和的分数。",
+      "Take one opposing element into your hand. Score its value times the matching table-value sum before taking it."
+    ],
+    "image": "assets/cards/major_08.jpg"
+  },
+  {
+    "id": "major_09",
+    "zh": "隐者",
+    "en": "The Hermit",
+    "rank": "IX",
+    "kind": "major",
+    "suit": "arcana",
+    "description": [
+      "从弃牌堆收回1–2张同元素牌到手中。",
+      "Take 1–2 elements of the same printed element from the discard pile into your hand."
+    ],
+    "figure": "",
+    "lore": [
+      "本作炼金术式的象征画面，取材于四庭、盟约、仓钥与玫瑰；不把画中物种指认为编年史中的特定人物。",
+      "A symbolic alchemical illustration drawn from the courts, covenants, granary keys and roses. Its animal actors do not establish the identity of a named historical figure."
+    ],
+    "spell": [
+      "债灯拾遗",
+      "Gleanings by the Debt Lantern"
+    ],
+    "slaughterDescription": [
+      "从弃牌堆收回1–2张任意元素的普通牌，再抓1张。",
+      "Recover 1–2 ordinary elements of any types from the discard pile, then draw 1."
+    ],
+    "image": "assets/cards/major_09.jpg"
+  },
+  {
+    "id": "major_10",
+    "zh": "命运之轮",
+    "en": "Wheel of Fortune",
+    "rank": "X",
+    "kind": "major",
+    "suit": "arcana",
+    "description": [
+      "展示牌库顶3张，选1张入手，其余弃掉。",
+      "Reveal up to 3 cards from the deck. Take one and discard the rest."
+    ],
+    "figure": "",
+    "lore": [
+      "本作炼金术式的象征画面，取材于四庭、盟约、仓钥与玫瑰；不把画中物种指认为编年史中的特定人物。",
+      "A symbolic alchemical illustration drawn from the courts, covenants, granary keys and roses. Its animal actors do not establish the identity of a named historical figure."
+    ],
+    "spell": [
+      "红疫转轮",
+      "Wheel of the Red Plague"
+    ],
+    "slaughterDescription": [
+      "展示牌顶5张，选1张入手，其余弃掉；再抓2张。",
+      "Reveal the top 5, take 1 and discard the rest, then draw 2."
+    ],
+    "image": "assets/cards/major_10.jpg"
+  },
+  {
+    "id": "major_11",
+    "zh": "正义",
+    "en": "Justice",
+    "rank": "XI",
+    "kind": "major",
+    "suit": "arcana",
+    "description": [
+      "立即得5分。",
+      "Gain 5 points."
+    ],
+    "figure": "",
+    "lore": [
+      "本作炼金术式的象征画面，取材于四庭、盟约、仓钥与玫瑰；不把画中物种指认为编年史中的特定人物。",
+      "A symbolic alchemical illustration drawn from the courts, covenants, granary keys and roses. Its animal actors do not establish the identity of a named historical figure."
+    ],
+    "spell": [
+      "旧约衡断",
+      "Judgment of the Old Covenants"
+    ],
+    "slaughterDescription": [
+      "立即得120＋全桌元素点数和×3的分数。",
+      "Immediately gain 120 plus 3 times the total value of all elements in play."
+    ],
+    "image": "assets/cards/major_11.jpg"
+  },
+  {
+    "id": "major_12",
+    "zh": "倒吊人",
+    "en": "The Hanged Man",
+    "rank": "XII",
+    "kind": "major",
+    "suit": "arcana",
+    "description": [
+      "弃掉自己场上1–2张牌，每张抓1张；若弃掉两张同元素，额外抓1张。",
+      "Discard 1–2 of your elements in play and draw that many cards. If both have the same element, draw one extra."
+    ],
+    "figure": "",
+    "lore": [
+      "本作炼金术式的象征画面，取材于四庭、盟约、仓钥与玫瑰；不把画中物种指认为编年史中的特定人物。",
+      "A symbolic alchemical illustration drawn from the courts, covenants, granary keys and roses. Its animal actors do not establish the identity of a named historical figure."
+    ],
+    "spell": [
+      "让印之仪",
+      "Rite of the Yielded Seal"
+    ],
+    "slaughterDescription": [
+      "弃本方场上1–2张，每张抓2张；若弃两张同元素，额外再抓2张。",
+      "Discard 1–2 of your elements in play. Draw 2 per card, plus 2 more if the pair matches."
+    ],
+    "image": "assets/cards/major_12.jpg"
+  },
+  {
+    "id": "major_13",
+    "zh": "死神",
+    "en": "Death",
+    "rank": "XIII",
+    "kind": "major",
+    "suit": "arcana",
+    "description": [
+      "选择一种元素，移除全桌所有该元素牌。",
+      "Choose an element. Discard all cards of that element in play."
+    ],
+    "figure": "",
+    "lore": [
+      "本作炼金术式的象征画面，取材于四庭、盟约、仓钥与玫瑰；不把画中物种指认为编年史中的特定人物。",
+      "A symbolic alchemical illustration drawn from the courts, covenants, granary keys and roses. Its animal actors do not establish the identity of a named historical figure."
+    ],
+    "spell": [
+      "旧冠终焉",
+      "End of the Old Crown"
+    ],
+    "slaughterDescription": [
+      "清空全桌指定元素；按清除牌的点数和×2得分。",
+      "Clear one element type across all pools. Score twice the removed cards’ total value."
+    ],
+    "image": "assets/cards/major_13.jpg"
+  },
+  {
+    "id": "major_14",
+    "zh": "节制",
+    "en": "Temperance",
+    "rank": "XIV",
+    "kind": "wild",
+    "suit": "arcana",
+    "description": [
+      "万能元素牌。必须与至少一张普通同元素牌一起打出，按该组元素计数。不能单独出。",
+      "Wild element. Play with at least one normal element in a matching group. Counts as that group’s element. Cannot be played alone."
+    ],
+    "figure": "",
+    "lore": [
+      "本作炼金术式的象征画面，取材于四庭、盟约、仓钥与玫瑰；不把画中物种指认为编年史中的特定人物。",
+      "A symbolic alchemical illustration drawn from the courts, covenants, granary keys and roses. Its animal actors do not establish the identity of a named historical figure."
+    ],
+    "spell": [
+      "双杯守恒",
+      "Conservation of Two Cups"
+    ],
+    "slaughterDescription": [
+      "万能元素，仍按1点随普通同元素牌出；本组额外得基础分的25%，两张守恒合计50%。",
+      "Wild element worth 1. Play with a normal matching element. Adds 25% of the group base score; two Conservation cards add 50%."
+    ],
+    "image": "assets/cards/major_14.jpg"
+  },
+  {
+    "id": "major_15",
+    "zh": "恶魔",
+    "en": "The Devil",
+    "rank": "XV",
+    "kind": "major",
+    "suit": "arcana",
+    "description": [
+      "弃1张元素手牌，夺取同一对手场上1–2张任意元素牌。",
+      "Discard one element from your hand. Take 1–2 elements of any types in play from one opponent."
+    ],
+    "figure": "",
+    "lore": [
+      "本作炼金术式的象征画面，取材于四庭、盟约、仓钥与玫瑰；不把画中物种指认为编年史中的特定人物。",
+      "A symbolic alchemical illustration drawn from the courts, covenants, granary keys and roses. Its animal actors do not establish the identity of a named historical figure."
+    ],
+    "spell": [
+      "血债封缄",
+      "Seal of Blood and Debt"
+    ],
+    "slaughterDescription": [
+      "弃1张元素手牌，夺取同一对手场上1–2张任意元素牌；按夺取牌的点数和×10得分。",
+      "Discard one ordinary element and take 1–2 elements of any types from one opponent. Score 10 times the taken value sum."
+    ],
+    "image": "assets/cards/major_15.jpg"
+  },
+  {
+    "id": "major_16",
+    "zh": "高塔",
+    "en": "The Tower",
+    "rank": "XVI",
+    "kind": "major",
+    "suit": "arcana",
+    "description": [
+      "移除四位玩家场上所有元素牌。",
+      "Discard every element in play from all four players."
+    ],
+    "figure": "熊堡陷落",
+    "lore": [
+      "用倒塌仓塔、河上撤离与烟火，不错写为五十年签盟。",
+      "Fall of Bearhold · 49th Year of the Four Crowns"
+    ],
+    "spell": [
+      "熊堡倾覆",
+      "Fall of Bearhold"
+    ],
+    "slaughterDescription": [
+      "清空四席全部元素，按清除牌的点数和×2得分。",
+      "Clear every element in play and score twice the removed cards’ total value."
+    ],
+    "image": "assets/cards/major_16.png"
+  },
+  {
+    "id": "major_17",
+    "zh": "星星",
+    "en": "The Star",
+    "rank": "XVII",
+    "kind": "major",
+    "suit": "arcana",
+    "description": [
+      "将手中1–2张元素牌变为金／宝剑。弃牌时还原。",
+      "Change 1–2 elements in your hand to Metal / Swords. They revert when discarded."
+    ],
+    "figure": "朱翼狐蝠贵女「星星」",
+    "lore": [
+      "浅毛、长红耳、红膜翼，北境心树旁洒下两壶水。",
+      "The red-winged flying fox called the Star · The northern heart-tree"
+    ],
+    "spell": [
+      "星火铸剑",
+      "Swords Forged in Starlight"
+    ],
+    "slaughterDescription": [
+      "手中1–2张元素牌变为金／宝剑，再抓2张；弃牌时还原。",
+      "Change 1–2 hand elements to Metal / Swords, then draw 2. They revert when discarded."
+    ],
+    "image": "assets/cards/major_17.png"
+  },
+  {
+    "id": "major_18",
+    "zh": "月亮",
+    "en": "The Moon",
+    "rank": "XVIII",
+    "kind": "major",
+    "suit": "arcana",
+    "description": [
+      "将手中1–2张元素牌变为水／圣杯。弃牌时还原。",
+      "Change 1–2 elements in your hand to Water / Cups. They revert when discarded."
+    ],
+    "figure": "",
+    "lore": [
+      "本作炼金术式的象征画面，取材于四庭、盟约、仓钥与玫瑰；不把画中物种指认为编年史中的特定人物。",
+      "A symbolic alchemical illustration drawn from the courts, covenants, granary keys and roses. Its animal actors do not establish the identity of a named historical figure."
+    ],
+    "spell": [
+      "霜河夜潮",
+      "Night Tide at Frost River"
+    ],
+    "slaughterDescription": [
+      "手中1–2张元素牌变为水／圣杯，再抓2张；弃牌时还原。",
+      "Change 1–2 hand elements to Water / Cups, then draw 2. They revert when discarded."
+    ],
+    "image": "assets/cards/major_18.jpg"
+  },
+  {
+    "id": "major_19",
+    "zh": "太阳",
+    "en": "The Sun",
+    "rank": "XIX",
+    "kind": "major",
+    "suit": "arcana",
+    "description": [
+      "将手中1–2张元素牌变为火／木杖。弃牌时还原。",
+      "Change 1–2 elements in your hand to Fire / Wands. They revert when discarded."
+    ],
+    "figure": "",
+    "lore": [
+      "本作炼金术式的象征画面，取材于四庭、盟约、仓钥与玫瑰；不把画中物种指认为编年史中的特定人物。",
+      "A symbolic alchemical illustration drawn from the courts, covenants, granary keys and roses. Its animal actors do not establish the identity of a named historical figure."
+    ],
+    "spell": [
+      "黑炉映日",
+      "Sun over the Black Furnace"
+    ],
+    "slaughterDescription": [
+      "手中1–2张元素牌变为火／木杖，再抓2张；弃牌时还原。",
+      "Change 1–2 hand elements to Fire / Wands, then draw 2. They revert when discarded."
+    ],
+    "image": "assets/cards/major_19.jpg"
+  },
+  {
+    "id": "major_20",
+    "zh": "审判",
+    "en": "Judgement",
+    "rank": "XX",
+    "kind": "major",
+    "suit": "arcana",
+    "description": [
+      "选自己场上1–2张牌，跳过下次回合开始的清场。",
+      "Keep 1–2 of your elements during your next start-of-turn cleanup."
+    ],
+    "figure": "",
+    "lore": [
+      "本作炼金术式的象征画面，取材于四庭、盟约、仓钥与玫瑰；不把画中物种指认为编年史中的特定人物。",
+      "A symbolic alchemical illustration drawn from the courts, covenants, granary keys and roses. Its animal actors do not establish the identity of a named historical figure."
+    ],
+    "spell": [
+      "四冠复议",
+      "Hearing of the Four Crowns"
+    ],
+    "slaughterDescription": [
+      "选本方场上1–2张，跳过下次回合开始的清场；再抓2张。",
+      "Keep 1–2 of your elements through the next start-of-turn cleanup, then draw 2."
+    ],
+    "image": "assets/cards/major_20.jpg"
+  },
+  {
+    "id": "major_21",
+    "zh": "世界",
+    "en": "The World",
+    "rank": "XXI",
+    "kind": "major",
+    "suit": "arcana",
+    "description": [
+      "将手中1–2张元素牌变为土／钱币。弃牌时还原。",
+      "Change 1–2 elements in your hand to Earth / Coins. They revert when discarded."
+    ],
+    "figure": "",
+    "lore": [
+      "本作炼金术式的象征画面，取材于四庭、盟约、仓钥与玫瑰；不把画中物种指认为编年史中的特定人物。",
+      "A symbolic alchemical illustration drawn from the courts, covenants, granary keys and roses. Its animal actors do not establish the identity of a named historical figure."
+    ],
+    "spell": [
+      "山盟归土",
+      "Covenant of the Earth"
+    ],
+    "slaughterDescription": [
+      "手中1–2张元素牌变为土／钱币，再抓2张；弃牌时还原。",
+      "Change 1–2 hand elements to Earth / Coins, then draw 2. They revert when discarded."
+    ],
+    "image": "assets/cards/major_21.jpg"
+  },
+  {
+    "id": "metal_05",
+    "zh": "宝剑五",
+    "en": "Five of Swords",
+    "rank": "5",
+    "kind": "element",
+    "suit": "metal",
+    "description": [
+      "与同元素牌一起打出并结算。",
+      "Play together with cards of the same element, then score the group."
+    ],
+    "figure": "",
+    "lore": [
+      "",
+      ""
+    ],
+    "image": "assets/cards/metal_05.jpg"
+  },
+  {
+    "id": "metal_K",
+    "zh": "宝剑国王",
+    "en": "King of Swords",
+    "rank": "K",
+    "kind": "element",
+    "suit": "metal",
+    "description": [
+      "宫廷炼金术师 · 与同元素牌成组。",
+      "Court alchemist. Play in a group of the same element."
+    ],
+    "figure": "",
+    "lore": [
+      "",
+      ""
+    ],
+    "image": "assets/cards/metal_K.png"
+  },
+  {
+    "id": "water_03",
+    "zh": "圣杯三",
+    "en": "Three of Cups",
+    "rank": "3",
+    "kind": "element",
+    "suit": "water",
+    "description": [
+      "与同元素牌一起打出并结算。",
+      "Play together with cards of the same element, then score the group."
+    ],
+    "figure": "",
+    "lore": [
+      "",
+      ""
+    ],
+    "image": "assets/cards/water_03.jpg"
+  },
+  {
+    "id": "water_K",
+    "zh": "圣杯国王",
+    "en": "King of Cups",
+    "rank": "K",
+    "kind": "element",
+    "suit": "water",
+    "description": [
+      "宫廷炼金术师 · 与同元素牌成组。",
+      "Court alchemist. Play in a group of the same element."
+    ],
+    "figure": "",
+    "lore": [
+      "",
+      ""
+    ],
+    "image": "assets/cards/water_K.jpg"
+  },
+  {
+    "id": "fire_03",
+    "zh": "权杖三",
+    "en": "Three of Wands",
+    "rank": "3",
+    "kind": "element",
+    "suit": "fire",
+    "description": [
+      "与同元素牌一起打出并结算。",
+      "Play together with cards of the same element, then score the group."
+    ],
+    "figure": "",
+    "lore": [
+      "",
+      ""
+    ],
+    "image": "assets/cards/fire_03.jpg"
+  },
+  {
+    "id": "fire_K",
+    "zh": "权杖国王",
+    "en": "King of Wands",
+    "rank": "K",
+    "kind": "element",
+    "suit": "fire",
+    "description": [
+      "宫廷炼金术师 · 与同元素牌成组。",
+      "Court alchemist. Play in a group of the same element."
+    ],
+    "figure": "",
+    "lore": [
+      "",
+      ""
+    ],
+    "image": "assets/cards/fire_K.jpg"
+  },
+  {
+    "id": "earth_03",
+    "zh": "钱币三",
+    "en": "Three of Pentacles",
+    "rank": "3",
+    "kind": "element",
+    "suit": "earth",
+    "description": [
+      "与同元素牌一起打出并结算。",
+      "Play together with cards of the same element, then score the group."
+    ],
+    "figure": "",
+    "lore": [
+      "",
+      ""
+    ],
+    "image": "assets/cards/earth_03.jpg"
+  },
+  {
+    "id": "earth_K",
+    "zh": "钱币国王",
+    "en": "King of Pentacles",
+    "rank": "K",
+    "kind": "element",
+    "suit": "earth",
+    "description": [
+      "宫廷炼金术师 · 与同元素牌成组。",
+      "Court alchemist. Play in a group of the same element."
+    ],
+    "figure": "",
+    "lore": [
+      "",
+      ""
+    ],
+    "image": "assets/cards/earth_K.jpg"
+  },
+  {
+    "id": "wood_03",
+    "zh": "玫瑰三",
+    "en": "Three of Roses",
+    "rank": "3",
+    "kind": "element",
+    "suit": "wood",
+    "description": [
+      "与同元素牌一起打出并结算。",
+      "Play with matching elements, then score the group."
+    ],
+    "figure": "",
+    "lore": [
+      "木元素对应鹿、马、牛及玫瑰族系。宫廷人物为芽之炼金术师。",
+      "Wood belongs to deer, horses, oxen and roses. Court figures are Alchemists of the Bud."
+    ],
+    "image": "assets/cards/wood_03.jpg"
+  }
+]
