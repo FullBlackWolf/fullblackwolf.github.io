@@ -1,4 +1,5 @@
 'use strict';
+fetch('downloads/Perfect-Girlfriend-Patreon-release.json').then(r=>r.ok?r.json():Promise.reject()).then(release=>{const output=document.getElementById('girlfriend-patreon-download-size');if(output)output.textContent=`Windows · ${(release.installer_bytes/1048576).toFixed(1)} MB · v0.5 Patreon`;}).catch(()=>{});
 fetch('downloads/Perfect-Home-Patreon-release.json').then(r=>r.ok?r.json():Promise.reject()).then(release=>{const output=document.getElementById('patreon-download-size');if(output)output.textContent=`Windows · ${(release.installer_bytes/1048576).toFixed(1)} MB · v1.14.1 Patreon`;}).catch(()=>{});
 fetch('downloads/release.json').then(r=>r.ok?r.json():Promise.reject()).then(release=>{
   document.getElementById('download-size').textContent=`Windows · ${(release.installer_bytes/1048576).toFixed(1)} MB · v1.14.1`;

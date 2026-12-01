@@ -1,0 +1,14 @@
+{
+  "game": "Perfect Girlfriend",
+  "game_version": "0.5",
+  "edition": "Patreon",
+  "language": "zh_CN",
+  "installer_bytes": 9476608,
+  "installer_sha256": "e1fdb854bc264d7e11e60df97430a2fa0a7a2a68c579e9b8268381c136c0a39e",
+  "zip_bytes": 9439040,
+  "zip_sha256": "e0ebf5c948c21c04f0f586b7e6eb9153b9dd7202bc83ef4983f00476bf66539f",
+  "patch_files": 45,
+  "translated_entries": 11246,
+  "black_sock_entries": 47,
+  "full_playthrough_verified": false
+}
