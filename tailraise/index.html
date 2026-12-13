@@ -55,6 +55,7 @@
       </ul>
       <div class="launch" aria-labelledby="launch-title">
         <h2 id="launch-title">打开个人汉化文件</h2>
+        <p id="local-entry" hidden><a id="local-game-link" class="action" target="_blank" rel="noopener noreferrer">打开本地汉化版</a></p>
         <p>已有 <strong>Tailraise-简体中文.html</strong> 的玩家可以在这里选取文件。文件在你的浏览器内读取，存档可在游戏内导入或导出为 JSON。</p>
         <label for="patch-file">选择设备上的汉化 HTML</label>
         <input id="patch-file" type="file" accept=".html,text/html" aria-describedby="status">
@@ -72,6 +73,14 @@
     const expectedHash = '7e4de3d22c11033667e807330a4725fc0548f390b4fd20b733d3cbebc833777a';
     let gameUrl;
     let selection = 0;
+
+    if (location.protocol === 'file:') {
+      const gamesFolder = new URL('../', location.href);
+      const workspace = new URL(gamesFolder.pathname.endsWith('/dist/') ? '../../' : '../', gamesFolder);
+      const localGame = document.getElementById('local-game-link');
+      localGame.href = new URL('tailraise-zh/Tailraise-简体中文.html', workspace).href;
+      document.getElementById('local-entry').hidden = false;
+    }
 
     input.addEventListener('change', async () => {
       const current = ++selection;
