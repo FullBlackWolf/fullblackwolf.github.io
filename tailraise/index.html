@@ -18,7 +18,13 @@
   }
   *, *::before, *::after { box-sizing: border-box; }
   [hidden] { display: none !important; }
-  body { margin: 0; }
+  body {
+    margin: 0;
+    height: 100vh;
+    height: 100dvh;
+    display: flex;
+    flex-direction: column;
+  }
   button, a { -webkit-tap-highlight-color: transparent; }
   button, .action {
     padding: .65rem 1rem;
@@ -35,14 +41,22 @@
   a { color: var(--accent); text-underline-offset: .22em; }
   :focus-visible { outline: 3px solid #e4ffd2; outline-offset: 4px; }
   .primary { color: #162616; border-color: var(--accent); background: var(--accent); }
-  #gate, #loading {
-    min-height: 100vh;
-    min-height: 100dvh;
+  #stage {
+    flex: 1 1 auto;
+    min-height: 0;
     display: grid;
-    place-items: center;
-    padding: max(1.2rem, env(safe-area-inset-top)) 1.2rem max(1.2rem, env(safe-area-inset-bottom));
-    background: radial-gradient(ellipse at 50% 0, #334333, transparent 70%);
+    grid-template: minmax(0, 1fr) / minmax(0, 1fr);
   }
+  #stage > section, #gate { grid-area: 1 / 1; min-height: 0; }
+  #gate, #loading {
+    display: grid;
+    align-items: safe center;
+    justify-items: center;
+    overflow: auto;
+    padding: 1.2rem 1.2rem max(1.2rem, env(safe-area-inset-bottom));
+    background: radial-gradient(ellipse at 50% 0, #334333, transparent 70%), #151918;
+  }
+  #loading { z-index: 1; }
   .card {
     width: min(100%, 34rem);
     padding: clamp(1.35rem, 5vw, 2.6rem);
@@ -60,20 +74,20 @@
   .gate-actions { display: flex; flex-wrap: wrap; gap: .55rem; margin-top: 1.2rem; }
   .gate-actions button { flex: 1 0 auto; }
   progress { width: 100%; margin: .75rem 0; height: .8rem; accent-color: var(--accent); }
-  #game { display: flex; flex-direction: column; width: 100%; height: 100vh; height: 100dvh; background: #141815; }
+  #game { display: flex; flex-direction: column; width: 100%; background: #141815; }
   .toolbar {
     flex: none;
     display: flex;
-    justify-content: space-between;
+    flex-wrap: wrap;
     align-items: center;
     gap: .5rem;
     padding: max(.28rem, env(safe-area-inset-top)) max(.6rem, env(safe-area-inset-right)) .28rem max(.6rem, env(safe-area-inset-left));
     border-bottom: 1px solid var(--line);
     background: var(--surface);
   }
-  .toolbar strong { white-space: nowrap; }
-  .toolbar button { padding: .25rem .6rem; font-size: .9rem; }
-  .project-nav { display: flex; flex-wrap: wrap; gap: .3rem 1rem; margin-bottom: .85rem; }
+  .toolbar-controls { display: flex; flex-wrap: wrap; gap: .35rem; margin-inline-start: auto; }
+  .toolbar button, .toolbar .action { padding: .25rem .6rem; font-size: .9rem; white-space: nowrap; }
+  .toolbar .action { display: inline-flex; align-items: center; color: var(--accent); }
   #canvas-wrap { flex: 1 1 auto; min-height: 0; padding-bottom: env(safe-area-inset-bottom); }
   #unity-canvas { display: block; width: 100%; height: 100%; outline: none; touch-action: none; background: #171c18; }
   #orientation-hint { display: none; padding: .75rem 1rem; margin: 0; text-align: center; }
@@ -104,16 +118,20 @@
     cursor: pointer;
   }
   #download-name { overflow-wrap: anywhere; }
-  @media (max-width: 340px) { .toolbar strong { display: none; } }
 </style>
 </head>
 <body>
+<header class="toolbar">
+  <a id="doctor-home" class="action" href="https://furryscience.net/" target="_blank" rel="noopener noreferrer">博士主页</a>
+  <div class="toolbar-controls" id="game-controls" hidden>
+    <button id="save-help-button" type="button">存档导入／导出</button>
+    <button id="fullscreen" type="button" hidden>全屏</button>
+  </div>
+</header>
+<div id="stage">
 <main id="gate">
   <section class="card" aria-labelledby="title">
-    <nav class="project-nav" aria-label="返回导航">
-      <a href="https://furryscience.net/">博士主页</a>
-      <a href="https://furryscience.net/games.html#tailraise">返回游戏站</a>
-    </nav>
+    <a href="https://furryscience.net/games.html#tailraise">返回游戏站</a>
     <h1 id="title">Tailraise</h1>
     <p class="subtext">简体中文 · 公开版</p>
     <h2>汉化版权声明</h2>
@@ -141,13 +159,6 @@
   </div>
 </section>
 <section id="game" aria-label="Tailraise 游戏" hidden>
-  <div class="toolbar">
-    <strong>Tailraise</strong>
-    <div>
-      <button id="save-help-button" type="button">存档导入／导出</button>
-      <button id="fullscreen" type="button" hidden>全屏</button>
-    </div>
-  </div>
   <div id="canvas-wrap"><canvas id="unity-canvas" width="1280" height="720" tabindex="-1" aria-label="游戏画面"></canvas></div>
   <p class="subtext" id="orientation-hint">横屏时，游戏文字和操作按钮会更大。</p>
   <dialog id="save-help">
@@ -173,6 +184,7 @@
     <form method="dialog"><button>取消</button></form>
   </dialog>
 </section>
+</div>
 <!--
 This Font Software is licensed under the SIL Open Font License,
 Version 1.1.
@@ -705,13 +717,18 @@ window.tailraiseInstallAppearance = installAppearanceTranslation;
 get('decline').addEventListener('click', () => { get('declined').hidden = false; });
 get('retry').addEventListener('click', () => location.reload());
 get('save-help-button').addEventListener('click', () => get('save-help').showModal());
-if (get('game').requestFullscreen && document.fullscreenEnabled) {
+function enterPageFullscreen() {
+  if (!document.fullscreenElement) return document.documentElement.requestFullscreen?.();
+}
+
+if (document.documentElement.requestFullscreen && document.fullscreenEnabled) {
   get('fullscreen').hidden = false;
   get('fullscreen').addEventListener('click', () => {
-    const operation = document.fullscreenElement ? document.exitFullscreen() : get('game').requestFullscreen();
-    operation.catch(() => {});
+    const operation = document.fullscreenElement ? document.exitFullscreen() : enterPageFullscreen();
+    operation?.catch(() => {});
   });
 }
+window.tailraiseEnterFullscreen = () => enterPageFullscreen()?.catch(() => {});
 
 window.tailraiseDownload = (blob, filename) => {
   if (downloadUrl) URL.revokeObjectURL(downloadUrl);
@@ -821,14 +838,31 @@ get('agree').addEventListener('click', async () => {
       framework.slice(pageUrlEnd, uploadStart), upload, framework.slice(uploadEnd),
     ].join('');
     if (!assembledFramework.includes(integrationMarker)) throw new Error('这个游戏构建的文字接口已更改。');
-    const localizedFramework = assembledFramework.replace(integrationMarker, integrationMarker +
-      'window.tailraiseInstallAppearance(Module);');
+    const fullscreenStart = 'requestFullscreen:function(lockPointer,resizeCanvas){';
+    const fullscreenEnd = ',exitFullscreen:function(){if(!Browser.isFullscreen)';
+    const fullscreenEntry = assembledFramework.indexOf(fullscreenStart);
+    const fullscreenExit = assembledFramework.indexOf(fullscreenEnd, fullscreenEntry);
+    const nativeFullscreen = 'if(target.requestFullscreen){target.requestFullscreen()}' +
+      'else if(target.webkitRequestFullscreen){target.webkitRequestFullscreen(Element.ALLOW_KEYBOARD_INPUT)}';
+    if (fullscreenEntry < 0 || fullscreenExit < 0 || !assembledFramework.includes(nativeFullscreen)) {
+      throw new Error('这个游戏构建的全屏接口已更改。');
+    }
+    const pageFullscreen = 'requestFullscreen:function(){' +
+      'if(!Browser.fullscreenHandlersInstalled){Browser.fullscreenHandlersInstalled=true;' +
+      'document.addEventListener("fullscreenchange",function(){' +
+      'Browser.isFullscreen=document.fullscreenElement===document.documentElement;' +
+      'if(Module["onFullScreen"])Module["onFullScreen"](Browser.isFullscreen);' +
+      'if(Module["onFullscreen"])Module["onFullscreen"](Browser.isFullscreen);});}' +
+      'window.tailraiseEnterFullscreen();}';
+    const localizedFramework = (assembledFramework.slice(0, fullscreenEntry) + pageFullscreen +
+      assembledFramework.slice(fullscreenExit))
+      .replace(nativeFullscreen, 'if(document.documentElement.requestFullscreen){window.tailraiseEnterFullscreen()}' +
+        'else if(document.documentElement.webkitRequestFullscreen){document.documentElement.webkitRequestFullscreen(Element.ALLOW_KEYBOARD_INPUT)}')
+      .replace(integrationMarker, integrationMarker + 'window.tailraiseInstallAppearance(Module);');
     frameworkUrl = URL.createObjectURL(new Blob([localizedFramework], { type: 'application/javascript' }));
     installPublicText(patch.catalog);
     status('正在启动游戏…', 0);
     get('game').hidden = false;
-    // Unity needs a laid-out canvas while initializing WebGL.
-    Object.assign(get('loading').style, { position: 'fixed', inset: '0', zIndex: '2' });
     await createUnityInstance(canvas, {
       dataUrl, frameworkUrl, codeUrl: build + codeName,
       streamingAssetsUrl: configBase + 'StreamingAssets',
@@ -844,6 +878,7 @@ get('agree').addEventListener('click', async () => {
     }, fraction => status('正在启动游戏…', fraction));
     canvas.dataset.ready = 'true';
     get('loading').hidden = true;
+    get('game-controls').hidden = false;
   } catch (error) {
     get('game').hidden = true;
     status(error.message || String(error));
