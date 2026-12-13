@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#263729">
+  <meta name="description" content="Tailraise 的非官方简体中文项目。查看原作者、官网与赞助者版链接，或打开已保存在设备上的个人汉化文件。">
+  <title>Tailraise · 多尔博士游戏站</title>
+  <style>
+    :root {
+      color-scheme: light;
+      background: #e9dfca;
+      color: #302b22;
+      font: 16px/1.7 system-ui, "PingFang SC", "Microsoft YaHei", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    body { margin: 0; }
+    main { width: min(100% - 2rem, 45rem); margin: 0 auto; padding: 1.25rem 0 3rem; }
+    nav { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem 1.25rem; margin-bottom: 1.1rem; }
+    a { color: #25492d; text-underline-offset: .2em; }
+    a:focus-visible, input:focus-visible, button:focus-visible { outline: 3px solid #8a5b2f; outline-offset: 3px; }
+    section { padding: clamp(1.25rem, 6vw, 2.75rem); border: 1px solid #b5a37f; background: #fcf4e2; }
+    h1 { font: 750 clamp(2.8rem, 11vw, 5rem)/1.07 Georgia, serif; margin: 0 0 .35rem; color: #263729; }
+    h2 { color: #263729; margin: 0 0 .4rem; font-size: 1.3rem; }
+    p { margin: 0 0 .85rem; }
+    .subhead { color: #68583e; }
+    .links { list-style: none; margin: 1.25rem 0; padding: 0; border-top: 1px solid #ddcfb2; }
+    .links a { display: block; padding: .6rem 0; border-bottom: 1px solid #ddcfb2; font-weight: 650; }
+    .launch { margin-top: 1.6rem; padding-top: 1rem; border-top: 1px solid #a9936c; }
+    input[type=file] { display: block; max-width: 100%; margin: .55rem 0 .8rem; font: inherit; }
+    input::file-selector-button, .action {
+      display: inline-flex; padding: .58rem .82rem; min-height: 44px; align-items: center;
+      color: #fcf4e2; background: #335239; border: 1px solid #335239; border-radius: .3rem;
+      cursor: pointer; font: inherit; font-weight: 700; text-decoration: none;
+    }
+    #status { color: #57492e; overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+  <main>
+    <nav aria-label="返回导航">
+      <a href="https://furryscience.net/">博士主页</a>
+      <a href="../games.html#tailraise">返回游戏站</a>
+    </nav>
+    <section aria-labelledby="title">
+      <h1 id="title">Tailraise</h1>
+      <p class="subhead">非官方简体中文项目 · 18+</p>
+      <p>踏进与世隔绝数百年的伊图姆，在分支对话中结识居民，探索源质如何改变外貌与身份。</p>
+      <p>原作者为 Taw。汉化组不拥有《Tailraise》原作的任何版权。游戏、剧情、美术及其他原作内容的版权均归原作者及相应权利人所有。</p>
+      <ul class="links">
+        <li><a href="https://www.furaffinity.net/view/66937317/" target="_blank" rel="noopener noreferrer">原作者页面 · Fur Affinity</a></li>
+        <li><a href="https://tailraise.com/" target="_blank" rel="noopener noreferrer">原作者作品地址 · Tailraise 官网</a></li>
+        <li><a href="https://patreon.com/Tailraise" target="_blank" rel="noopener noreferrer">捐赠／赞助者版 · Patreon</a></li>
+      </ul>
+      <div class="launch" aria-labelledby="launch-title">
+        <h2 id="launch-title">打开个人汉化文件</h2>
+        <p>已有 <strong>Tailraise-简体中文.html</strong> 的玩家可以在这里选取文件。文件在你的浏览器内读取，存档可在游戏内导入或导出为 JSON。</p>
+        <label for="patch-file">选择设备上的汉化 HTML</label>
+        <input id="patch-file" type="file" accept=".html,text/html" aria-describedby="status">
+        <p id="status" role="status"></p>
+        <a id="launch-link" class="action" target="_blank" rel="noopener noreferrer" hidden>进入汉化版</a>
+      </div>
+    </section>
+  </main>
+  <script>
+    'use strict';
+    const input = document.getElementById('patch-file');
+    const status = document.getElementById('status');
+    const launch = document.getElementById('launch-link');
+    const expectedSize = 5185396;
+    const expectedHash = '7e4de3d22c11033667e807330a4725fc0548f390b4fd20b733d3cbebc833777a';
+    let gameUrl;
+    let selection = 0;
+
+    input.addEventListener('change', async () => {
+      const current = ++selection;
+      const file = input.files[0];
+      launch.hidden = true;
+      launch.removeAttribute('href');
+      if (gameUrl) URL.revokeObjectURL(gameUrl);
+      gameUrl = undefined;
+      if (!file) {
+        status.textContent = '';
+        return;
+      }
+      if (file.size !== expectedSize) {
+        status.textContent = '请选择本项目的 Tailraise-简体中文.html。';
+        return;
+      }
+      status.textContent = '正在核对汉化文件…';
+      try {
+        const data = await file.arrayBuffer();
+        const digest = await crypto.subtle.digest('SHA-256', data);
+        if (current !== selection) return;
+        const hash = Array.from(new Uint8Array(digest), byte => byte.toString(16).padStart(2, '0')).join('');
+        if (hash !== expectedHash) {
+          status.textContent = '这个文件与本站识别的汉化版本不符。';
+          return;
+        }
+        gameUrl = URL.createObjectURL(new Blob([data], { type: 'text/html;charset=utf-8' }));
+        launch.href = gameUrl;
+        launch.hidden = false;
+        status.textContent = '汉化文件已就绪。';
+      } catch {
+        if (current === selection) status.textContent = '无法读取这个文件。请在系统浏览器中重新选择。';
+      }
+    });
+  </script>
+</body>
+</html>
